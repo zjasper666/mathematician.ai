@@ -81,43 +81,83 @@ console.log('Worker validation, authorization, update, archive and readback pass
 const originalFetch = globalThis.fetch;
 let calls = 0;
 const blogKey = 'mathematician/blog/feed-v1.json';
-const fetchFromFeed = (item) => {
-  globalThis.fetch = async (url) => {
+const expireFeed = () => {
+  const cache = JSON.parse(store.get(blogKey));
+  store.set(blogKey, JSON.stringify({...cache, nextCheck:0}));
+};
+const fetchFromFeed = (items, built = 'Fri, 01 Jan 2027 10:01:00 GMT') => {
+  globalThis.fetch = async (url, options) => {
     assert.equal(url, 'https://zjasper.medium.com/feed');
+    assert.deepEqual(Object.keys(options.headers), ['Accept']);
     calls++;
-    return new Response('<rss><channel>' + item + '</channel></rss>');
+    return new Response(`<rss><channel><lastBuildDate>${built}</lastBuildDate>${items}</channel></rss>`);
   };
 };
-fetchFromFeed('');
-let page = await get('blog');
-assert.equal(page.status, 200);
+const item = (id, title, body, year=2026, author='Jasper Zhang') =>
+  `<item><title><![CDATA[${title}]]></title><link>https://zjasper.medium.com/post-${id}?source=rss</link>` +
+  `<guid isPermaLink="false">https://medium.com/p/${id}</guid><dc:creator><![CDATA[${author}]]></dc:creator>` +
+  `<pubDate>01 Jan ${year} 10:00:00 GMT</pubDate><content:encoded><![CDATA[${body}]]></content:encoded></item>`;
+const essayID = 'e45e74dd546e';
 const essayPath = 'blog/the-best-time-to-be-a-mathematician';
-const essayTitle = 'This Is the Best Time to Be a Mathematician';
-const essay = await page.text();
-assert(essay.includes('href="/' + essayPath + '">' + essayTitle + '</a></h1>'));
-assert(essay.includes('rel="canonical" href="https://mathematician.ai/' + essayPath + '"'));
-assert(essay.includes('That was just a year and a half ago.'));
-assert(essay.includes('five different AI models have scored 100%'));
-assert(essay.includes('what people build with the things we find there.'));
-assert(!essay.includes('Read on Medium') && !essay.includes('Originally published') && !essay.includes('scratch work'));
-assert(essay.includes('href="/blog/b16c31da4d0d"'));
-assert.equal(await (await get(essayPath)).text(), essay);
-const first = await (await get('blog/b16c31da4d0d')).text();
-assert(first.includes('FrontierMath Symposium'));
-assert(first.includes('href="https://zjasper.medium.com/re-at-secret-math-meeting'));
-assert.equal(first.match(/<li>/g).length, 4);
-assert(!first.includes('post.clientViewed'));
+const olderID = 'b16c31da4d0d';
+const essayTitle = 'Example title & subtitle';
+const mediumCover = (image, alt) =>
+  `<figure><img src="https://cdn-images-1.medium.com/max/1024/${image}" alt="${alt}"></figure>`;
+const essay = item(essayID, essayTitle, '<h3>Example title &amp; subtitle</h3>' +
+  '<p><em>Intro &amp; preview.</em></p>' + mediumCover('1*CoverFile_123.png','Example title &amp; subtitle over a landscape') +
+  '<h3>Inside the story</h3><p>The rest belongs on its own page.</p>');
+const oldPictures = Object.keys(JSON.parse(readFileSync('worker/first-post.json')).pictures);
+const older = item(olderID, 'An older article', '<p>Earlier work</p>' +
+  oldPictures.map(id => mediumCover(id, '')).join('') +
+  '<ul><li>Point one</li><li>Point two</li></ul>', 2025);
+
+// A cold failure cannot turn a bundled, stale copy into a live story.
+fetchFromFeed('');
+const cold = await get('blog');
+assert.equal(cold.status, 503);
+assert.equal(cold.headers.get('Retry-After'), '60');
+assert((await cold.text()).includes('Read Jasper’s stories on Medium'));
+assert.equal((await get('blog')).status, 503);
+assert.equal(calls, 1);
+expireFeed();
+fetchFromFeed(older + essay + essay + item('eeeeeeeeeeee','Foreign story','<p>Unwanted</p>',2027,'Different Author'));
+const [indexResponse, storyResponse] = await Promise.all([get('blog/'),get(essayPath)]);
+const index = await indexResponse.text(), story = await storyResponse.text();
+assert.equal(indexResponse.status, 200);
+assert.equal(storyResponse.status, 200);
+assert.equal(calls, 2);
+assert.notEqual(indexResponse.headers.get('X-Blog-Feed-Checked'), 'unavailable');
+assert.equal(index.match(/class="blog-entry"/g).length, 2);
+assert(index.includes('href="/blog" aria-current="page"'));
+assert(index.includes('<link rel="canonical" href="https://mathematician.ai/blog">'));
+assert(index.includes('<h1>Blog</h1>'));
+assert(index.includes('href="/' + essayPath + '"'));
+assert(index.indexOf('href="/' + essayPath + '"') < index.indexOf('href="/blog/' + olderID + '"'));
+assert(index.includes('Intro &amp; preview.') && index.includes('src="/blog/media/1*CoverFile_123.png"'));
+assert(!index.includes('The rest belongs') && !index.includes('Foreign story'));
+assert.equal(story,await (await get('blog/' + essayID)).text());
+assert(story.includes('href="/blog">All articles') && story.includes('Read on Medium'));
+assert(story.includes('<h1>Example title &amp; subtitle</h1>'));
+assert(story.includes('rel="canonical" href="https://zjasper.medium.com/post-' + essayID + '"'));
+assert(story.includes('<meta property="og:image" content="https://mathematician.ai/blog/media/1*CoverFile_123.png">'));
+assert(story.includes('class="essay-cover"') && story.includes('The rest belongs on its own page.'));
+assert(story.includes('<h2>Inside the story</h2>') && !story.includes('<h3>Example title'));
+assert.equal(story.match(/<img src="\/blog\/media\/1\*CoverFile_123.png"/g).length, 1);
+assert(story.includes('href="/blog/' + olderID + '"'));
+const first = await (await get('blog/' + olderID)).text();
+assert(first.includes('Earlier work') && !first.includes('class="essay-cover"'));
+assert.equal(first.match(/<li>/g).length,2);
 const pictures = [...first.matchAll(/<img src="\/(blog\/media\/[^"]+)"/g)].map(m => m[1]);
 assert.equal(new Set(pictures).size,4);
 assert.equal(first.match(/<figure><a class="picture"/g).length,4);
 assert.equal(first.match(/alt="[^"]+" width="1024" height="/g).length,4);
-assert(first.includes('href="/#leaderboard"'));
-assert(first.includes('href="/blog" aria-current="page"'));
+assert(first.includes('href="/#leaderboard"') && first.includes('href="/#feedback/blog"'));
 assert(first.includes('href="https://github.com/zjasper666/mathematician.ai"'));
-assert(first.includes('href="/#feedback/blog"'));
-assert.equal((await get('blog/b16c31da4d0d')).status, 200);
-assert.equal((await get('blog/000000000000')).status, 404);
-assert.equal(calls,1);
+assert.equal((await get('blog/000000000000')).status,404);
+assert.equal((await get('blog/unknown/page')).status,404);
+assert.equal((await get('blog',{method:'HEAD'})).body,null);
+assert.equal((await get(essayPath,{method:'HEAD'})).body,null);
+assert.equal(calls,2);
 let pictureCalls = 0;
 globalThis.fetch = async (url, options) => {
   pictureCalls++;
@@ -136,41 +176,46 @@ assert.equal((await get(pictures[0],{method:'HEAD'})).body,null);
 assert.equal(pictureCalls,1);
 globalThis.fetch = async () => new Response('<script></script>',{headers:{'Content-Type':'text/html'}});
 assert.equal((await get(pictures[1])).status,404);
-store.delete(blogKey);
-const item = '<item><title><![CDATA[New post & notes]]></title><link>https://zjasper.medium.com/post-123456abcdef?source=rss</link>' +
-  '<guid isPermaLink="false">https://medium.com/p/123456abcdef</guid><dc:creator><![CDATA[Jasper Zhang]]></dc:creator>' +
-  '<pubDate>Fri, 01 Jan 2027 10:00:00 GMT</pubDate><content:encoded><![CDATA[<h3>New post & notes</h3>' +
-  '<p onclick="oops">A &amp; B<a href="javascript:bad()">X</a><script>bad()</script><img src="fake"></p>' +
+// Feed edits replace old text and photos by ID, even after a rename. Older IDs remain available.
+expireFeed();
+const revised = item(essayID,'A new title','<p>Revised opening</p>' + mediumCover('1*Revised123.png','New art') +
+  '<p>A new paragraph.</p>');
+const extra = item('123456abcdef','A new title','<p onclick="oops">A &amp; B<a href="javascript:bad()">X</a><script>bad()</script><img src="fake"></p>' +
   '<figure><img src="https://miro.medium.com/v2/resize:fit:900/1*goodphoto.jpeg" alt="Notes &amp; chalk" onerror="bad()"><figcaption>Math day</figcaption></figure>' +
   '<img src="https://cdn-images-1.medium.com/max/1024/1*trackingpixel" width="1" height="1">' +
-  '<img src="https://miro.medium.com.attacker.invalid/1*badimage"><img src="https://miro.medium.com/v2/1*illegal.svg">]]></content:encoded></item>';
-fetchFromFeed(item + item.replace('Jasper Zhang','Another author').replace('New post','Unwanted'));
-page = await get('blog/');
-const latest = await page.text();
-assert(latest.includes('New post &amp; notes'));
+  '<img src="https://miro.medium.com.attacker.invalid/1*badimage"><img src="https://miro.medium.com/v2/1*illegal.svg">',2027);
+fetchFromFeed(revised + extra,'Fri, 01 Jan 2027 10:06:00 GMT');
+const changed = await (await get('blog')).text();
+assert.equal(changed.match(/class="blog-entry"/g).length, 3);
+assert(changed.includes('Revised opening') && changed.includes('1*Revised123.png'));
+assert(!changed.includes('Intro &amp; preview') && !changed.includes('CoverFile_123'));
+assert(changed.includes('href="/' + essayPath + '"') && changed.includes('href="/blog/' + olderID + '"'));
+assert((await (await get(essayPath)).text()).includes('A new paragraph.'));
+const latest = await (await get('blog/123456abcdef')).text();
 assert(latest.includes('A &amp; B'));
 assert(latest.includes('<img src="/blog/media/1*goodphoto.jpeg" alt="Notes &amp; chalk"'));
 assert(latest.includes('<figcaption>Math day</figcaption>'));
 assert(!/onerror|trackingpixel|badimage|illegal.svg/.test(latest));
 assert(!/Unwanted|javascript:|onclick=|bad\(\)|src="fake"/.test(latest));
-assert(latest.includes('href="/blog/b16c31da4d0d"'));
-assert.notEqual(page.headers.get('x-blog-feed-checked'),'local');
-assert.equal((await get('blog/123456abcdef')).status,200);
-assert.equal((await get('blog/123456abcdef',{method:'HEAD'})).body,null);
-assert.equal(calls,2);
-assert(latest.includes('href="/' + essayPath + '"'));
-store.delete(blogKey);
-fetchFromFeed(item.replaceAll('New post & notes',essayTitle));
-const paired = await (await get(essayPath)).text();
-assert(paired.includes('Read on Medium') && paired.includes('href="https://zjasper.medium.com/post-123456abcdef"'));
-assert(paired.includes('That was just a year and a half ago.'));
-assert(!paired.includes('Originally published') && !paired.includes('href="/blog/123456abcdef"'));
-assert.equal(await (await get('blog/123456abcdef')).text(), paired);
-assert.equal(await (await get('blog')).text(), paired);
+assert.equal(calls,3);
+
+// A stale response or temporary failure must retain the latest successful public feed.
+expireFeed();
+fetchFromFeed(essay);
+assert.equal(await (await get('blog')).text(), changed);
+expireFeed();
+globalThis.fetch = async () => new Response('', {status:503});
+assert.equal(await (await get('blog')).text(), changed);
+expireFeed();
+fetchFromFeed(item('123456abcdef','Short preview','<p>Continue reading on Medium</p>',2027),
+  'Fri, 01 Jan 2027 10:11:00 GMT');
+const limited = await (await get('blog/123456abcdef')).text();
+assert(limited.includes('The full story is available') && !limited.includes('Math day'));
+assert(!limited.includes('og:image"'));
 assert.equal((await get('blog',{method:'PUT'})).status,405);
 assert.deepEqual(await (await get('edition.json')).json(),data);
 globalThis.fetch = originalFetch;
-console.log('Blog rendering, safe syndication, cache, archive and tracker isolation passed.');
+console.log('Blog index, cover, feed updates, stable links, failure recovery and reader safety passed.');
 
 // Exercise the same schema and parameterized inserts as the private D1 inbox.
 const db = new DatabaseSync(':memory:');

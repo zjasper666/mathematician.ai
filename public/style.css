@@ -296,12 +296,10 @@ h1 em {
     font-weight: 600;
     margin-left: auto;
   }
-  .navrow .method { margin-left: 0; }
 }
 @media (max-width: 370px) {
   .navrow .brand { font-size: 1.15rem; }
   .navrow .brand img { width: 26px; height: 26px; }
-  .navrow .method { padding-inline: 2px; }
   header .navrow { gap: 6px; }
 }
 .dashboard {
@@ -1026,9 +1024,6 @@ dialog::backdrop {
     width: 24px;
     height: 24px;
   }
-  .method {
-    margin-left: auto;
-  }
   .shortrow {
     grid-template-columns: 20px minmax(0, 1fr) 52px;
     gap: 6px;
@@ -1142,15 +1137,6 @@ dialog::backdrop {
   .brand img {
     width: 30px;
     height: 30px;
-  }
-  .method {
-    font-size: 0.83rem;
-    border: 0;
-    padding: 7px 0;
-    gap: 6px;
-  }
-  .method svg {
-    display: none;
   }
   .menu {
     padding: 8px 0 8px 5px;
@@ -1270,16 +1256,6 @@ dialog::backdrop {
   }
 }
 @media (max-width: 409px) {
-  .method svg {
-    display: block;
-    width: 20px;
-    height: 20px;
-  }
-  .method {
-    font-size: 0;
-    gap: 0;
-    padding: 8px;
-  }
   .shortrow {
     grid-template-columns: 18px minmax(0, 1fr) 50px;
   }

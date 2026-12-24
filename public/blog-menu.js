@@ -16,6 +16,22 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+// The cover itself carries the title. Retain the text heading for assistive
+// technologies, and show it normally when images are disabled or unavailable.
+const titleImage = document.querySelector('.essay-cover img');
+if (titleImage) {
+  const showCover = () => {
+    if (titleImage.naturalWidth) titleImage.closest('article').classList.add('has-title-art');
+  };
+  titleImage.addEventListener('load', showCover);
+  if (titleImage.complete) showCover();
+}
+for (const image of document.querySelectorAll('.blog-art img, .essay-cover img')) {
+  const hideBrokenImage = () => { image.parentElement.closest('.blog-art, .essay-cover').hidden = true; };
+  image.addEventListener('error', hideBrokenImage);
+  if (image.complete && !image.naturalWidth) hideBrokenImage();
+}
+
 // The ordinary links still open the original files if a browser lacks dialog support.
 const viewer = document.getElementById('picture-view');
 if (viewer?.showModal) {

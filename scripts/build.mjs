@@ -26,8 +26,7 @@ const blogHeader = homeHTML.match(/<header>[\s\S]*?<\/header>/)[0]
   .replace('href="/blog"', 'href="/blog" aria-current="page"')
   .replace('<button class="mobile-extra" data-feedback="website">Share feedback</button>', '<a class="mobile-extra" href="#feedback/blog">Share feedback</a>')
   .replaceAll('href="#', 'href="/#')
-  .replaceAll('src="assets/', 'src="/assets/')
-  .replace(/<button class="btn method"[\s\S]*?<\/button>/, '<a class="btn blog-back" href="/#overview">Tracker</a>');
+  .replaceAll('src="assets/', 'src="/assets/');
 const community = homeHTML.match(/<aside class="wrap contribute"[\s\S]*?<\/aside>/)[0]
   .replace('<button class="btn" data-feedback="website">Share feedback</button>', '<a class="btn" href="/#feedback/blog">Share feedback</a>');
 const sourceCommit = existsSync('ops/release.json')
@@ -43,8 +42,8 @@ const built =
   ';\n' +
   'const community=' + JSON.stringify(community) + ';\n' +
   'const blogHeader=' + JSON.stringify(blogHeader) + ';\n' +
-  'const sitePosts=' + readFileSync('worker/site-posts.json', 'utf8') + ';\n' +
-  'const firstPost=' + readFileSync('worker/first-post.json', 'utf8') + ';\n' +
+  'const blogSlugs=' + readFileSync('worker/site-posts.json', 'utf8') + ';\n' +
+  'const firstPostMedia=' + readFileSync('worker/first-post.json', 'utf8') + ';\n' +
   readFileSync('worker/medium.js', 'utf8') + '\n' +
   readFileSync('worker/blog.js', 'utf8') + '\n' +
   readFileSync('worker/feedback.js', 'utf8') + '\n' +

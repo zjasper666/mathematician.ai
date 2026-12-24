@@ -1,7 +1,7 @@
 // Read only Jasper's public author feed. No visitor data is forwarded to Medium.
 const authorFeed = 'https://zjasper.medium.com/feed';
 const blogKey = 'mathematician/blog/feed-v1.json';
-const feedFormat = 3;
+const feedFormat = 4;
 const refreshMs = 5 * 60 * 1000;
 const maxFeed = 3000000;
 const escapeHTML = (text) => String(text).replace(/[&<>"']/g, (c) =>
@@ -35,12 +35,7 @@ function blogURL(value) {
 // Only Medium-hosted, content-addressed images from the article are eligible.
 const pictureID = /^[0-9]\*[a-zA-Z0-9_-]{8,96}(?:\.(?:png|jpe?g|webp|gif|avif))?$/i;
 // The first article's RSS images have empty descriptions and no dimensions.
-const firstPictures = {
-  '0*3nRLy2m1keAmS2Wx': [954, 'Scientific American’s June 6, 2025 headline about the math meeting above a blue face drawn in binary digits.'],
-  '0*_3nF1ne28atg3uTj': [533, 'Opening paragraph of the report describing a contest between thirty mathematicians and a chatbot in Berkeley.'],
-  '0*gAqsQE4QtZ0maWFE': [529, 'A four-strand braid problem and the model’s answer that the fundamental group is free of rank two.'],
-  '0*U4fLAueyTHZXzrxa': [768, 'FrontierMath Symposium participants posing for a group photo in the meeting room.'],
-};
+const firstPictures = firstPostMedia.pictures;
 function blogImage(token, linked) {
   const src = token.match(/\ssrc\s*=\s*["']([^"']+)["']/i)?.[1];
   if (!src || /\s(?:width|height)\s*=\s*["']?[01](?:["'\s/>]|$)/i.test(token)) return '';
@@ -97,30 +92,32 @@ function blogBody(raw, title) {
     open.push(name);
   }
   while (open.length) html += '</' + open.pop() + '>';
-  return html.trim();
+  // Restore a space lost between a bold label and a parenthesis in Medium's RSS.
+  return html.trim().replaceAll('</strong>(', '</strong> (');
 }
 function parseAuthorFeed(xml) {
   const posts = [];
   for (const [, item] of xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)) {
     const field = (key) => rssText(item.match(new RegExp('<' + key + '\\b[^>]*>([\\s\\S]*?)</' + key + '>', 'i'))?.[1] || '');
     const author = field('dc:creator');
-    const id = field('guid').match(/^https:\/\/medium\.com\/p\/([0-9a-f]{10,20})$/i)?.[1];
+    const id = field('guid').match(/^https:\/\/medium\.com\/p\/([0-9a-f]{10,20})$/i)?.[1]?.toLowerCase();
     const published = Date.parse(field('pubDate'));
     const title = decodeText(field('title')).trim();
     if (author !== 'Jasper Zhang' || !id || !title || !Number.isFinite(published)) continue;
     let original = 'https://medium.com/p/' + id;
     try {
       const u = new URL(field('link'));
-      if (u.protocol === 'https:' && (u.hostname === 'medium.com' || u.hostname.endsWith('.medium.com'))
+      if (u.protocol === 'https:' && !u.username && !u.password && !u.port && (u.hostname === 'medium.com' || u.hostname.endsWith('.medium.com'))
           && u.pathname.endsWith(id)) original = u.origin + u.pathname;
     } catch { /* The GUID still links to Medium. */ }
     const body = blogBody(field('content:encoded'), title);
-    const full = body && !body.includes('Continue reading on Medium');
+    const full = body && !/Continue reading on Medium/i.test(body);
     posts.push({ id, title, published, original, body: full ? body : '' });
     if (posts.length >= 30) break;
   }
   if (!posts.length) throw Error('Empty or unrecognized Medium feed');
-  return posts;
+  const built = Date.parse(xml.match(/<lastBuildDate>([^<]+)<\/lastBuildDate>/i)?.[1]);
+  return { posts, built: Number.isFinite(built) ? built : 0 };
 }
 async function readPublicFeed() {
   const res = await fetch(authorFeed, {
@@ -150,24 +147,26 @@ async function blogPosts(env) {
     const obj = await env.BUCKET.get(blogKey);
     etag = obj?.etag;
     cache = await obj?.json();
-  } catch { /* The embedded first post is always available. */ }
-  if (cache?.format === feedFormat && cache.nextCheck > Date.now() && cache.posts?.length) return cache;
+  } catch { /* A public feed request can still succeed without the cache. */ }
+  if (cache?.format === feedFormat && cache.nextCheck > Date.now() && Array.isArray(cache.posts)) return cache;
   if (activeBlogRefresh) return activeBlogRefresh;
   activeBlogRefresh = (async () => {
-    let posts = cache?.posts || [firstPost], synced = cache?.synced || 0;
-    if (cache && cache.format !== feedFormat) {
-      posts = posts.map(p => p.id === firstPost.id && !p.body.includes('class="picture"') ? firstPost : p);
-    }
+    // The feed owns article text. Retain older IDs that roll off its finite window.
+    let posts = cache?.posts || [], synced = cache?.synced || 0, built = cache?.built || 0;
+    let ttl = 60000;
     try {
       const incoming = await readPublicFeed();
-      const all = new Map(posts.map((post) => [post.id, post]));
-      for (const post of incoming) all.set(post.id, post);
+      if (built && incoming.built && incoming.built < built) throw Error('Older feed snapshot');
+      const all = new Map(posts.map(post => [post.id, post]));
+      for (const post of incoming.posts) all.set(post.id, post);
       posts = [...all.values()].sort((a,b) => b.published - a.published);
+      built = incoming.built || built;
       synced = Date.now();
+      ttl = refreshMs;
     } catch (error) {
       console.warn('Blog refresh unavailable', error.message);
     }
-    const result = { format: feedFormat, posts, synced, nextCheck: Date.now() + (synced ? refreshMs : 60000) };
+    const result = { format: feedFormat, posts, synced, built, nextCheck: Date.now() + ttl };
     try {
       await env.BUCKET.put(blogKey, JSON.stringify(result), {
         onlyIf: etag ? { etagMatches: etag } : { etagDoesNotMatch: '*' },

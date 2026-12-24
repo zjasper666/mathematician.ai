@@ -334,30 +334,23 @@ function showModel(r) {
     <dl class="measure">${values.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
     ${related ? '<h3>Same model on other tests</h3>' + related : ''}
     <h3>${esc(board.name)}</h3><p>${esc(board.description)} ${esc(board.method)}</p>
-    <div class="links">${ext(board.url, icon('book') + 'Epoch AI evaluation')}<button data-info="method">Methodology and data</button></div>`);
+    <div class="links">${ext(board.url, icon('book') + 'Epoch AI evaluation')}</div>`);
 }
 function explain(kind) {
-  const all = kind === 'method',
-    chart = kind === 'graph';
+  const chart = kind === 'graph';
   openDialog(`<div class="eyebrow">Mathematician.ai · ${date(dataset.asOf)}</div>
-   <h2 id="detailTitle">${all ? 'Methodology' : chart ? 'Reading the chart' : esc(board.name)}</h2>
-   ${all ? '<p>The breakthroughs section lists new proofs, counterexamples and partial results where AI contributed to new mathematics. The other milestones section includes claims, corrections, formal checks, conjectures and competition results. Each list uses the public report or verification date. Counts describe editorial coverage. A competition score, a formalization of a known theorem, and a solution to a research problem represent different kinds of progress. Breakthroughs pair each AI model with its developer or research group. Using a company’s model does not imply the company coauthored the work. The people listed include researchers, project leads and reviewers, with their roles indicated. Large teams may list lead contributors alongside a link to the full paper. Benchmarks are ordered roughly by mathematical difficulty. Research conjectures come first, followed by research and university problems, then contests. Formal proof and answer-only tasks overlap in difficulty. The leader on one task can be far behind on another. We give each test its own ranking.</p>' : ''}
+   <h2 id="detailTitle">${chart ? 'Reading the chart' : esc(board.name)}</h2>
    ${
-     chart || all
+     chart
        ? `<h3>Progress over time</h3><p>Each dot is a new best for a lab on the selected test. Lines connect model releases, with no measurements implied between them. Dates refer to model releases. Epoch AI evaluated some earlier models retrospectively. The Tiers 1–3 chart starts in December 2024.</p>
     <p>The chart traces OpenAI, Anthropic, Google DeepMind and DeepSeek where data exist. Choose a lab in the legend to hide or restore its line. Focus or touch a point to see its score.</p>`
        : ''
    }
-   ${(all ? dataset.benchmarks : [board]).map((b) => `<h3>${esc(b.name)}</h3><p>${esc(b.description)} ${esc(b.method)} ${ext(b.url, 'Test details')}</p>`).join('')}
+   ${chart ? `<h3>${esc(board.name)}</h3>` : ''}
+   <p>${esc(board.description)} ${esc(board.method)} ${ext(board.url, 'Test details')}</p>
    <h3>Model selection</h3>
    <p>We use each model version’s highest documented effort setting in the extract. ProofBench uses the configuration reported by Vals AI. Entries without model release dates or providers are excluded. This can vary in cost across labs. The overview ranks one leader per lab. The full leaderboard includes every selected version. Exact ties share rank, with earlier releases shown first.</p>
    <p>Scores are means rounded to one decimal place. Small differences can be noise. Open any model to see the version identifier and standard error where available. Some evaluations began before a model’s public release.</p>
-   ${
-     all
-       ? `<h3>Research entries</h3><p>Each entry links to the relevant report or paper. Dates refer to a public report, submission, or revision. Status reflects the cited evidence. We review public research and indexed social posts. The source log shows the latest check and any gaps in coverage. A claim requires a primary source, and an independent check or a published resolution is labeled separately. Only the Clay Mathematics Institute can award a Millennium Prize.</p>
-    <p>“Formalized” means the source reports a machine-checked proof. “Expert checked” indicates a separate review by mathematicians. “Peer reviewed” identifies published journal work. A proof of a machine’s conjecture may come from people. The entry explains who contributed what.</p>`
-       : ''
-   }
    <div class="links"><h3>Data and attribution</h3><p>We selected, grouped, and reformatted data from ${ext(dataset.url, esc(dataset.source))}, licensed under ${ext(dataset.license, 'CC BY 4.0')}.</p><a href="./ranks.json" download>${icon('download')}Download all scores (JSON)</a></div>`);
 }
 function openFeedback(id, origin = null) {

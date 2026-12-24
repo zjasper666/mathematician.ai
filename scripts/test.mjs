@@ -80,8 +80,15 @@ click('.legend button');
 assert.equal(all('.graph polyline').length, lineCount);
 $('.point').dispatchEvent(new window.FocusEvent('focusin', { bubbles: true }));
 assert($('.tip').textContent.includes('%'));
-click('.method');
+assert.equal($('.method, [data-info="method"]'), null);
+for (const element of all('header, footer, button')) assert.doesNotMatch(element.textContent, /\bmethodology\b/i);
+click('[data-info="graph"]');
 assert($('dialog').open);
+assert.equal($('#detailTitle').textContent, 'Reading the chart');
+click('.close');
+click('[data-info="benchmark"]');
+assert.equal($('#detailTitle').textContent, data.benchmarks.find(b => b.id === 'erdos').name);
+assert.match($('#detail').textContent, /Test details/);
 click('.close');
 let sawTie = false;
 for (const v of ordered) {
@@ -93,6 +100,8 @@ for (const v of ordered) {
   assert.equal($('.shortrow .score').textContent, max);
   click('.shortrow');
   assert.equal($('.measure dd').textContent, max);
+  assert.doesNotMatch($('#detail').textContent, /\bmethodology\b/i);
+  assert.equal($('#detail [data-info="method"]'), null);
   click('.close');
   click('.toplist .textlink');
   await pause();
