@@ -229,6 +229,10 @@ export default {
     if (path === '/api/feedback') return feedback(request, env);
     if (path === '/edition.json' && request.method === 'PUT') return update(request, env);
     if (!['GET', 'HEAD'].includes(request.method)) return response({ error: 'Method not allowed' }, 405);
+    if (path === '/version.json') {
+      const { edition } = await readEdition(env);
+      return response({ repository: 'zjasper666/mathematician.ai', commit: sourceCommit, editionRevision: edition.revision });
+    }
     if (path === '/blog' || path.startsWith('/blog/')) return serveBlog(request, env, path);
     if (['/edition.json', '/tracker.json', '/ranks.json', '/research.json'].includes(path)) {
       const { edition } = await readEdition(env);

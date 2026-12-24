@@ -3,6 +3,9 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 const load = (p) => readFileSync(resolve('public', p), 'utf8');
+const data = JSON.parse(load('ranks.json'));
+const tracker = JSON.parse(load('tracker.json'));
+const percent = (score) => score.toFixed(1) + '%';
 const { window } = new JSDOM(load('index.html'), { url: 'https://localhost/' });
 Object.assign(globalThis, {
   document: window.document,
@@ -80,31 +83,28 @@ assert($('.tip').textContent.includes('%'));
 click('.method');
 assert($('dialog').open);
 click('.close');
-for (let [v, max] of [
-  ['fm4', '100.0%'],
-  ['erdos', '36.8%'],
-  ['proofbench','100.0%'],
-  ['otis','100.0%'],
-  ['math5','98.1%'],
-  ['fm13', '95.1%'],
-]) {
+let sawTie = false;
+for (const v of ordered) {
+  const { rows } = data.benchmarks.find((b) => b.id === v);
+  const max = percent(Math.max(...rows.map((r) => r.score)));
   click('[data-board="' + v + '"]');
   assert.equal($('[data-board][aria-pressed="true"]').dataset.board, v);
   assert(!$('.graph').innerHTML.includes('NaN'));
   assert.equal($('.shortrow .score').textContent, max);
   click('.shortrow');
-  assert($('#detail').textContent.includes(max));
+  assert.equal($('.measure dd').textContent, max);
   click('.close');
   click('.toplist .textlink');
   await pause();
   assert.equal(all('.datarow').length, 20);
-  if (v === 'fm4')
-    assert.deepEqual(
-      all('.datarow')
-        .slice(0, 4)
-        .map((e) => e.firstChild.textContent),
-      ['1', '1', '1', '1'],
-    );
+  // Count strictly higher raw scores so exact ties share rank even as leaders change.
+  all('.datarow').forEach((el, i) => {
+    const { score } = rows[i];
+    const expectedRank = 1 + rows.filter((r) => r.score > score).length;
+    if (expectedRank < i + 1) sawTie = true;
+    assert.equal(el.firstChild.textContent, String(expectedRank), v + ' rank ' + i);
+    assert.equal(el.querySelector('.score').textContent, percent(score));
+  });
   set('#query', 'gpt', 'input');
   assert(all('.datarow').length > 0);
   set('#query', 'notamodel', 'input');
@@ -115,6 +115,7 @@ for (let [v, max] of [
   click('[data-sort="model"]');
   click('[data-sort="score"]');
   set('#lab', 'OpenAI');
+  assert(all('.datarow').length > 0);
   assert(
     all('.labcol')
       .slice(1)
@@ -123,6 +124,7 @@ for (let [v, max] of [
   click('nav a');
   await pause();
 }
+assert(sawTie, 'The benchmark sample should exercise tied ranks');
 for (const k of ['solved', 'limitations', 'conjectures']) {
   click('.feature.' + k);
   await pause();
@@ -150,13 +152,24 @@ click('.menu');
 assert(!$('nav').classList.contains('open'));
 for (const n of all('img')) assert(existsSync('public/' + n.getAttribute('src')));
 console.log('DOM integration tests passed');
-click('.shortrow');
-const model = $('#detailTitle').textContent;
+// New top models may have been tested on only one benchmark.
+click('[data-board="fm13"]');
+click('.toplist .textlink');
+await pause();
+const fm13 = data.benchmarks.find((b) => b.id === 'fm13');
+const comparable = fm13.rows.find((r) => data.benchmarks.some(
+  (b) => b !== fm13 && b.rows.some((other) => other.model === r.model && other.provider === r.provider),
+));
+assert(comparable, 'Expected a model with results across multiple benchmarks');
+set('#query', comparable.model, 'input');
+click('.datarow[data-model="' + fm13.rows.indexOf(comparable) + '"]');
+const targetBoard = new URLSearchParams($('.other-score').hash.split('?')[1]).get('benchmark');
 click('.other-score');
 await pause();
 assert($('dialog').open);
-assert.equal($('#detailTitle').textContent, model);
-assert.notEqual($('[data-board][aria-pressed="true"]').dataset.board, 'fm13');
+assert.equal($('#detailTitle').textContent, comparable.model);
+assert.notEqual(targetBoard, 'fm13');
+assert.equal($('[data-board][aria-pressed="true"]').dataset.board, targetBoard);
 click('.close');
 const research = JSON.parse(load('research.json'));
 const entries = Object.values(research).flat();
@@ -170,12 +183,11 @@ for (const group of Object.values(research)) {
     item.sources.forEach((source) => assert.equal(new URL(source.url).protocol, 'https:'));
   });
 }
-const data = JSON.parse(load('ranks.json'));
 for (const b of data.benchmarks) {
   assert(b.rows.length > 0);
   assert.equal(new Set(b.rows.map((r) => r.model)).size, b.rows.length);
   b.rows.forEach((r, i) => {
-    assert(r.score >= 0 && r.score <= 100 && (Number.isFinite(r.stderr) ? r.stderr >= 0 : b.id === 'proofbench' && r.stderr === null));
+    assert(Number.isFinite(r.score) && r.score >= 0 && r.score <= 100 && (Number.isFinite(r.stderr) ? r.stderr >= 0 : b.id === 'proofbench' && r.stderr === null));
     assert(r.date <= data.asOf && (r.evaluated ? r.evaluated <= data.asOf : b.id === 'proofbench'));
     if (i) assert(b.rows[i - 1].score >= r.score);
   });
@@ -185,12 +197,14 @@ console.log('Research metadata, cross-benchmark links and rankings passed');
 click('nav a[href="#problems"]');
 await pause();
 assert(all('.problem-row').length >= 13);
+assert.equal(all('.problem-row').length, tracker.problems.length);
 set('#group', 'clay');
 assert.equal(all('.problem-row').length, 7);
 set('#group', 'other');
+const otherProblems = all('.problem-row').length;
 set('#query', 'exotic', 'input');
-assert.equal(all('.problem-row').length, 1);
-click('.problem-row a');
+assert(all('.problem-row').length < otherProblems);
+click('.problem-row a[href="#problems/exotic-4-sphere"]');
 await pause();
 assert.match($('#detailTitle').textContent, /4-spheres/);
 assert(all('.timeline li').length >= 5);
@@ -200,7 +214,9 @@ set('#group', 'pins');
 assert.equal(all('.problem-row').length, 1);
 click('nav a[href="#updates"]');
 await pause();
-assert.equal(all('.sources details').length, 7);
+assert(tracker.coverage.length >= 7);
+assert.deepEqual(all('.sources summary').map((el) => el.firstChild.textContent), tracker.coverage.map((c) => c.name));
+assert.deepEqual(all('.sources .state').map((el) => el.textContent), tracker.coverage.map((c) => c.status));
 set('#scope', 'pins');
 assert(all('.news article').length >= 2);
 click('.news article a');
@@ -211,7 +227,7 @@ console.log('Tracker navigation, filtering, timeline and follow tests passed');
 
 click('nav a[href^="#overview"]');
 await pause();
-const milestones = JSON.parse(load('tracker.json')).timeline.sort((a, b) => b.date.localeCompare(a.date));
+const milestones = tracker.timeline.sort((a, b) => b.date.localeCompare(a.date));
 const discoveries = milestones.filter((m) => m.discovery);
 const other = milestones.filter((m) => !m.discovery);
 const ids = (entries) => entries.map((m) => m.id);
@@ -226,9 +242,11 @@ assert.equal($('#other h2 span').textContent, String(other.length));
 assert.equal($('[data-event][open]'), null);
 assert.equal(all('.imo-comparison a').length, 3);
 click('[data-board="fm13"]');
+const cohorts = Object.groupBy(fm13.rows, (r) => r.date.slice(0, 4));
+assert(Object.keys(cohorts).length >= 2);
 assert.deepEqual(
-  all('.cohorts strong').map((el) => el.textContent),
-  ['14.7%', '74.0%', '95.1%'],
+  all('.cohorts > div').map((el) => [el.querySelector('span').textContent, el.querySelector('strong').textContent]),
+  Object.keys(cohorts).sort().map((year) => [year, percent(Math.max(...cohorts[year].map((r) => r.score)))]),
 );
 click('[data-board="erdos"]');
 for (const m of milestones) {
@@ -296,9 +314,9 @@ assert.equal(shown().length, milestones.length);
 assert.equal($('#result-type').value, '');
 assert.equal($('#result-year').value, 'all');
 set('#result-search', 'erdos unit distance', 'input');
-assert.equal($('#breakthroughs [data-event]').dataset.event, 'unit-distance');
+assert(shown('#breakthroughs').includes('unit-distance'));
 assert.equal(
-  $('#breakthroughs .references a').href,
+  $('#breakthroughs [data-event="unit-distance"] .references a').href,
   'https://openai.com/index/model-disproves-discrete-geometry-conjecture/',
 );
 set('#result-search', '', 'input');

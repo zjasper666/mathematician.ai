@@ -9,13 +9,13 @@ We welcome contributions throughout the website. Examples include clearer explan
 3. Run `npm test`. For interface changes, check a phone-sized screen and a desktop screen, including keyboard controls. Add a regression test for a bug when practical.
 4. Open a pull request against main. Describe the user impact, changes and checks. For visual changes include before and after screenshots without personal information.
 
-Maintainers review pull requests before merging. Publishing the website and editing the live research edition are separate steps.
+Jasper reviews contributions before merging. His merges into `main` start deployment checks. Keep production configuration out of your changes. The [live version](https://mathematician.ai/version.json) identifies the deployed code and research revision.
 
 ## Propose a result or correction
 
 Link to a primary paper, proof archive, expert check or official correction. Give the public date, exact scope, AI model and provider if known, and human contributors with their roles. Distinguish a manuscript claim from a checked formal statement, independent mathematical review and any prize decision. Include the existing entry URL for corrections. Preserve historical milestones and add dated follow-ups.
 
-A proposal can use an issue or a pull request with the smallest relevant change to the public JSON snapshot. Avoid unrelated changes to scores or review dates. Do not edit the generated repository comparison data manually.
+A proposal can use an issue or a pull request with the smallest relevant change to the public JSON snapshot. Avoid unrelated changes to scores or review dates. Do not edit the generated repository comparison data or `.github/edition.json`. The publisher checks the proposed changes against the live edition and primary sources before signing an update. Conflicts require reconciliation and never replace a newer edition.
 
 ## Privacy
 

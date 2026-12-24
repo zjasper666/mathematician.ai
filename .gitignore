@@ -15,3 +15,7 @@ edition*.json
 *.pem
 *.key
 *.log
+ops/
+scripts/edition.py
+UPDATE.md
+!.github/edition.json
