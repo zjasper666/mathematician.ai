@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fafbf9" />
+    <meta
+      name="description"
+      content="Browse AI breakthroughs in mathematics across all years. Explore proof ideas, human contributions, verification and original sources."
+    />
+    <title>How good is AI as a mathematician? | Mathematician.ai</title>
+    <link rel="icon" href="./assets/mark.svg" />
+    <link rel="preload" href="./assets/sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/serif.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./app.js" type="module"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap navrow">
+        <a class="brand" href="#overview"
+          ><img width="35" height="35" alt="" src="assets/mark.svg" /><span
+            >Mathematician<span>.ai</span></span
+          ></a
+        >
+        <nav aria-label="Primary" id="nav">
+          <a href="#overview" aria-current="page">Progress</a>
+          <a href="#problems">Major problems</a>
+          <a href="#updates">Updates</a>
+          <a href="#leaderboard">Leaderboard</a>
+          <a href="#solved">Solutions</a>
+          <a href="#limitations">Limitations</a>
+          <a href="#conjectures">Conjectures</a>
+          <a href="/blog">Blog</a>
+          <a href="#updates/openai" class="mobile-extra">OpenAI Math archive</a>
+          <button class="mobile-extra" data-feedback="website">Share feedback</button>
+        </nav>
+        <a href="/blog" class="mobile-blog">Blog</a>
+        <button class="btn method" data-info="method">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+          >Methodology
+        </button>
+        <button class="menu" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <section id="hero">
+        <div class="intro">
+          <h1>How good is AI <span>as a <em>mathematician?</em></span></h1>
+          <div class="review-meta">
+            <div id="updated" class="updated"></div>
+            <span class="maintainer">Maintained by
+              <a href="https://www.linkedin.com/in/yuezhang95" target="_blank" rel="noopener noreferrer"
+                aria-label="Jasper Zhang on LinkedIn">Jasper Zhang
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <rect width="24" height="24" rx="3" fill="#0a66c2" stroke="none" />
+                  <path fill="white" stroke="none" d="M4 9h3.4v11H4zM5.7 3.6a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM9.6 9h3.2v1.5h.05c.5-.9 1.6-1.8 3.3-1.8 3.5 0 4.1 2.2 4.1 5.2V20h-3.4v-5.4c0-1.3 0-3-1.85-3-1.9 0-2 1.45-2 2.9V20H9.6Z"/>
+                </svg>
+              </a>
+            </span>
+          </div>
+        </div>
+        <img class="klein-bottle" src="assets/klein-bottle.webp" width="1080" height="491"
+          fetchpriority="high" title="Klein bottle"
+          alt="A glass Klein bottle whose neck passes through its side and rejoins its base." />
+      </section>
+      <div id="view"><noscript>Enable JavaScript to explore model scores and research.</noscript></div>
+    </main>
+    <aside class="wrap contribute" aria-label="Community">
+      <div><h2>Help improve Mathematician.ai</h2>
+        <p>Suggest a feature, report a bug or share a missing result.</p>
+      </div>
+      <div class="contribute-links">
+        <button class="btn" data-feedback="website">Share feedback</button>
+        <a class="btn" href="https://github.com/zjasper666/mathematician.ai" target="_blank" rel="noopener noreferrer">Contribute on GitHub</a>
+      </div>
+    </aside>
+    <footer>
+      <div class="wrap bottom">
+        <a class="brand" href="#overview"
+          ><img width="27" height="27" src="assets/mark.svg" alt="" /><span
+            >Mathematician<span>.ai</span></span
+          ></a
+        >
+        <div class="footerlinks">
+          <a href="https://epoch.ai/benchmarks/use-this-data" rel="noopener" target="_blank"
+            >Benchmark data by Epoch AI</a
+          ><button data-info="method">Methodology</button><a href="#updates/openai">OpenAI Math archive</a><a href="ranks.json" download>Download scores</a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="detailTitle">
+      <div class="detail" id="detail"></div>
+      <button class="close" aria-label="Close" autofocus>
+        <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg>
+      </button>
+    </dialog>
+  </body>
+</html>

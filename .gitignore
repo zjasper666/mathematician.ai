@@ -1,0 +1,17 @@
+node_modules/
+*.tmp
+*.pyc
+__pycache__/
+.DS_Store
+dist/
+edition*.json
+
+.env*
+.dev.vars*
+.openai/
+.wrangler/
+*.sqlite*
+*.db
+*.pem
+*.key
+*.log

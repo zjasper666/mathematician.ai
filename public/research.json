@@ -1,0 +1,1408 @@
+{
+  "solved": [
+    {
+      "id": "vatter-composition-unimodality",
+      "title": "Rank-unimodality of composition ideals",
+      "date": "2026-12-22",
+      "field": "Enumerative combinatorics",
+      "system": "OpenAI Codex GPT-6.2 Sol and GPT-6.3 Astra",
+      "status": "Lean checked; expert review pending",
+      "summary": "An AI-led project claims Vatter’s Conjecture 2.6 for every finite composition and proves a stronger tail ratio inequality.",
+      "detail": "The argument splits at a maximal part in both orders and uses exact certificates to control the ranks where one side rises while the other falls. Lean checks the unrestricted theorem with standard axioms, but the release reports no human mathematical review.",
+      "sources": [
+        {
+          "name": "Ari · Hexagon",
+          "url": "https://hexagonmath.org/2612.05927v1"
+        },
+        {
+          "name": "Lean release",
+          "url": "https://github.com/barislabs/vatter-unimodality/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "pelczynski-auerbach-counterexample",
+      "title": "A Banach space with no complete Auerbach system",
+      "date": "2026-12-19",
+      "field": "Functional analysis",
+      "system": "Google Antigravity listed for the Lean submission, model unknown",
+      "status": "Concrete example Lean checked",
+      "summary": "A weighted Read-type norm on c₀ supplies a counterexample to Pełczyński’s Auerbach-basis question.",
+      "detail": "The Lean development checks the explicit c₀ obstruction. The manuscript’s more general result for real spaces containing c₀ is not included in that formal scope, and the preprint is not refereed.",
+      "sources": [
+        {
+          "name": "Cucimacra · Hexagon",
+          "url": "https://hexagonmath.org/2612.04113v2"
+        },
+        {
+          "name": "Lean release",
+          "url": "https://github.com/Gigrise/separable-banach-no-auerbach-basis/releases/tag/v2"
+        },
+        {
+          "name": "Open Math Agents · submission record",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/304371"
+        }
+      ]
+    },
+    {
+      "id": "bsd-rank",
+      "title": "BSD rank equality over ℚ in Lean",
+      "field": "Number theory",
+      "date": "2026-12-19",
+      "system": "OpenAI · unnamed internal model",
+      "status": "Lean checked · Clay active · no prize",
+      "summary": "OpenAI’s formal proof addresses the rank statement in Clay’s problem. All eight independent checks passed. Clay lists BSD as active and has not awarded a prize.",
+      "detail": "OpenAI released a proposed proof of the rank equality on December 19. This is the statement Andrew Wiles specified for the Millennium Prize. The first nonzero term in the expansion at s = 1 gives the rank through its exponent. The refined conjecture also predicts that term’s coefficient, which remains undetermined in general over ℚ. OpenAI attributes the manuscripts and formal proofs to an unnamed internal model. On December 20 Andrew Sutherland, assisted by Claude Code, reported that all eight independent checks of the formal rank statement passed. Clay acknowledged the proposal on December 23. Human mathematical review is ongoing and no prize has been awarded.",
+      "sources": [
+        {
+          "name": "OpenAI Math",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+        },
+        {
+          "name": "OpenAI · scope of the Lean proofs",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
+          "name": "Andrew Wiles · official problem statement, p. 2",
+          "url": "https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf#page=2"
+        },
+        {
+          "name": "Clay Mathematics Institute · December 23 update",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+        }
+      ]
+    },
+    {
+      "id": "bsd-global-function-fields",
+      "title": "Full BSD formula over global function fields",
+      "field": "Arithmetic geometry",
+      "date": "2026-12-19",
+      "system": "OpenAI · unnamed internal model",
+      "status": "Lean checked · distinct from BSD over ℚ",
+      "summary": "OpenAI’s separate formal result over global function fields covers both the rank and the leading coefficient. All eight independent checks of this statement passed.",
+      "detail": "OpenAI reports both parts of the formula over global function fields in its paper on the Tate conjecture. The Lean statement also includes finiteness of the Tate–Shafarevich group. This result concerns a different base field, so it leaves the refined formula over the rational numbers open in general. OpenAI credits an unnamed internal model. Andrew Sutherland at MIT, assisted by Claude Code, reported eight successful checks of the function-field statement on December 20. This check is separate from the rank result over ℚ.",
+      "sources": [
+        {
+          "name": "OpenAI Math",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+        },
+        {
+          "name": "OpenAI · scope of the Lean proofs",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
+          "name": "OpenAI · Tate conjecture manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · model attribution",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "sha-number-fields",
+      "title": "Finiteness of Tate–Shafarevich groups",
+      "date": "2026-12-19",
+      "field": "Arithmetic geometry",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal theorem gives finiteness over every number field. It also identifies each prime’s Selmer corank with the rank of the rational points. This settles a finiteness condition in BSD while leaving the leading coefficient over ℚ open in general.",
+      "detail": "Can the group measuring failures of a local-to-global principle be infinite for an abelian variety over a number field? The formal theorem gives finiteness over every number field. It also identifies each prime’s Selmer corank with the rank of the rational points. This settles a finiteness condition in BSD while leaving the leading coefficient over ℚ open in general. OpenAI attributes the work to an unnamed internal model. By December 20, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "elliptic-rh",
+      "title": "Riemann hypothesis for elliptic curves over ℚ",
+      "date": "2026-12-19",
+      "field": "Number theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The rank argument puts every zero on the line with real part 1 in the elliptic normalization. The paper goes on to higher symmetric powers. Those extensions fall outside the checked theorem.",
+      "detail": "Where can the zeros of a rational elliptic curve’s completed L-function lie? The rank argument puts every zero on the line with real part 1 in the elliptic normalization. The paper goes on to higher symmetric powers. Those extensions fall outside the checked theorem. OpenAI attributes the work to an unnamed internal model. By December 20, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement. Sutherland extracted this particular statement from the rank development for a separate test.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "farb-mosher-surface-subgroups",
+      "title": "Convex cocompact surface subgroups",
+      "date": "2026-12-18",
+      "field": "Geometric topology",
+      "system": "OpenAI GPT-5.6 Sol (initial construction)",
+      "status": "Preliminary preprint",
+      "summary": "Webb and Wright construct a convex cocompact closed-surface subgroup in the mapping class group of the five-punctured sphere.",
+      "detail": "The construction yields hyperbolic surface-by-surface groups across all fibre genera at least two. The authors credit an AI-generated construction followed by substantial human and AI work; the deposited version is preliminary and not formally verified.",
+      "sources": [
+        {
+          "name": "Webb and Wright · Hexagon",
+          "url": "https://hexagonmath.org/2612.04070v1"
+        },
+        {
+          "name": "Webb and Wright · AI methodology, pp. 2–3",
+          "url": "https://hexagonmath.org/pdf/2612.04070v1#page=2"
+        }
+      ]
+    },
+    {
+      "id": "shukla-hypercube-rips",
+      "title": "Shukla’s hypercube collapsibility conjecture",
+      "date": "2026-12-16",
+      "field": "Topological combinatorics",
+      "system": "AFTD with OpenAI GPT-6.2 Astra",
+      "status": "Lean checked",
+      "summary": "An autonomous proof campaign found that the Vietoris–Rips complex of the n-cube at scale r has exact collapsibility number 2ʳ for every 1 ≤ r < n.",
+      "detail": "The proof doubles a close-skew set-pair system by reversing the pairs, applies an exterior-algebra bound and converts it into collapses of every induced subcomplex. The authors audited the significance but say no field expert has yet blind-reviewed the results.",
+      "sources": [
+        {
+          "name": "AFTD paper",
+          "url": "https://arxiv.org/abs/2612.25922"
+        },
+        {
+          "name": "Public Lean result",
+          "url": "https://rainwangphy.github.io/aftd-platform/d/shukla_hypercube_rips_collapsibility/"
+        },
+        {
+          "name": "AFTD · models and campaign dates",
+          "url": "https://arxiv.org/html/2612.25922v1#S7.SS4"
+        }
+      ]
+    },
+    {
+      "id": "three-body-pspace-hard",
+      "title": "The three-body problem is computationally hard",
+      "date": "2026-12-14",
+      "field": "Dynamical systems and complexity theory",
+      "system": "OpenAI GPT-6.2 Astra and Anthropic Claude Fable 5.2",
+      "status": "Lean verified preprint",
+      "summary": "AI found a reduction showing that approximate prediction of three-body motion is PSPACE-hard, even for planar collision-free trajectories and fixed prediction time.",
+      "detail": "The construction realizes logical operations through the gravitational deflections of two bodies orbiting a heavier third body. The authors report a Lean verification; the result is a computational hardness theorem, not a closed-form solution of arbitrary three-body motion.",
+      "sources": [
+        {
+          "name": "Doron-Arad and Mossel · arXiv",
+          "url": "https://arxiv.org/abs/2612.22767"
+        },
+        {
+          "name": "Model and author roles · p. 12",
+          "url": "https://arxiv.org/pdf/2612.22767#page=12"
+        }
+      ]
+    },
+    {
+      "id": "beal",
+      "title": "Beal’s conjecture",
+      "date": "2026-12-14",
+      "field": "Number theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal proof forces a common prime even when the exponents differ. With equal exponents, reducing the bases to a coprime triple recovers Fermat’s Last Theorem. The Lean argument differs from the manuscript. Other equations in the paper need separate assessment.",
+      "detail": "If xⁱ + yʲ = zᵏ with positive integer bases and three exponents at least 3, must the bases share a prime factor? The formal proof forces a common prime even when the exponents differ. With equal exponents, reducing the bases to a coprime triple recovers Fermat’s Last Theorem. The Lean argument differs from the manuscript. Other equations in the paper need separate assessment. OpenAI attributes the work to an unnamed internal model. By December 15, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/385.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/beal/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "dedekind-erh",
+      "title": "Extended Riemann hypothesis for Dedekind zeta functions",
+      "date": "2026-12-12",
+      "field": "Number theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal result places these zeros on the critical line. Choosing the rational numbers gives the classical Riemann hypothesis. The companion statement for Artin L-functions also allows poles on that line. Clay’s evaluation of the Millennium problem is a separate process.",
+      "detail": "For every number field, must all zeros of its zeta function in the critical strip have real part ½? The formal result places these zeros on the critical line. Choosing the rational numbers gives the classical Riemann hypothesis. The companion statement for Artin L-functions also allows poles on that line. Clay’s evaluation of the Millennium problem is a separate process. OpenAI attributes the work to an unnamed internal model. By December 14, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement. Levent Alpöge separately announced work with Claude. The repository acknowledges parallel work.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/384.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/erh/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "effective-abc",
+      "title": "The abc conjecture with effective bounds",
+      "date": "2026-12-12",
+      "field": "Number theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The proof bounds c by a constant times that product raised to 1 + ε. For positive rational ε, the argument reduces finding the best constant to a finite search with an explicit cutoff. The existence of this search gives no guarantee that it is fast.",
+      "detail": "How large can c be compared with the product of the distinct prime factors of abc when a + b = c and a, b and c are coprime positive integers? The proof bounds c by a constant times that product raised to 1 + ε. For positive rational ε, the argument reduces finding the best constant to a finite search with an explicit cutoff. The existence of this search gives no guarantee that it is fast. OpenAI attributes the work to an unnamed internal model. By December 15, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/383.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/abc/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "effective-vojta",
+      "title": "Effective Vojta inequality in bounded degree",
+      "date": "2026-12-12",
+      "field": "Diophantine geometry",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "For points of bounded degree on smooth proper varieties with a normal crossings boundary, the formal inequality counts each prime of contact once. The construction computes a proper closed exceptional set and the additive constant from a finite description.",
+      "detail": "Can Vojta’s height inequality hold with a computable exceptional set and constant? For points of bounded degree on smooth proper varieties with a normal crossings boundary, the formal inequality counts each prime of contact once. The construction computes a proper closed exceptional set and the additive constant from a finite description. OpenAI attributes the work to an unnamed internal model. By December 15, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/383.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/vojta/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "strong-bombieri-lang",
+      "title": "Strong Bombieri–Lang for varieties of general type",
+      "date": "2026-12-12",
+      "field": "Diophantine geometry",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The argument isolates the positive-dimensional subvarieties that are not of general type in a proper closed subset. Outside it only finitely many rational points remain over each finitely generated field of characteristic zero. This leaves open uniform bounds in terms of genus and number field alone.",
+      "detail": "Where can infinitely many rational points on a projective variety of general type accumulate? The argument isolates the positive-dimensional subvarieties that are not of general type in a proper closed subset. Outside it only finitely many rational points remain over each finitely generated field of characteristic zero. This leaves open uniform bounds in terms of genus and number field alone. OpenAI attributes the work to an unnamed internal model. By December 15, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/383.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/vojta/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "effective-zilber-pink",
+      "title": "Effective Zilber–Pink for mixed Shimura varieties",
+      "date": "2026-12-12",
+      "field": "Diophantine geometry",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "For a fixed projective embedding, the result bounds the total degree of the optimal subvarieties using the degree of the input. For the stated canonical models over the algebraic numbers it also gives a procedure to list them with their special closures.",
+      "detail": "Can one bound and identify all the optimal subvarieties that account for unexpectedly large intersections? For a fixed projective embedding, the result bounds the total degree of the optimal subvarieties using the degree of the input. For the stated canonical models over the algebraic numbers it also gives a procedure to list them with their special closures. OpenAI attributes the work to an unnamed internal model. By December 19, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement. A supplementary single-process replay of the whole build did not finish. The independent lean4lean replay passed.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/383.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/zilber-pink/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "schanuel",
+      "title": "Schanuel’s conjecture over the complex numbers",
+      "date": "2026-12-12",
+      "field": "Transcendence theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The lower bound is the number of inputs linearly independent over the rationals. The proof relates this count to a rank of differentials. One consequence is that no nonzero polynomial with rational coefficients vanishes at the pair (e, π).",
+      "detail": "How many algebraically independent quantities must occur among complex numbers and their exponentials? The lower bound is the number of inputs linearly independent over the rationals. The proof relates this count to a rank of differentials. One consequence is that no nonzero polynomial with rational coefficients vanishes at the pair (e, π). OpenAI attributes the work to an unnamed internal model. By December 19, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement. A supplementary single-process replay of the whole build did not finish. The independent lean4lean replay passed.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/schanuel/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "four-exponentials",
+      "title": "The four exponentials conjecture",
+      "date": "2026-12-12",
+      "field": "Transcendence theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formalized result forces at least one of the four values to be transcendental. It appears as a distinct consequence in the same release as the complex Schanuel theorem.",
+      "detail": "If two pairs of complex numbers are each linearly independent over ℚ, can all four exponentials of their pairwise products be algebraic? The formalized result forces at least one of the four values to be transcendental. It appears as a distinct consequence in the same release as the complex Schanuel theorem. OpenAI attributes the work to an unnamed internal model. By December 19, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement. A supplementary single-process replay of the whole build did not finish. The independent lean4lean replay passed.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/schanuel/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "padic-schanuel",
+      "title": "The p-adic Schanuel conjecture",
+      "date": "2026-12-12",
+      "field": "Transcendence theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "For every prime, the formal theorem relates rational linear rank to algebraic independence of the inputs and their exponentials on the open disk where the p-adic exponential converges. The restriction to that disk matters.",
+      "detail": "Does Schanuel’s lower bound survive when distance is measured using powers of a prime? For every prime, the formal theorem relates rational linear rank to algebraic independence of the inputs and their exponentials on the open disk where the p-adic exponential converges. The restriction to that disk matters. OpenAI attributes the work to an unnamed internal model. By December 14, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "leopoldt-gross-kuzmin",
+      "title": "The Leopoldt and Gross–Kuz’min conjectures",
+      "date": "2026-12-12",
+      "field": "Number theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The p-adic logarithm results yield Leopoldt’s regulator rank and the Gross–Kuz’min formula for local norms of p-units for every number field and prime. Gross’s stronger leading-term formula falls outside these checks.",
+      "detail": "Do global units and local norms have the predicted ranks at every prime? The p-adic logarithm results yield Leopoldt’s regulator rank and the Gross–Kuz’min formula for local norms of p-units for every number field and prime. Gross’s stronger leading-term formula falls outside these checks. OpenAI attributes the work to an unnamed internal model. By December 14, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "odd-zeta-independence",
+      "title": "Algebraic independence of π and the odd zeta values",
+      "date": "2026-12-12",
+      "field": "Number theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal result gives joint algebraic independence. Even for a finite selection and coefficients that are algebraic numbers, a polynomial vanishing on that selection must be identically zero.",
+      "detail": "Can π, ζ(3), ζ(5) and the other positive odd zeta values above 1 satisfy a polynomial relation? The formal result gives joint algebraic independence. Even for a finite selection and coefficients that are algebraic numbers, a polynomial vanishing on that selection must be identically zero. OpenAI attributes the work to an unnamed internal model. By December 14, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "multiple-zeta-basis",
+      "title": "Hoffman’s basis and Zagier’s dimension formula",
+      "date": "2026-12-12",
+      "field": "Number theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal theorem uses indices composed only of 2s and 3s. These values form a basis over both the rationals and the algebraic numbers. Counting the words gives the dimension in weight w as the coefficient of tʷ in 1/(1 − t² − t³).",
+      "detail": "Which multiple zeta values form a basis, and how many independent values occur at each weight? The formal theorem uses indices composed only of 2s and 3s. These values form a basis over both the rationals and the algebraic numbers. Counting the words gives the dimension in weight w as the coefficient of tʷ in 1/(1 − t² − t³). OpenAI attributes the work to an unnamed internal model. By December 14, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "curve-period-approximation",
+      "title": "Sharp rational approximation for periods of curves",
+      "date": "2026-12-12",
+      "field": "Number theory",
+      "status": "Lean checked · MIT",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "Every irrational real number in the specified field of iterated integrals on smooth algebraic curves has exponent two. The theorem also bounds polynomial approximation for transcendental elements. The October result for π alone is an earlier milestone.",
+      "detail": "Does the optimal rational approximation exponent for π extend to a wider class of numbers defined by integration? Every irrational real number in the specified field of iterated integrals on smooth algebraic curves has exponent two. The theorem also bounds polynomial approximation for transcendental elements. The October result for π alone is an earlier milestone. OpenAI attributes the work to an unnamed internal model. By December 14, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+        },
+        {
+          "name": "Andrew Sutherland · MIT verification",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        },
+        {
+          "name": "OpenAI · research and credits",
+          "url": "https://github.com/openai/math/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "id": "local-smoothing",
+      "title": "Sogge’s local smoothing conjecture",
+      "date": "2026-10-26",
+      "field": "Harmonic analysis",
+      "system": "OpenAI internal models",
+      "status": "Formalized",
+      "summary": "OpenAI released a proof that the most extreme focusing of a wave must be short-lived, in every Euclidean spatial dimension from two up.",
+      "detail": "The proof connects a question about waves to a nonlinear equation from a different area of analysis. OpenAI released its models’ argument and a Lean formalization. Xiangyu Wang later wrote an exposition explaining the link for harmonic analysts. The result concerns waves in flat space.",
+      "sources": [
+        {
+          "name": "OpenAI research announcement",
+          "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+        },
+        {
+          "name": "Wang’s exposition",
+          "url": "https://arxiv.org/abs/2611.30274"
+        }
+      ]
+    },
+    {
+      "id": "catalan-constant",
+      "title": "Irrationality of Catalan’s constant",
+      "date": "2026-10-06",
+      "field": "Number theory",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal statement rules out every rational value for Catalan’s constant. Irrationality alone does not imply transcendence.",
+      "detail": "Can the alternating sum of the reciprocal squares of the odd positive integers be rational? The formal statement rules out every rational value for Catalan’s constant. Irrationality alone does not imply transcendence. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/005.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "pi-exponent",
+      "title": "The irrationality exponent of π is 2",
+      "date": "2026-10-06",
+      "field": "Number theory",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "For every exponent above two, only finitely many reduced fractions approximate π that closely. Combined with the general approximation bound, this gives exponent exactly two. A further claim about the Flint Hills series lies outside the selected theorem.",
+      "detail": "Can rational approximations to π beat the exponent two by any fixed amount infinitely often? For every exponent above two, only finitely many reduced fractions approximate π that closely. Combined with the general approximation bound, this gives exponent exactly two. A further claim about the Flint Hills series lies outside the selected theorem. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/017.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "koebe-circle-domain",
+      "title": "Koebe’s circle domain conjecture",
+      "date": "2026-10-06",
+      "field": "Complex analysis",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal result gives a circle domain representative without a bound on the number of complementary components. Rigidity of such maps is a separate statement under a removable-boundary assumption.",
+      "detail": "Can every domain on the Riemann sphere be mapped conformally onto one whose complementary components are round disks or points? The formal result gives a circle domain representative without a bound on the number of complementary components. Rigidity of such maps is a separate statement under a removable-boundary assumption. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Koebes-Circle-Domain-Conjecture-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/071.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "falconer-distance",
+      "title": "The Falconer distance conjecture",
+      "date": "2026-10-06",
+      "field": "Geometric measure theory",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "For a compact subset of d-dimensional Euclidean space with Hausdorff dimension strictly greater than d/2, its distance set has positive Lebesgue measure. The statement covers all d ≥ 2 and leaves the equality case outside the hypothesis.",
+      "detail": "When must the distances between points of a fractal occupy a set of positive length? For a compact subset of d-dimensional Euclidean space with Hausdorff dimension strictly greater than d/2, its distance set has positive Lebesgue measure. The statement covers all d ≥ 2 and leaves the equality case outside the hypothesis. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/073.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "mahler-volume",
+      "title": "The symmetric and general Mahler conjectures",
+      "date": "2026-10-06",
+      "field": "Convex geometry",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The general statement gives simplices as the equality cases after optimizing the center. With central symmetry, the extremizers are linear images of Hanner bodies. The formal statements cover the geometric inequalities. The accompanying functional versions require separate assessment.",
+      "detail": "Which convex bodies minimize the product of their volume and the volume of their polar? The general statement gives simplices as the equality cases after optimizing the center. With central symmetry, the extremizers are linear images of Hanner bodies. The formal statements cover the geometric inequalities. The accompanying functional versions require separate assessment. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/087.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "borsuk-nine",
+      "title": "Borsuk’s covering problem in dimension nine",
+      "date": "2026-10-06",
+      "field": "Discrete geometry",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The construction represents lines in four dimensions by their orthogonal projection matrices. These form a compact set in a nine-dimensional affine space for which ten smaller-diameter pieces cannot suffice.",
+      "detail": "Can every bounded set in nine dimensions be covered by ten sets of strictly smaller diameter? The construction represents lines in four dimensions by their orthogonal projection matrices. These form a compact set in a nine-dimensional affine space for which ten smaller-diameter pieces cannot suffice. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/A-nine-dimensional-counterexample-to-Borsuks-covering-assertion-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/156.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "list-hadwiger",
+      "title": "A linear list-coloring bound for graph minors",
+      "date": "2026-10-06",
+      "field": "Graph theory",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The theorem allows an absolute constant C multiplying the largest clique-minor order. It applies even when each vertex must use a color from its own list. The ordinary coloring conjecture with constant one has separate counterexamples.",
+      "detail": "Can one bound list chromatic number by a fixed multiple of the largest complete minor’s order? The theorem allows an absolute constant C multiplying the largest clique-minor order. It applies even when each vertex must use a color from its own list. The ordinary coloring conjecture with constant one has separate counterexamples. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/A-linear-list-coloring-bound-in-terms-of-the-Hadwiger-number-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/157.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "erdos-reciprocal-progressions",
+      "title": "Erdős’s reciprocal-sum conjecture",
+      "date": "2026-10-06",
+      "field": "Additive combinatorics",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal theorem produces progressions of every finite length with positive common difference. The paper’s stronger quantitative bounds on progression-free sets are outside that checked statement.",
+      "detail": "Must a set of positive integers with divergent reciprocal sum contain arbitrarily long arithmetic progressions? The formal theorem produces progressions of every finite length with positive common difference. The paper’s stronger quantitative bounds on progression-free sets are outside that checked statement. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/159.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "sidorenko",
+      "title": "A counterexample to Sidorenko’s conjecture",
+      "date": "2026-10-06",
+      "field": "Graph theory",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal counterexample uses a connected bipartite graph with 35 vertices and 66 edges and a host in which its homomorphism density falls below the proposed lower bound. The related forcing conjecture is outside this particular test.",
+      "detail": "Does every bipartite pattern occur at least as often as random edge density predicts? The formal counterexample uses a connected bipartite graph with 35 vertices and 66 edges and a host in which its homomorphism density falls below the proposed lower bound. The related forcing conjecture is outside this particular test. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/161.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "ryser-cover",
+      "title": "Counterexamples to Ryser’s covering conjecture",
+      "date": "2026-10-06",
+      "field": "Combinatorics",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "For every sufficiently large prime q, a balanced construction with q + 1 parts requires q + 1 vertices to meet all edges. Even equal part sizes do not restore the proposed bound.",
+      "detail": "Must every intersecting r-partite r-uniform hypergraph have a vertex cover of size at most r − 1? For every sufficiently large prime q, a balanced construction with q + 1 parts requires q + 1 vertices to meet all edges. Even equal part sizes do not restore the proposed bound. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/162.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "circulant-hadamard",
+      "title": "The circulant Hadamard conjecture",
+      "date": "2026-10-06",
+      "field": "Combinatorics",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal classification allows only sizes one and four. A second statement restricts even Barker sequences to lengths two and four. It leaves the odd-length classification to a separate argument.",
+      "detail": "Which square sign matrices with mutually orthogonal rows can be generated by cyclic shifts of a single row? The formal classification allows only sizes one and four. A second statement restricts even Barker sequences to lengths two and four. It leaves the odd-length classification to a separate argument. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-circulant-Hadamard-conjecture-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/179.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "kaplansky-zero-divisors",
+      "title": "Kaplansky’s zero-divisor conjecture",
+      "date": "2026-10-06",
+      "field": "Algebra",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The construction provides a finitely presented torsion-free group and two explicit nonzero elements of its group algebra over the two-element field whose product vanishes. One such example disproves the universal assertion.",
+      "detail": "Can the product of two nonzero elements of a torsion-free group algebra be zero? The construction provides a finitely presented torsion-free group and two explicit nonzero elements of its group algebra over the two-element field whose product vanishes. One such example disproves the universal assertion. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/A-Torsion-Free-Group-Algebra-with-Zero-Divisors-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/196.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "cannon",
+      "title": "Cannon’s conjecture",
+      "date": "2026-10-06",
+      "field": "Geometric group theory",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The modulus argument yields an action by isometries that is proper and cocompact, with finite kernel. The sphere condition concerns the boundary at infinity of the group.",
+      "detail": "Does a hyperbolic group whose boundary is a 2-sphere act geometrically on hyperbolic 3-space? The modulus argument yields an action by isometries that is proper and cocompact, with finite kernel. The sphere condition concerns the boundary at infinity of the group. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/A-Modulus-Proof-of-Cannons-Conjecture-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/246.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "free-group-factors",
+      "title": "Isomorphism of free group factors",
+      "date": "2026-10-06",
+      "field": "Operator algebras",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The theorem identifies interpolated free group factors for every pair of parameters above one, including infinity. The isomorphism preserves the trace. The paper draws additional conclusions about fundamental groups beyond this target.",
+      "detail": "Can the von Neumann algebra of a free group distinguish the number of generators? The theorem identifies interpolated free group factors for every pair of parameters above one, including infinity. The isomorphism preserves the trace. The paper draws additional conclusions about fundamental groups beyond this target. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/287.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "complete-crouzeix",
+      "title": "The sharp complete Crouzeix inequality",
+      "date": "2026-10-06",
+      "field": "Operator theory",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal theorem bounds the ratio by two for every matrix size and every polynomial degree. A sharpness result shows that no smaller constant works universally.",
+      "detail": "How large can a matrix polynomial evaluated at a matrix be compared with its maximum norm on the numerical range? The formal theorem bounds the ratio by two for every matrix size and every polynomial degree. A sharpness result shows that no smaller constant works universally. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/A-direct-proof-of-the-complete-Crouzeix-inequality-September-26-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/325.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "relativistic-vlasov-maxwell",
+      "title": "Global regularity of relativistic Vlasov–Maxwell",
+      "date": "2026-10-06",
+      "field": "Partial differential equations",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "The formal theorem gives a unique global classical solution for smooth compactly supported nonnegative particle data and compatible smooth finite-energy fields with bounded derivatives. It requires neither smallness nor symmetry.",
+      "detail": "Can a smooth one-species relativistic plasma develop a singularity in finite time in three spatial dimensions? The formal theorem gives a unique global classical solution for smooth compactly supported nonnegative particle data and compatible smooth finite-energy fields with bounded derivatives. It requires neither smallness nor symmetry. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Global-classical-solutions-of-the-three-dimensional-relativistic-Vlasov-Maxwell-system-September-23-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/362.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "forced-flow-computation",
+      "title": "Universal computation in forced viscous flows",
+      "date": "2026-10-06",
+      "field": "Fluid dynamics",
+      "status": "Lean checked · MathVet",
+      "system": "OpenAI · unnamed internal model",
+      "summary": "In a smooth forced flow, a particle reaches a detector exactly when the encoded computation halts. The velocity and forcing can decay faster than every inverse power of time. The construction uses a force, so it leaves the unforced Navier–Stokes Millennium problem open.",
+      "detail": "Can the trajectory of one fluid particle encode an arbitrary computation? In a smooth forced flow, a particle reaches a detector exactly when the encoded computation halts. The velocity and forcing can decay faster than every inverse power of time. The construction uses a force, so it leaves the unforced Navier–Stokes Millennium problem open. OpenAI attributes the work to an unnamed internal model. MathVet reports a successful Comparator check on the October snapshot. Its manuscript comparisons used Claude Code. The check concerns the selected formal theorem.",
+      "sources": [
+        {
+          "name": "OpenAI · manuscript",
+          "url": "https://github.com/openai/math/blob/main/preprints/Computation-under-Rapidly-Vanishing-Navier-Stokes-Forcing-September-27-2026/manuscript.pdf"
+        },
+        {
+          "name": "OpenAI · exact Lean statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/376.md"
+        },
+        {
+          "name": "MathVet · individual checks",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "MathVet · review method",
+          "url": "https://math.vet/"
+        }
+      ]
+    },
+    {
+      "id": "pairwise-sums",
+      "title": "A sharp threshold for pairwise sums",
+      "date": "2026-09-30",
+      "field": "Number theory",
+      "system": "Aristotle + Claude",
+      "status": "Formalized",
+      "summary": "Choose n + 4 numbers from the first 2n positive integers, with n at least 6. They always include all six pairwise sums of some four distinct positive integers. One fewer can fail.",
+      "detail": "Claude built on a formalization of Wouter van Doorn’s earlier work to prove the threshold for very large n. Harmonic’s Aristotle lowered the cutoff to 62, leaving a finite computational check. Van Doorn and John Erlbacher studied and simplified the proof for their paper. This settles the four-integer case of a broader problem.",
+      "sources": [
+        {
+          "name": "Van Doorn and Erlbacher’s preprint",
+          "url": "https://arxiv.org/abs/2609.39314"
+        },
+        {
+          "name": "Authors’ account of AI contributions, section 2",
+          "url": "https://arxiv.org/html/2609.39314v1#S2"
+        }
+      ]
+    },
+    {
+      "id": "forced-navier-stokes",
+      "title": "Blowup in the forced Navier–Stokes equations",
+      "date": "2026-09-08",
+      "field": "Fluid dynamics",
+      "system": "OpenAI internal model and GPT-6 Astra (Lean)",
+      "status": "Formalized",
+      "summary": "An AI-generated construction shows how a three-dimensional fluid can start at rest and reach unbounded speed in finite time under a smooth external force.",
+      "detail": "OpenAI researchers directed groups of agents, shared intermediate insights and used GPT-6 Astra for Lean formalization. Zhen Lei and Xiao Ren subsequently gave a simplified proof. The construction uses external forcing. Whether the same breakdown can happen without it is a separate question.",
+      "sources": [
+        {
+          "name": "OpenAI proof and research process",
+          "url": "https://openai.com/index/navier-stokes-solution/"
+        },
+        {
+          "name": "Simplified proof by Lei and Ren",
+          "url": "https://arxiv.org/abs/2611.41379"
+        }
+      ]
+    },
+    {
+      "id": "erdos-183",
+      "title": "Erdős #183 · Multicolor Ramsey numbers",
+      "date": "2026-08-01",
+      "field": "Combinatorics",
+      "system": "Astra (internal)",
+      "status": "Formalized",
+      "summary": "How many vertices force a single-color triangle when every pair is joined by a colored edge? The threshold grows faster than any fixed exponential in the number of colors.",
+      "detail": "The model constructed large colorings that avoid single-color triangles. This settled the growth question even though the exact threshold remains unknown for most numbers of colors. OpenAI reports that researchers prepared the manuscript with the model, which also produced a Lean certificate. Raphael Steiner later extended the approach to odd cycles.",
+      "sources": [
+        {
+          "name": "OpenAI research report, result 9",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "name": "Steiner’s extension to odd cycles",
+          "url": "https://arxiv.org/abs/2608.02522"
+        }
+      ]
+    },
+    {
+      "id": "unit-distance",
+      "title": "The Erdős unit distance conjecture",
+      "date": "2026-05-20",
+      "field": "Geometry",
+      "system": "OpenAI internal model",
+      "status": "Expert checked",
+      "summary": "A model found arrangements of points in the plane with far more pairs exactly one unit apart than Erdős conjectured possible.",
+      "detail": "The construction uses algebraic number theory to beat the familiar square grid by a polynomial factor for infinitely many sizes. Noga Alon, Thomas Bloom, Timothy Gowers and collaborators checked the proof and published a shorter account. The counterexample refutes the proposed upper bound. The exact maximum remains a separate question.",
+      "sources": [
+        {
+          "name": "OpenAI construction and proof",
+          "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+        },
+        {
+          "name": "Alon and colleagues’ verification",
+          "url": "https://arxiv.org/abs/2605.20695"
+        }
+      ]
+    },
+    {
+      "id": "fel",
+      "title": "Fel’s conjecture on numerical semigroups",
+      "date": "2026-02-03",
+      "field": "Algebra",
+      "system": "Axiom Prover",
+      "status": "Formalized",
+      "summary": "Axiom Prover proved a formula linking the integers missing from a numerical semigroup to the algebraic relations among its generators.",
+      "detail": "A numerical semigroup contains zero, is closed under addition and omits only finitely many positive integers. Researchers supplied Fel’s conjecture and a set of formal definitions. Axiom reports that its prover constructed the intermediate results and the final Lean proof without further hints or manual repairs.",
+      "sources": [
+        {
+          "name": "Chen and colleagues’ preprint",
+          "url": "https://arxiv.org/abs/2602.03716"
+        },
+        {
+          "name": "Axiom’s account of the proof",
+          "url": "https://axiommath.ai/research/proof-of-concept"
+        }
+      ]
+    },
+    {
+      "id": "erdos-1051",
+      "title": "Erdős #1051 · Irrational infinite sums",
+      "date": "2026-01-29",
+      "field": "Number theory",
+      "system": "Aletheia (Gemini Deep Think)",
+      "status": "Peer reviewed",
+      "summary": "Aletheia showed that an infinite sum of reciprocals of consecutive products must be irrational when the integers grow at the rate specified by Erdős and Graham.",
+      "detail": "The team notes a minor error involving strict inequalities in the original output. Kevin Barreto formalized the solution in Lean. Barreto and collaborators then worked with AI to establish a stronger growth criterion. Their paper appeared in the Bulletin of the London Mathematical Society.",
+      "sources": [
+        {
+          "name": "Barreto and colleagues’ journal paper",
+          "url": "https://arxiv.org/abs/2601.21442"
+        },
+        {
+          "name": "DeepMind case study, section 2.2",
+          "url": "https://arxiv.org/html/2601.22401v3#S2.SS2"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "collatz-slice-b5-correction",
+      "title": "A Collatz obstruction undone by a counterexample",
+      "date": "2026-12-18",
+      "field": "Dynamical systems and number theory",
+      "system": "Principia research agents",
+      "status": "Correction",
+      "summary": "A proposed Q-payback obstruction and slice-B5 lemma failed on an explicit in-class example at B = 658.",
+      "detail": "The project traced the failure to a doubling x + 1 error and continues to list the Collatz conjecture as open. This is a correction to one attempted route, not evidence against Collatz itself.",
+      "sources": [
+        {
+          "name": "Principia Math · public correction log",
+          "url": "https://www.principia-math.com/watch/collatz"
+        }
+      ]
+    },
+    {
+      "id": "ramanujan-false-positives",
+      "title": "When the judge accepts a flawed proof",
+      "date": "2026-10-29",
+      "field": "Proof evaluation",
+      "system": "Claude Opus 5",
+      "status": "False positives",
+      "summary": "In a single pass over 137 Ramanujan Challenge proofs, Claude approved 32 that human reviewers judged incomplete or seriously flawed.",
+      "detail": "A structured review process cut those false approvals to eight, including one proof with major issues. The comparison used the same model and the same submissions in both runs. It measured agreement with human reviewers on written proofs, so the result depends on the review procedure.",
+      "sources": [
+        {
+          "name": "Ramanujan Challenge results, §7.3",
+          "url": "https://arxiv.org/html/2610.40551v1#S7.SS3"
+        }
+      ]
+    },
+    {
+      "id": "first-proof-sign",
+      "title": "A counterexample built on a sign error",
+      "date": "2026-10-14",
+      "field": "Algebraic geometry",
+      "system": "MerLean",
+      "status": "Invalid counterexample",
+      "summary": "MerLean claimed to disprove a statement in First Proof’s third batch. All three referees traced the apparent contradiction to a sign error in an older paper draft.",
+      "detail": "The authors had already corrected the sign in the next version. MerLean noticed that its result conflicted with a known formula but attributed the discrepancy to a difference in conventions. On the same problem, all three referees accepted ProofCouncil’s proof.",
+      "sources": [
+        {
+          "name": "First Proof, Batch 3, problem 10",
+          "url": "https://1stproof.org/assets/docs/batch3-report.pdf#page=38"
+        }
+      ]
+    },
+    {
+      "id": "erdos-first-run",
+      "title": "The first attempt at FrontierMath Erdős",
+      "date": "2026-09-06",
+      "field": "Formal proofs",
+      "system": "GPT-6 Astra (pre-release)",
+      "status": "Budget limit",
+      "summary": "In the first FrontierMath Erdős evaluation, the leading model resolved 2 of 68 conjectures under the scoring rules. The other four systems scored zero.",
+      "detail": "Each system had one attempt per problem, up to 72 hours and a $300 cost limit to produce a proof or disproof checked by Lean. The team recalculated costs after release and excluded a third result that cost $405. Newer models solved more within the original budget. See the Erdős leaderboard for the latest results in this snapshot.",
+      "sources": [
+        {
+          "name": "FrontierMath Erdős, §4",
+          "url": "https://arxiv.org/html/2609.25050v1#S4"
+        }
+      ]
+    },
+    {
+      "id": "olympiad-diagrams",
+      "title": "Drawing the figure from a worked solution",
+      "date": "2026-06-23",
+      "field": "Geometry",
+      "system": "Claude Sonnet 4.6",
+      "status": "Diagram errors",
+      "summary": "When researchers supplied a complete geometry solution, only 27.6% of Claude’s diagram programs compiled. With the problem statement alone, 41.3% compiled.",
+      "detail": "The benchmark asked models to draw Olympiad figures using the Asymptote language. Compiling is the first hurdle. Even a program that runs can place a point on the wrong line or miss an intersection, so these percentages measure whether a figure could be rendered.",
+      "sources": [
+        {
+          "name": "Solving Is Not Drawing, table 1",
+          "url": "https://arxiv.org/html/2608.18111v1#S5"
+        }
+      ]
+    },
+    {
+      "id": "uphill-paths",
+      "title": "The missing grid construction",
+      "date": "2026-06-09",
+      "field": "Combinatorics",
+      "system": "GPT-5.5",
+      "status": "Proof gap",
+      "summary": "On a problem about uphill paths through a numbered grid, GPT-5.5 found a lower bound but failed to show how a grid could attain it.",
+      "detail": "The model appealed to a zigzag deletion pattern without specifying how it worked for every board size. In this ComBench run on the 2022 Olympiad’s sixth problem, the argument earned 6 of 7 proof points. The construction earned zero because the checker had no complete example to verify.",
+      "sources": [
+        {
+          "name": "ComBench, case study J.1",
+          "url": "https://arxiv.org/html/2606.10479v1#A10.SS1"
+        }
+      ]
+    }
+  ],
+  "conjectures": [
+    {
+      "id": "wythoff-nim",
+      "title": "Can a game recover its pattern after a rule change?",
+      "date": "2026-11-14",
+      "field": "Combinatorics",
+      "system": "Claude Opus 5.5 · TEG",
+      "status": "Open",
+      "summary": "An AI agent predicted how losing positions shift across a family of two-pile games when a finite set of positions is relabeled.",
+      "detail": "The agent traced references between two theorems about Wythoff Nim and proposed a single formula covering both. It predicts at most logarithmically many exceptions as the number of positions grows. The researchers report successful numerical tests and no proof in their preprint.",
+      "sources": [
+        {
+          "name": "Kambhamettu, Krashen & Ungar · Case study",
+          "url": "https://arxiv.org/html/2611.19108v1"
+        },
+        {
+          "name": "Wythoff’s Nim with Finite Alterations",
+          "url": "https://arxiv.org/abs/2408.02851"
+        }
+      ]
+    },
+    {
+      "id": "hamiltonian-path",
+      "title": "A local test for a path through every vertex",
+      "date": "2026-09-15",
+      "field": "Graph theory",
+      "system": "Graffiti.pc",
+      "status": "Refuted",
+      "summary": "Conjecture 194 proposed that a bound involving the average independence of a graph’s neighborhoods could guarantee a path visiting every vertex exactly once.",
+      "detail": "The automated conjecture overlooked bottlenecks that separate parts of the graph. Cameron Beeley gave an infinite family of counterexamples, including one with 18 vertices, and reported a proof checked in Lean 4. Even requiring every vertex to have many neighbors fails to rescue the claim.",
+      "sources": [
+        {
+          "name": "Beeley · Counterexamples to Conjecture 194",
+          "url": "https://arxiv.org/html/2609.19195v1"
+        }
+      ]
+    },
+    {
+      "id": "apery-z1",
+      "title": "A familiar formula for Apéry’s constant",
+      "date": "2026-04-24",
+      "field": "Number theory",
+      "system": "Ramanujan Machine",
+      "status": "Rediscovered",
+      "summary": "The system’s Z1 conjecture gives a continued fraction for 8 divided by seven times ζ(3). The identity already appeared in work by Batut and Olivier.",
+      "detail": "A revised preprint by Alex Shvets traces the earlier result and supplies an independent derivation. This case shows why a successful numerical search and a proof still leave a separate question about originality.",
+      "sources": [
+        {
+          "name": "Shvets · Revised preprint and prior work",
+          "url": "https://arxiv.org/abs/2604.14219"
+        },
+        {
+          "name": "Nature · The Ramanujan Machine",
+          "url": "https://www.nature.com/articles/s41586-021-03229-4"
+        }
+      ]
+    },
+    {
+      "id": "continued-fraction-pi",
+      "title": "A continued fraction for −π/4",
+      "date": "2026-01-13",
+      "field": "Number theory",
+      "system": "Ramanujan Machine",
+      "status": "Proved",
+      "summary": "An automated search predicted that an infinite nested fraction built from simple integer sequences converges to exactly −π/4.",
+      "detail": "The Ramanujan Machine proposed the identity from numerical evidence. In a preprint, Chao Wang solved a recurrence for the denominators, established convergence and evaluated the limit using an integral.",
+      "sources": [
+        {
+          "name": "Wang · Proof preprint",
+          "url": "https://arxiv.org/abs/2601.08461"
+        },
+        {
+          "name": "Nature · The Ramanujan Machine",
+          "url": "https://www.nature.com/articles/s41586-021-03229-4"
+        }
+      ]
+    },
+    {
+      "id": "knot-signature",
+      "title": "Reading a knot’s signature from its shape",
+      "date": "2021-12-01",
+      "field": "Topology",
+      "system": "DeepMind neural network",
+      "status": "Proved",
+      "summary": "A model spotted a connection between the geometry around a hyperbolic knot and its signature, a number computed using algebra.",
+      "detail": "Mathematicians used the model’s predictions to define a geometric quantity called natural slope. They found counterexamples to their first guess, then proved a revised bound relating slope to twice the signature. The result also constrains which surfaces can have the knot as their boundary.",
+      "sources": [
+        {
+          "name": "Nature · Advancing mathematics by guiding human intuition with AI",
+          "url": "https://www.nature.com/articles/s41586-021-04086-x"
+        },
+        {
+          "name": "Davies et al. · The knot theorem",
+          "url": "https://arxiv.org/abs/2111.15323"
+        }
+      ]
+    }
+  ]
+}

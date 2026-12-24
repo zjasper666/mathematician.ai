@@ -1,0 +1,101 @@
+.essay {
+  width: min(100% - 2.25rem, 47rem);
+  margin: clamp(2rem, 5vw, 4.5rem) auto;
+  overflow-wrap: anywhere;
+}
+.essay-section, .essay-author, .medium-link {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+.essay-section a {
+  font-size: 1rem;
+  font-weight: 650;
+  color: var(--green);
+}
+.essay-section span { height: 1px; background: var(--line); flex: 1; }
+.essay time, .essay-note { color: var(--muted); font-size: .95rem; }
+.essay h1 {
+  font-size: clamp(2.05rem, 4.1vw, 3.4rem);
+  text-wrap: balance;
+  letter-spacing: -.048em;
+  line-height: 1.12;
+  margin-block: 1.1rem 1.35rem;
+}
+.essay-author {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1.35rem;
+  font-weight: 600;
+}
+.medium-link { color: var(--green-dark); font-size: .94rem; gap: .48rem; }
+.medium-link svg { width: 1.7rem; height: 1rem; fill: currentColor; stroke: none; }
+.essay-copy {
+  font: 400 clamp(1.13rem, 1.55vw, 1.28rem)/1.72 var(--serif);
+  letter-spacing: -.01em;
+  margin-block: 1.8rem;
+}
+.essay-copy :is(p, ul, ol, blockquote, pre) { margin: 0 0 1.1em; }
+.essay-copy :is(ul,ol) { padding-left: 1.45em; }
+.essay-copy li { margin-bottom: .45em; padding-left: .3rem; }
+.essay-copy li::marker { color: var(--green); }
+.essay-copy :is(h2,h3,h4,h5,h6) { font: 600 1.35em/1.25 var(--serif); margin: 1.45em 0 .6em; }
+.essay-copy blockquote { border-left: 3px solid var(--green); padding-left: 1em; }
+.essay-copy figure { margin: 1.4em 0; }
+.essay-copy .picture { display: block; cursor: zoom-in; }
+.essay-copy .picture:hover img { box-shadow: 0 0 0 2px var(--green); }
+html:has(#picture-view[open]) { overflow: hidden; }
+#picture-view { width: fit-content; max-width: 96vw; border-radius: .7rem; overflow: hidden; }
+#picture-view::backdrop { background: #081c18c4; }
+#picture-view form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 1rem;
+  color: var(--muted);
+  font-size: .95rem;
+  border-bottom: 1px solid var(--line);
+}
+#picture-view button {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  height: 46px;
+  font-weight: 600;
+  padding-inline: 1rem;
+  color: var(--green-dark);
+}
+#picture-view button span { font-size: 1.4rem; }
+#picture-view div { overflow: auto; max-height: calc(88dvh - 50px); overscroll-behavior: contain; }
+#picture-view img { display: block; max-width: none; cursor: zoom-out; }
+.essay-copy figure:empty { display: none; }
+.essay-copy img {
+  display: block;
+  margin-inline: auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: .4rem;
+}
+.essay-copy figcaption {
+  margin-top: .6rem;
+  text-align: center;
+  color: var(--muted);
+  font: 400 .94rem/1.5 DM, sans-serif;
+}
+.essay-copy pre { overflow: auto; }
+.essay-copy a, .essay-note a { color: var(--green-dark); text-decoration: underline; text-underline-offset: .17em; }
+.essay-author a:hover, .essay-section a:hover, .other-posts a:hover { text-decoration: underline; text-underline-offset: .18em; }
+.essay-note, .other-posts a { display: block; padding-block: 1.25rem; border-top: 1px solid var(--line); }
+.other-posts { margin-top: 2rem; }
+.other-posts h2 { margin-bottom: 1rem; }
+.other-posts a { font: 530 1.28rem/1.35 var(--serif); }
+.other-posts time { display: block; font-family: DM, sans-serif; margin-bottom: .4rem; }
+@media (max-width: 1180px) {
+  .navrow .blog-back { display: none; }
+}
+@media (max-width: 480px) {
+  .essay-author { font-size: .94rem; gap: .5rem; }
+  .medium-link { font-size: .875rem; }
+  .essay-copy { margin-top: 1.35rem; }
+}

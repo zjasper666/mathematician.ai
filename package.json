@@ -1,0 +1,17 @@
+{
+  "name": "mathematician-ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test.mjs && node scripts/build.mjs && node scripts/worker-test.mjs",
+    "refresh": "python3 scripts/refresh.py --out public/ranks.json",
+    "build": "node scripts/build.mjs",
+    "db:generate": "drizzle-kit generate",
+    "dev": "npm run build && node scripts/dev.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0",
+    "drizzle-kit": "0.31.10",
+    "drizzle-orm": "0.45.2"
+  }
+}
