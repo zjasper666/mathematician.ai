@@ -43,6 +43,7 @@ const built =
   ';\n' +
   'const community=' + JSON.stringify(community) + ';\n' +
   'const blogHeader=' + JSON.stringify(blogHeader) + ';\n' +
+  'const sitePosts=' + readFileSync('worker/site-posts.json', 'utf8') + ';\n' +
   'const firstPost=' + readFileSync('worker/first-post.json', 'utf8') + ';\n' +
   readFileSync('worker/medium.js', 'utf8') + '\n' +
   readFileSync('worker/blog.js', 'utf8') + '\n' +

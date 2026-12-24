@@ -91,7 +91,18 @@ const fetchFromFeed = (item) => {
 fetchFromFeed('');
 let page = await get('blog');
 assert.equal(page.status, 200);
-const first = await page.text();
+const essayPath = 'blog/the-best-time-to-be-a-mathematician';
+const essayTitle = 'This Is the Best Time to Be a Mathematician';
+const essay = await page.text();
+assert(essay.includes('href="/' + essayPath + '">' + essayTitle + '</a></h1>'));
+assert(essay.includes('rel="canonical" href="https://mathematician.ai/' + essayPath + '"'));
+assert(essay.includes('That was just a year and a half ago.'));
+assert(essay.includes('five different AI models have scored 100%'));
+assert(essay.includes('what people build with the things we find there.'));
+assert(!essay.includes('Read on Medium') && !essay.includes('Originally published') && !essay.includes('scratch work'));
+assert(essay.includes('href="/blog/b16c31da4d0d"'));
+assert.equal(await (await get(essayPath)).text(), essay);
+const first = await (await get('blog/b16c31da4d0d')).text();
 assert(first.includes('FrontierMath Symposium'));
 assert(first.includes('href="https://zjasper.medium.com/re-at-secret-math-meeting'));
 assert.equal(first.match(/<li>/g).length, 4);
@@ -128,7 +139,7 @@ assert.equal((await get(pictures[1])).status,404);
 store.delete(blogKey);
 const item = '<item><title><![CDATA[New post & notes]]></title><link>https://zjasper.medium.com/post-123456abcdef?source=rss</link>' +
   '<guid isPermaLink="false">https://medium.com/p/123456abcdef</guid><dc:creator><![CDATA[Jasper Zhang]]></dc:creator>' +
-  '<pubDate>Sun, 01 Nov 2026 10:00:00 GMT</pubDate><content:encoded><![CDATA[<h3>New post & notes</h3>' +
+  '<pubDate>Fri, 01 Jan 2027 10:00:00 GMT</pubDate><content:encoded><![CDATA[<h3>New post & notes</h3>' +
   '<p onclick="oops">A &amp; B<a href="javascript:bad()">X</a><script>bad()</script><img src="fake"></p>' +
   '<figure><img src="https://miro.medium.com/v2/resize:fit:900/1*goodphoto.jpeg" alt="Notes &amp; chalk" onerror="bad()"><figcaption>Math day</figcaption></figure>' +
   '<img src="https://cdn-images-1.medium.com/max/1024/1*trackingpixel" width="1" height="1">' +
@@ -147,6 +158,15 @@ assert.notEqual(page.headers.get('x-blog-feed-checked'),'local');
 assert.equal((await get('blog/123456abcdef')).status,200);
 assert.equal((await get('blog/123456abcdef',{method:'HEAD'})).body,null);
 assert.equal(calls,2);
+assert(latest.includes('href="/' + essayPath + '"'));
+store.delete(blogKey);
+fetchFromFeed(item.replaceAll('New post & notes',essayTitle));
+const paired = await (await get(essayPath)).text();
+assert(paired.includes('Read on Medium') && paired.includes('href="https://zjasper.medium.com/post-123456abcdef"'));
+assert(paired.includes('That was just a year and a half ago.'));
+assert(!paired.includes('Originally published') && !paired.includes('href="/blog/123456abcdef"'));
+assert.equal(await (await get('blog/123456abcdef')).text(), paired);
+assert.equal(await (await get('blog')).text(), paired);
 assert.equal((await get('blog',{method:'PUT'})).status,405);
 assert.deepEqual(await (await get('edition.json')).json(),data);
 globalThis.fetch = originalFetch;
