@@ -1,7 +1,87 @@
 {
-  "asOf": "2026-12-23",
-  "checkedAt": "2026-12-23T16:02:38+00:00",
+  "asOf": "2026-12-24",
+  "checkedAt": "2026-12-24T16:05:24+00:00",
   "runs": [
+    {
+      "at": "2026-12-24T16:05:24+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official pages and news were checked for all seven Millennium problems. Clay still lists only Poincare as solved, has announced no new prize, and continues to describe BSD, Riemann and Navier-Stokes submissions as requiring human understanding and broad acceptance."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Two significant releases were added: a Schubert-positivity proof claim with a conditional Lean formalization, and an AI-built quantum-topology Lean library."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Checked",
+          "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents. Anthropic's quantum-topology release and Axiom Math's TASEP repository were reviewed from their pinned public sources; formal assumptions and review gaps are recorded."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 24: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for new proof claims, corrections and repository releases. Indexing remained incomplete; leads were followed to primary papers and repositories, and no social-only claim was promoted."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for named results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary sources reviewed."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public mathematics and AI-mathematics posts were searched. Speculative claims and reposts were not promoted; relevant leads were checked against papers, repositories and formal-scope notes."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-24T16:03:17+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official pages and news were checked for all seven Millennium problems. Clay still lists only Poincare as solved, has announced no new prize, and continues to describe BSD, Riemann and Navier-Stokes submissions as requiring human understanding and broad acceptance."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Two significant releases were added: a Schubert-positivity proof claim with a conditional Lean formalization, and an AI-built quantum-topology Lean library."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Checked",
+          "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents. Anthropic's quantum-topology release and Axiom Math's TASEP repository were reviewed from their pinned public sources; formal assumptions and review gaps are recorded."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 24: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for new proof claims, corrections and repository releases. Indexing remained incomplete; leads were followed to primary papers and repositories, and no social-only claim was promoted."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for named results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary sources reviewed."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public mathematics and AI-mathematics posts were searched. Speculative claims and reposts were not promoted; relevant leads were checked against papers, repositories and formal-scope notes."
+        }
+      ]
+    },
     {
       "at": "2026-12-23T16:02:38+00:00",
       "coverage": [
@@ -167,40 +247,56 @@
     {
       "name": "Clay Mathematics Institute",
       "status": "Checked",
-      "note": "Official pages for all seven problems and the December 23 statement were checked. Clay called the BSD release significant but announced no prize award and emphasized human understanding and broad acceptance."
+      "note": "Official pages and news were checked for all seven Millennium problems. Clay still lists only Poincare as solved, has announced no new prize, and continues to describe BSD, Riemann and Navier-Stokes submissions as requiring human understanding and broad acceptance."
     },
     {
       "name": "Research papers",
       "status": "Checked",
-      "note": "Primary preprints and project pages from December 19–23 were checked with the required 72-hour overlap. New entries distinguish a conditional Yang–Mills result from an unconditional solution."
+      "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Two significant releases were added: a Schubert-positivity proof claim with a conditional Lean formalization, and an AI-built quantum-topology Lean library."
     },
     {
       "name": "Labs and proof repositories",
       "status": "Checked",
-      "note": "OpenAI Math, MIT verification pages, Hexagon deposits, Formal Conjectures, Palomar and public Lean repositories were checked; formal scope and missing human review are recorded explicitly."
+      "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents. Anthropic's quantum-topology release and Axiom Math's TASEP repository were reviewed from their pinned public sources; formal assumptions and review gaps are recorded."
     },
     {
       "name": "Epoch AI",
       "status": "Checked",
-      "note": "FrontierMath public archive refreshed on December 23: 113 Tier 1–3, 95 Tier 4 and 23 Erdős model records."
+      "note": "FrontierMath and related benchmark data were refreshed on December 24: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
     },
     {
       "name": "X",
       "status": "Limited",
-      "note": "Indexed public posts were searched for named problems, proof claims and corrections. Indexing was incomplete; discussion about explainability and BSD was followed to primary sources and not used alone."
+      "note": "Indexed public posts were searched for new proof claims, corrections and repository releases. Indexing remained incomplete; leads were followed to primary papers and repositories, and no social-only claim was promoted."
     },
     {
       "name": "LinkedIn",
       "status": "Limited",
-      "note": "Indexed public posts were searched. BSD commentary was traced to OpenAI, MIT and Clay; no social-only claim was promoted."
+      "note": "Indexed public posts were searched for named results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary sources reviewed."
     },
     {
       "name": "Reddit",
       "status": "Limited",
-      "note": "Public r/math and related indexed posts were searched. Millennium-problem speculation was not promoted, and no new primary result was found through Reddit."
+      "note": "Public mathematics and AI-mathematics posts were searched. Speculative claims and reposts were not promoted; relevant leads were checked against papers, repositories and formal-scope notes."
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-23",
+      "problem": "quantum-topology-golden-library",
+      "title": "AI-assisted Lean library maps and formalizes a broad quantum-topology corpus",
+      "kind": "Formalization release",
+      "url": "https://github.com/formal-math-library/quantum-topology/tree/4934c65",
+      "source": "David Jordan and Anthropic"
+    },
+    {
+      "date": "2026-12-21",
+      "problem": "tasep-schubert-positivity",
+      "title": "Human-AI proof claims Schubert positivity for the inhomogeneous TASEP",
+      "kind": "Proof claim",
+      "url": "https://arxiv.org/abs/2612.35056",
+      "source": "Colin Defant and Axiom Math"
+    },
     {
       "date": "2026-12-23",
       "problem": "bsd",
@@ -699,6 +795,62 @@
     }
   ],
   "problems": [
+    {
+      "id": "quantum-topology-golden-library",
+      "title": "A reusable Lean library for quantum topology",
+      "field": "Quantum topology and formal mathematics",
+      "status": "Lean library released · external review pending",
+      "question": "Can AI help turn a broad modern field into reusable, source-linked definitions and machine-checked results without silently changing their meaning?",
+      "summary": "A December 23 release covers knots and braids, 3- and 4-manifolds, quantum groups, tensor categories, topological field theories, knot homologies and topological phases. Its pinned README reports 1,819 proved results grouped under 421 landmarks, while also listing unproved statements, known differences from sources and claims that Lean contradicts under the project's formal reading.",
+      "ai": "Claude Opus 5.5, Claude Opus 5.6 and Claude Fable 5.2 wrote Lean and coordinated agents. David Jordan and Anthropic researchers built separate statement, proof, check and audit layers. Lean checks the proofs, but the maintainers say most audits were performed by AI, no mathematician has refereed the proofs, and the exact release has not been rebuilt in one run.",
+      "milestones": [
+        {
+          "year": "2026",
+          "text": "David Jordan and Anthropic released the pinned 4934c65 snapshot with its source catalog, audit tables, known-fault lists and offline wiki. The maintainers invite issue reports while outside pull requests remain closed.",
+          "url": "https://github.com/formal-math-library/quantum-topology/tree/4934c65",
+          "source": "Quantum topology in Lean · repository"
+        },
+        {
+          "year": "2026",
+          "text": "The accompanying report describes the project as a toolkit for large-scale formalization and reports zero confirmed critical or major errors in its own iterative audit, while warning that this is an internal audit rather than independent refereeing.",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "source": "Jordan and Anthropic · project report"
+        }
+      ],
+      "url": "https://github.com/formal-math-library/quantum-topology/tree/4934c65",
+      "millennium": false
+    },
+    {
+      "id": "tasep-schubert-positivity",
+      "title": "Schubert positivity for the inhomogeneous TASEP",
+      "field": "Algebraic combinatorics and probability",
+      "status": "Proof claim · conditional Lean formalization",
+      "question": "Are the normalized steady-state weights of the inhomogeneous multispecies TASEP nonnegative combinations of Schubert polynomials, even after their largest jump-rate factor is removed?",
+      "summary": "Colin Defant's preprint proves conjectures of Lam and Williams and of Cantini by interpreting coefficient extraction through a tower of projective bundles. AxiomProver formalized all nine numbered results in Lean relative to five facts from the literature that remain explicit hypotheses.",
+      "ai": "Defant reports human-AI collaboration and AxiomProver formalization. The repository's public commits credit Claude Opus 5.5. The comparator has not been run, a full public build exceeds GitHub's six-hour limit, and no independent rebuild or expert review was located.",
+      "milestones": [
+        {
+          "year": "2012",
+          "text": "Thomas Lam and Lauren Williams conjectured Schubert positivity for the one-alphabet inhomogeneous process.",
+          "url": "https://arxiv.org/abs/1102.4406",
+          "source": "Lam and Williams"
+        },
+        {
+          "year": "2016",
+          "text": "Luigi Cantini introduced spectral parameters and conjectured coefficientwise nonnegativity in the two-alphabet model.",
+          "url": "https://arxiv.org/abs/1602.07921",
+          "source": "Cantini"
+        },
+        {
+          "year": "2026",
+          "text": "Defant posted a human-AI proof claim. Axiom Math released a Lean development for the nine numbered results, with five literature inputs stated as hypotheses and no completed comparator run.",
+          "url": "https://github.com/AxiomMath/TasepSchubert",
+          "source": "Defant and Axiom Math"
+        }
+      ],
+      "url": "https://arxiv.org/abs/2612.35056",
+      "millennium": false
+    },
     {
       "id": "exotic-4-sphere",
       "title": "Exotic 4-spheres",
@@ -1770,6 +1922,39 @@
   "timeline": [
     {
       "date": "2026-12-23",
+      "id": "quantum-topology-golden-library",
+      "title": "An AI-built Lean library for quantum topology",
+      "field": "Quantum topology and formal mathematics",
+      "system": "Claude Opus 5.5, Claude Opus 5.6 and Claude Fable 5.2",
+      "kind": "Formalization",
+      "status": "Lean checked; mostly internally audited; external review pending",
+      "question": "Can a large part of a modern mathematical field be encoded as reusable, source-linked formal knowledge while exposing definition and citation risks?",
+      "solution": "The release separates statements, proofs and kernel checks, then adds source catalogs, English readbacks and audit tables. Its pinned README reports 1,819 proved results under 421 landmarks across quantum topology, together with explicit lists of unproved statements, known source differences and suspected literature conflicts.",
+      "credit": "David Jordan led the mathematical direction and expert audit. Shayne Longpre and Tianyi Peng led engineering at Anthropic; Agnes Beaudry and Nima Afkhami-Jeddi helped design grading and verification. Claude Opus 5.5, Opus 5.6 and Fable 5.2 wrote Lean and coordinated agents. The maintainers say no mathematician has refereed the proofs and most audits were performed by AI.",
+      "sources": [
+        {
+          "name": "Quantum topology in Lean · pinned repository",
+          "url": "https://github.com/formal-math-library/quantum-topology/tree/4934c65"
+        },
+        {
+          "name": "Jordan and Anthropic · project report",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+        }
+      ],
+      "problem": "quantum-topology-golden-library",
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Claude Opus 5.5, Claude Opus 5.6 and Claude Fable 5.2",
+            "organization": "Anthropic"
+          }
+        ],
+        "people": "David Jordan, Shayne Longpre, Tianyi Peng, Agnes Beaudry and Nima Afkhami-Jeddi."
+      }
+    },
+    {
+      "date": "2026-12-23",
       "id": "clay-bsd-response",
       "title": "Clay responds to the BSD rank proof",
       "field": "Number theory",
@@ -1867,6 +2052,39 @@
           }
         ],
         "people": "Arshid Shabir, Bobby Eka Gunara and Mir Faizal (Canadian Quantum Research Center, Institut Teknologi Bandung, UBC Okanagan and Hasselt University) reported the result."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "id": "tasep-schubert-positivity",
+      "title": "Schubert positivity for the inhomogeneous TASEP",
+      "field": "Algebraic combinatorics and probability",
+      "system": "AxiomProver; public commits credit Claude Opus 5.5",
+      "kind": "Proof",
+      "status": "Preprint; conditional Lean formalization; independent review pending",
+      "question": "Are the steady-state weights of an inhomogeneous multispecies particle process Schubert positive before and after removing their largest jump-rate factor?",
+      "solution": "The preprint uses exchange equations and a tower of projective bundles to obtain nonnegative Schubert expansions, proving conjectures of Lam and Williams and of Cantini. The Lean project covers all nine numbered results relative to five standard literature facts that are stated as hypotheses.",
+      "credit": "Colin Defant authored the paper and reports human-AI collaboration with AxiomProver. Axiom Math released the formalization, whose commits credit Claude Opus 5.5. The comparator has not been run, no independent rebuild was located, and the preprint is not peer reviewed.",
+      "sources": [
+        {
+          "name": "Defant · arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.35056"
+        },
+        {
+          "name": "Axiom Math · Lean repository and assumptions",
+          "url": "https://github.com/AxiomMath/TasepSchubert"
+        }
+      ],
+      "problem": "tasep-schubert-positivity",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "AxiomProver; repository commits credit Claude Opus 5.5",
+            "organization": "Axiom Math and Anthropic"
+          }
+        ],
+        "people": "Colin Defant authored and directed the human-AI proof project."
       }
     },
     {
@@ -6170,7 +6388,7 @@
   ],
   "openaiMath": {
     "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
-    "checkedAt": "2026-12-24T05:13:19+00:00",
+    "checkedAt": "2026-12-24T16:05:02+00:00",
     "files": {
       "README.md": "8b07b1a1981f16eb9d4ef67cf0585e5c79b72183",
       "history.md": "623e1a932705c7ff36aea3494a0bfc84e747652c",
