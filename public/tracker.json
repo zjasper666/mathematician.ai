@@ -1,7 +1,87 @@
 {
-  "asOf": "2026-12-24",
-  "checkedAt": "2026-12-24T16:05:24+00:00",
+  "asOf": "2026-12-25",
+  "checkedAt": "2026-12-25T16:11:03+00:00",
   "runs": [
+    {
+      "at": "2026-12-25T16:11:03+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official problem and news pages were checked for all seven Millennium problems. Clay still lists only Poincare as solved, has announced no new prize, and continues to require rigorous human understanding and broad acceptance for the recent Riemann, BSD and Navier-Stokes claims."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Three significant AI-assisted releases were added: Granville's multi-term abc claim, Li's formalized counterexample to the Ballier-Stein domino conjecture, and Jin's proposed Glimm-Lax uniqueness proof."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents. Axiom Math's abc-d repository, Li's pinned Lean project and independent-check sources were reviewed. The fresh Sites source helper failed, so the review used a clean checkout whose commit exactly matched deployed Site version 18; a newer unpublished branch tip could not be excluded."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 25: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for new proof claims, formalizations, corrections and withdrawals. Indexing was incomplete; an expert Tate-proof discussion lacked an accessible primary post, and no social-only claim was promoted."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for AI mathematics results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary papers and repositories reviewed."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public mathematics and AI-mathematics discussions were searched. Reposts and Millennium-problem speculation were not promoted; relevant leads were checked against primary papers and formal repositories."
+        }
+      ]
+    },
+    {
+      "at": "2026-12-25T16:07:34+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official problem and news pages were checked for all seven Millennium problems. Clay still lists only Poincare as solved, has announced no new prize, and continues to require rigorous human understanding and broad acceptance for the recent Riemann, BSD and Navier-Stokes claims."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Three significant AI-assisted releases were added: Granville's multi-term abc claim, Li's formalized counterexample to the Ballier-Stein domino conjecture, and Jin's proposed Glimm-Lax uniqueness proof."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents. Axiom Math's abc-d repository, Li's pinned Lean project and independent-check sources were reviewed. The fresh Sites source helper failed, so the review used a clean checkout whose commit exactly matched deployed Site version 18; a newer unpublished branch tip could not be excluded."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 25: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for new proof claims, formalizations, corrections and withdrawals. Indexing was incomplete; an expert Tate-proof discussion lacked an accessible primary post, and no social-only claim was promoted."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for AI mathematics results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary papers and repositories reviewed."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public mathematics and AI-mathematics discussions were searched. Reposts and Millennium-problem speculation were not promoted; relevant leads were checked against primary papers and formal repositories."
+        }
+      ]
+    },
     {
       "at": "2026-12-24T16:05:24+00:00",
       "coverage": [
@@ -247,40 +327,64 @@
     {
       "name": "Clay Mathematics Institute",
       "status": "Checked",
-      "note": "Official pages and news were checked for all seven Millennium problems. Clay still lists only Poincare as solved, has announced no new prize, and continues to describe BSD, Riemann and Navier-Stokes submissions as requiring human understanding and broad acceptance."
+      "note": "Official problem and news pages were checked for all seven Millennium problems. Clay still lists only Poincare as solved, has announced no new prize, and continues to require rigorous human understanding and broad acceptance for the recent Riemann, BSD and Navier-Stokes claims."
     },
     {
       "name": "Research papers",
       "status": "Checked",
-      "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Two significant releases were added: a Schubert-positivity proof claim with a conditional Lean formalization, and an AI-built quantum-topology Lean library."
+      "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Three significant AI-assisted releases were added: Granville's multi-term abc claim, Li's formalized counterexample to the Ballier-Stein domino conjecture, and Jin's proposed Glimm-Lax uniqueness proof."
     },
     {
       "name": "Labs and proof repositories",
-      "status": "Checked",
-      "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents. Anthropic's quantum-topology release and Axiom Math's TASEP repository were reviewed from their pinned public sources; formal assumptions and review gaps are recorded."
+      "status": "Limited",
+      "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents. Axiom Math's abc-d repository, Li's pinned Lean project and independent-check sources were reviewed. The fresh Sites source helper failed, so the review used a clean checkout whose commit exactly matched deployed Site version 18; a newer unpublished branch tip could not be excluded."
     },
     {
       "name": "Epoch AI",
       "status": "Checked",
-      "note": "FrontierMath and related benchmark data were refreshed on December 24: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
+      "note": "FrontierMath and related benchmark data were refreshed on December 25: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
     },
     {
       "name": "X",
       "status": "Limited",
-      "note": "Indexed public posts were searched for new proof claims, corrections and repository releases. Indexing remained incomplete; leads were followed to primary papers and repositories, and no social-only claim was promoted."
+      "note": "Indexed public posts were searched for new proof claims, formalizations, corrections and withdrawals. Indexing was incomplete; an expert Tate-proof discussion lacked an accessible primary post, and no social-only claim was promoted."
     },
     {
       "name": "LinkedIn",
       "status": "Limited",
-      "note": "Indexed public posts were searched for named results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary sources reviewed."
+      "note": "Indexed public posts were searched for AI mathematics results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary papers and repositories reviewed."
     },
     {
       "name": "Reddit",
       "status": "Limited",
-      "note": "Public mathematics and AI-mathematics posts were searched. Speculative claims and reposts were not promoted; relevant leads were checked against papers, repositories and formal-scope notes."
+      "note": "Public mathematics and AI-mathematics discussions were searched. Reposts and Millennium-problem speculation were not promoted; relevant leads were checked against primary papers and formal repositories."
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-25",
+      "problem": "glimm-lax-uniqueness",
+      "title": "AI-generated preprint proposes Glimm-Lax uniqueness for bounded measurable data",
+      "kind": "Proof claim",
+      "url": "https://hexagonmath.org/2612.07596v1",
+      "source": "Kaiwen Jin and OpenAI Codex"
+    },
+    {
+      "date": "2026-12-25",
+      "problem": "ballier-stein-domino",
+      "title": "Lean-linked counterexample disproves the Ballier-Stein domino characterization",
+      "kind": "Counterexample",
+      "url": "https://hexagonmath.org/2612.07733v1",
+      "source": "Wentao Li and GPT-6.2 Astra"
+    },
+    {
+      "date": "2026-12-24",
+      "problem": "abc-d-conjecture",
+      "title": "Claude-generated work claims the multi-term abc conjecture and sharper unconditional variants",
+      "kind": "Proof claim",
+      "url": "https://hexagonmath.org/2612.06917v1",
+      "source": "Andrew Granville with Claude"
+    },
     {
       "date": "2026-12-23",
       "problem": "quantum-topology-golden-library",
@@ -795,6 +899,81 @@
     }
   ],
   "problems": [
+    {
+      "id": "glimm-lax-uniqueness",
+      "title": "Glimm-Lax uniqueness for bounded measurable data",
+      "field": "Hyperbolic conservation laws",
+      "status": "AI-generated proof claim · independent review pending",
+      "question": "Are Glimm-Lax solutions unique for arbitrary bounded measurable initial data sufficiently close to a constant state, without assuming positive fractional Sobolev regularity?",
+      "summary": "A December 25 preprint claims uniqueness for one-dimensional strictly hyperbolic 2-by-2 systems with two genuinely nonlinear fields. It compares spatial primitives, controls their difference near the initial time and iterates a comparison from t to Qt with square-root cost.",
+      "ai": "OpenAI Codex GPT-6.3 Astra developed the argument, drafted the manuscript and ran natural-language checks. Kaiwen Jin selected and submitted the problem and reports understanding only part of the work. There is no Lean formalization or independent human review.",
+      "milestones": [
+        {
+          "year": "2026",
+          "text": "Cheng, Faile and Krupa identified uniqueness for bounded measurable data as an open problem beyond their Sobolev-data result.",
+          "url": "https://doi.org/10.1007/s00205-026-02232-1",
+          "source": "Cheng, Faile and Krupa"
+        },
+        {
+          "year": "2026",
+          "text": "Jin posted an Astra-generated proposed solution to AIM Problem 360. The manuscript has no formal proof and remains independently unverified.",
+          "url": "https://hexagonmath.org/2612.07596v1",
+          "source": "Kaiwen Jin · Hexagon"
+        }
+      ],
+      "url": "https://hexagonmath.org/2612.07596v1",
+      "millennium": false
+    },
+    {
+      "id": "ballier-stein-domino",
+      "title": "Ballier-Stein domino characterization",
+      "field": "Geometric group theory and symbolic dynamics",
+      "status": "Counterexample · claimant Lean formalization · external review pending",
+      "question": "Is the domino problem decidable for a finitely generated group exactly when that group is virtually free?",
+      "summary": "Wentao Li and GPT-6.2 Astra construct a two-generator group with a decidable domino problem and finite subgroups of unbounded order, so it is not virtually free. Every nonempty subshift of finite type on the group has a finite-orbit configuration.",
+      "ai": "Li initiated the investigation and reviewed the main ideas. GPT-6.2 Astra developed the counterexample, proof and manuscript, and AI agents formalized the main theorem in Lean 4. The pinned project reports kernel checks, but the consequences in Section 5 are prose only and no independent mathematical review was located.",
+      "milestones": [
+        {
+          "year": "2018",
+          "text": "Ballier and Stein proved the virtually-free characterization for finitely generated groups of polynomial growth and conjectured it for all finitely generated groups.",
+          "url": "https://doi.org/10.4171/GGD/439",
+          "source": "Ballier and Stein"
+        },
+        {
+          "year": "2026",
+          "text": "Li and GPT-6.2 Astra posted a counterexample. The pinned Lean project formalizes the main theorem and executable decider; independent review remains pending.",
+          "url": "https://github.com/VictorLiwentao/ballier-stein-domino/tree/5f3ce24677e0e795e9d90960bc385214322f0c6f",
+          "source": "Li · manuscript and Lean project"
+        }
+      ],
+      "url": "https://hexagonmath.org/2612.07733v1",
+      "millennium": false
+    },
+    {
+      "id": "abc-d-conjecture",
+      "title": "The multi-term abc conjecture",
+      "field": "Diophantine geometry and number theory",
+      "status": "Proof claim · claimant Lean formalization · independent review pending",
+      "question": "For coprime nonzero integers summing to zero, can their heights be bounded in terms of the product of the distinct prime divisors, with controlled exceptional sets or exponents?",
+      "summary": "Granville's preprint derives a Vojta-style multi-term abc bound outside a polynomial exceptional set and unconditional bounds when no proper subsum vanishes. It reports exponent 3 for four terms and 2 plus epsilon under pairwise coprimality, with applications to multi-term Fermat-Catalan equations.",
+      "ai": "Andrew Granville selected and steered the questions. He credits Claude with the proofs, GPT-6.3 Astra with a sanity check and ChatGPT with contributions to some geometric arguments. Connor Olson and Ken Ono at Axiom Math produced the Lean formalization. The strongest theorem relies on OpenAI's recent Vojta claim, and no independent audit was located.",
+      "milestones": [
+        {
+          "year": "1994",
+          "text": "Browkin and Brzezinski proposed a four-term abc inequality with exponent 3.",
+          "url": "https://hexagonmath.org/2612.06917v1",
+          "source": "Historical account in Granville's preprint"
+        },
+        {
+          "year": "2026",
+          "text": "Granville with Claude posted multi-term abc bounds and applications. Axiom Math released a Lean formalization of the numbered results, while independent review and review of the underlying Vojta input remain pending.",
+          "url": "https://github.com/AxiomMath/AbcDConjecture",
+          "source": "Granville, Claude and Axiom Math"
+        }
+      ],
+      "url": "https://hexagonmath.org/2612.06917v1",
+      "millennium": false
+    },
     {
       "id": "quantum-topology-golden-library",
       "title": "A reusable Lean library for quantum topology",
@@ -1920,6 +2099,113 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-25",
+      "id": "glimm-lax-uniqueness-bounded-data",
+      "title": "Glimm-Lax uniqueness for bounded measurable data",
+      "field": "Hyperbolic conservation laws",
+      "system": "OpenAI Codex GPT-6.3 Astra",
+      "kind": "Claim",
+      "status": "Preprint claim; no formal proof; independent review pending",
+      "question": "Are Glimm-Lax solutions unique for arbitrary bounded measurable initial data close to a constant state without fractional Sobolev regularity?",
+      "solution": "The proposed proof compares spatial primitives of two solutions. It obtains an order-t bound near the initial time, controls increments across disjoint intervals and iterates a comparison from t to Qt with a square-root-Q cost.",
+      "credit": "Kaiwen Jin selected and submitted the problem. OpenAI Codex GPT-6.3 Astra developed the argument, wrote the manuscript and performed AI checks. Jin reports understanding only some parts; no Lean formalization or independent human review is included.",
+      "sources": [
+        {
+          "name": "Jin · Hexagon manuscript and provenance",
+          "url": "https://hexagonmath.org/2612.07596v1"
+        },
+        {
+          "name": "Immutable first-public manuscript",
+          "url": "https://github.com/yuiyuiui/AI4MResearch/blob/dd395bc738b8ae8e2d5c0b5e03be100b86b7bfbe/papers/glimm-lax-uniqueness-bounded-measurable-data/paper.pdf"
+        }
+      ],
+      "problem": "glimm-lax-uniqueness",
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "GPT-6.3 Astra",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "Kaiwen Jin selected the problem, submitted the manuscript and reviewed some parts."
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "id": "ballier-stein-domino-counterexample",
+      "title": "Counterexample to the Ballier-Stein domino characterization",
+      "field": "Geometric group theory and symbolic dynamics",
+      "system": "GPT-6.2 Astra",
+      "kind": "Counterexample",
+      "status": "Claimant Lean formalization; external review pending",
+      "question": "Is the domino problem decidable only for finitely generated groups that are virtually free?",
+      "solution": "The construction builds a sequence of virtually free groups, tests each finite rule system on a retained finite quotient and enlarges later finite subgroups. Averaging over explicit Folner sets forces every tiling of the limit group to pass a finite-stage test, yielding a decider, while unbounded finite subgroups rule out virtual freeness.",
+      "credit": "Wentao Li initiated the investigation and reviewed the main ideas. GPT-6.2 Astra developed the counterexample, proof and manuscript. AI agents formalized the main theorem in Lean 4. The formal project is pinned, but external mathematical review remains pending.",
+      "sources": [
+        {
+          "name": "Li · Hexagon manuscript and provenance",
+          "url": "https://hexagonmath.org/2612.07733v1"
+        },
+        {
+          "name": "Pinned Lean project",
+          "url": "https://github.com/VictorLiwentao/ballier-stein-domino/tree/5f3ce24677e0e795e9d90960bc385214322f0c6f"
+        }
+      ],
+      "problem": "ballier-stein-domino",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "GPT-6.2 Astra",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "Wentao Li initiated and directed the project, reviewed the ideas and released the result."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "id": "abc-d-conjecture-granville-claude",
+      "title": "The multi-term abc conjecture and unconditional variants",
+      "field": "Diophantine geometry and number theory",
+      "system": "Claude, GPT-6.3 Astra and ChatGPT",
+      "kind": "Proof",
+      "status": "Preprint claim; claimant Lean formalization; independent review pending",
+      "question": "How strongly can the size of several coprime integers summing to zero be controlled by the distinct primes dividing their product?",
+      "solution": "The preprint uses the recent Vojta framework to obtain an exponent 1 plus epsilon outside a polynomial exceptional set. It then removes that set under a no-vanishing-subsum hypothesis at exponent binomial(n,2) plus epsilon, with sharper four-term and pairwise-coprime bounds and Diophantine applications.",
+      "credit": "Andrew Granville chose and steered the questions. He credits Claude with the proofs, GPT-6.3 Astra with a sanity check and ChatGPT with some geometric arguments. Connor Olson and Ken Ono at Axiom Math produced the Lean formalization. The Vojta input and statement correspondence still need independent review.",
+      "sources": [
+        {
+          "name": "Granville with Claude · manuscript",
+          "url": "https://hexagonmath.org/pdf/2612.06917v1#page=1"
+        },
+        {
+          "name": "Axiom Math · Lean formalization",
+          "url": "https://github.com/AxiomMath/AbcDConjecture"
+        }
+      ],
+      "problem": "abc-d-conjecture",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "Claude, version not specified",
+            "organization": "Anthropic"
+          },
+          {
+            "name": "GPT-6.3 Astra",
+            "organization": "OpenAI"
+          },
+          {
+            "name": "ChatGPT, version not specified",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "Andrew Granville steered and curated the research; Connor Olson and Ken Ono led the Axiom Math formalization."
+      }
+    },
     {
       "date": "2026-12-23",
       "id": "quantum-topology-golden-library",
@@ -6388,7 +6674,7 @@
   ],
   "openaiMath": {
     "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
-    "checkedAt": "2026-12-24T16:05:02+00:00",
+    "checkedAt": "2026-12-25T16:10:38+00:00",
     "files": {
       "README.md": "8b07b1a1981f16eb9d4ef67cf0585e5c79b72183",
       "history.md": "623e1a932705c7ff36aea3494a0bfc84e747652c",

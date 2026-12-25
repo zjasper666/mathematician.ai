@@ -1,6 +1,62 @@
 {
   "solved": [
     {
+      "id": "glimm-lax-uniqueness",
+      "title": "Glimm-Lax uniqueness for bounded measurable data",
+      "date": "2026-12-25",
+      "field": "Hyperbolic conservation laws",
+      "system": "OpenAI Codex GPT-6.3 Astra",
+      "status": "Preprint claim; independent review pending",
+      "summary": "An AI-generated manuscript proposes uniqueness for the Glimm-Lax class with arbitrary sufficiently small bounded measurable initial data.",
+      "detail": "The argument compares spatial primitives and iterates a t-to-Qt estimate. No Lean formalization or independent human review is included, and Kaiwen Jin reports understanding only part of the proof.",
+      "sources": [
+        {
+          "name": "Jin · Hexagon",
+          "url": "https://hexagonmath.org/2612.07596v1"
+        }
+      ]
+    },
+    {
+      "id": "ballier-stein-domino",
+      "title": "A non-virtually-free group with decidable domino problem",
+      "date": "2026-12-25",
+      "field": "Geometric group theory and symbolic dynamics",
+      "system": "OpenAI GPT-6.2 Astra",
+      "status": "Counterexample; claimant Lean formalization",
+      "summary": "A two-generator group with a decidable domino problem and finite subgroups of unbounded order disproves the proposed virtually-free characterization.",
+      "detail": "Li directed the project and GPT-6.2 Astra developed the counterexample and proof. The pinned Lean project formalizes the main theorem and executable decider, but no independent mathematical review was located.",
+      "sources": [
+        {
+          "name": "Li · Hexagon",
+          "url": "https://hexagonmath.org/2612.07733v1"
+        },
+        {
+          "name": "Pinned Lean project",
+          "url": "https://github.com/VictorLiwentao/ballier-stein-domino/tree/5f3ce24677e0e795e9d90960bc385214322f0c6f"
+        }
+      ]
+    },
+    {
+      "id": "abc-d-conjecture",
+      "title": "The multi-term abc conjecture and beyond",
+      "date": "2026-12-24",
+      "field": "Diophantine geometry and number theory",
+      "system": "Claude, GPT-6.3 Astra and ChatGPT",
+      "status": "Preprint claim; claimant Lean formalization",
+      "summary": "Granville with Claude claims Vojta-style multi-term abc bounds, unconditional no-subsum variants and sharper four-term estimates.",
+      "detail": "The strongest statement relies on OpenAI's recent Vojta theorem. Axiom Math formalized the numbered results, but no independent audit of the mathematics or paper-to-Lean correspondence was located.",
+      "sources": [
+        {
+          "name": "Granville with Claude · manuscript",
+          "url": "https://hexagonmath.org/2612.06917v1"
+        },
+        {
+          "name": "Axiom Math · Lean repository",
+          "url": "https://github.com/AxiomMath/AbcDConjecture"
+        }
+      ]
+    },
+    {
       "id": "tasep-schubert-positivity",
       "title": "Schubert positivity for an inhomogeneous particle process",
       "date": "2026-12-21",
