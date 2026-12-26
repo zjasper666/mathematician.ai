@@ -1,6 +1,70 @@
 {
   "solved": [
     {
+      "id": "binary-inspiral-general-relativity",
+      "title": "Wide-orbit binary inspirals in general relativity",
+      "date": "2026-12-26",
+      "field": "General relativity and geometric analysis",
+      "system": "Nth Research Collective Beyond",
+      "status": "Preprint claim; no human understanding; independent review pending",
+      "summary": "An AI-generated manuscript claims exact wide-orbit binary inspiral solutions with thin artificial matter clouds.",
+      "detail": "The construction does not settle the complete-vacuum two-black-hole problem, merger or stability and supplies no physical material law for the clouds.",
+      "sources": [
+        {
+          "name": "D'Ambrosio and Nth Research Collective · Hexagon",
+          "url": "https://hexagonmath.org/2612.08236v1"
+        }
+      ]
+    },
+    {
+      "id": "periodic-triangulation-cardy",
+      "title": "Cardy's formula on periodic planar triangulations",
+      "date": "2026-12-26",
+      "field": "Probability and statistical mechanics",
+      "system": "Claude · ChatGPT · Gemini",
+      "status": "Preprint claim; claimant-linked Lean source; independent review pending",
+      "summary": "An AI-heavy manuscript claims Cardy, SLE6, CLE6 and quad-crossing limits in a fixed chart for every periodic planar triangulation.",
+      "detail": "The scope is fair site percolation, and no independent build or statement-fidelity audit of the linked Lean source was found.",
+      "sources": [
+        {
+          "name": "Goel · Hexagon",
+          "url": "https://hexagonmath.org/pdf/2612.08325v1#page=1"
+        }
+      ]
+    },
+    {
+      "id": "biharmonic-sphere-cmc",
+      "title": "Constant mean curvature of biharmonic hypersurfaces",
+      "date": "2026-12-26",
+      "field": "Differential geometry",
+      "system": "Claude · ChatGPT · Gemini",
+      "status": "Preprint claim; claimant-linked Lean source; independent review pending",
+      "summary": "An AI-heavy manuscript claims that every connected biharmonic hypersurface in a sphere has constant mean curvature.",
+      "detail": "Classification, higher codimension and a pseudo-Riemannian exception remain open, and independent verification is pending.",
+      "sources": [
+        {
+          "name": "Goel · Hexagon",
+          "url": "https://hexagonmath.org/pdf/2612.08331v1#page=1"
+        }
+      ]
+    },
+    {
+      "id": "zarankiewicz-13-13-3-4",
+      "title": "The exact value z(13,13;3,4)",
+      "date": "2026-12-26",
+      "field": "Extremal combinatorics",
+      "system": "Muse",
+      "status": "Independent reproduction claim; Lean lower bound; DRAT verification pending",
+      "summary": "Hong Xiang and Muse independently reproduced the reported exact value 102 with a Lean-checked witness and SAT/DRAT upper-bound evidence.",
+      "detail": "The large DRAT archives are not yet publicly preserved and were not checked through an independent trusted channel.",
+      "sources": [
+        {
+          "name": "Xiang and Muse · Hexagon",
+          "url": "https://hexagonmath.org/pdf/2612.08307v1#page=1"
+        }
+      ]
+    },
+    {
       "id": "glimm-lax-uniqueness",
       "title": "Glimm-Lax uniqueness for bounded measurable data",
       "date": "2026-12-25",

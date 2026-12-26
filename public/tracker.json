@@ -1,7 +1,47 @@
 {
-  "asOf": "2026-12-25",
-  "checkedAt": "2026-12-25T16:11:03+00:00",
+  "asOf": "2026-12-26",
+  "checkedAt": "2026-12-26T16:08:19+00:00",
   "runs": [
+    {
+      "at": "2026-12-26T16:08:19+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official problem, rules and news pages were checked for all seven Millennium problems. Clay has announced no new prize or status decision since its December 23 update and continues to require publication, time and broad acceptance."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Four December 26 milestones were added with explicit trust boundaries: a certificate-based Zarankiewicz confirmation and three unreviewed AI-heavy claims in general relativity, percolation and differential geometry."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents; history, catalog, Lean scope and independent-check sources showed no repository change. The fresh Sites source helper failed, so the review used a clean checkout whose commit exactly matched deployed Site version 18; a newer unpublished branch tip could not be excluded."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 26: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for proof claims, formalizations, corrections and withdrawals. Indexing was incomplete. A relaxed-Collatz lead was traced to its public repository but not promoted because its historical significance and independent verification remain unclear."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public posts were searched for AI mathematics results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary papers and repositories reviewed."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public mathematics and AI-mathematics discussions were searched. The relaxed-Collatz variant was followed to its repository; reposts, popularity and speculation were not treated as evidence."
+        }
+      ]
+    },
     {
       "at": "2026-12-25T16:11:03+00:00",
       "coverage": [
@@ -327,27 +367,27 @@
     {
       "name": "Clay Mathematics Institute",
       "status": "Checked",
-      "note": "Official problem and news pages were checked for all seven Millennium problems. Clay still lists only Poincare as solved, has announced no new prize, and continues to require rigorous human understanding and broad acceptance for the recent Riemann, BSD and Navier-Stokes claims."
+      "note": "Official problem, rules and news pages were checked for all seven Millennium problems. Clay has announced no new prize or status decision since its December 23 update and continues to require publication, time and broad acceptance."
     },
     {
       "name": "Research papers",
       "status": "Checked",
-      "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Three significant AI-assisted releases were added: Granville's multi-term abc claim, Li's formalized counterexample to the Ballier-Stein domino conjecture, and Jin's proposed Glimm-Lax uniqueness proof."
+      "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Four December 26 milestones were added with explicit trust boundaries: a certificate-based Zarankiewicz confirmation and three unreviewed AI-heavy claims in general relativity, percolation and differential geometry."
     },
     {
       "name": "Labs and proof repositories",
       "status": "Limited",
-      "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents. Axiom Math's abc-d repository, Li's pinned Lean project and independent-check sources were reviewed. The fresh Sites source helper failed, so the review used a clean checkout whose commit exactly matched deployed Site version 18; a newer unpublished branch tip could not be excluded."
+      "note": "OpenAI Math remained at commit 25d68c0 with 381 families, 756 manuscripts and 254 Lean scope documents; history, catalog, Lean scope and independent-check sources showed no repository change. The fresh Sites source helper failed, so the review used a clean checkout whose commit exactly matched deployed Site version 18; a newer unpublished branch tip could not be excluded."
     },
     {
       "name": "Epoch AI",
       "status": "Checked",
-      "note": "FrontierMath and related benchmark data were refreshed on December 25: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
+      "note": "FrontierMath and related benchmark data were refreshed on December 26: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
     },
     {
       "name": "X",
       "status": "Limited",
-      "note": "Indexed public posts were searched for new proof claims, formalizations, corrections and withdrawals. Indexing was incomplete; an expert Tate-proof discussion lacked an accessible primary post, and no social-only claim was promoted."
+      "note": "Indexed public posts were searched for proof claims, formalizations, corrections and withdrawals. Indexing was incomplete. A relaxed-Collatz lead was traced to its public repository but not promoted because its historical significance and independent verification remain unclear."
     },
     {
       "name": "LinkedIn",
@@ -357,10 +397,42 @@
     {
       "name": "Reddit",
       "status": "Limited",
-      "note": "Public mathematics and AI-mathematics discussions were searched. Reposts and Millennium-problem speculation were not promoted; relevant leads were checked against primary papers and formal repositories."
+      "note": "Public mathematics and AI-mathematics discussions were searched. The relaxed-Collatz variant was followed to its repository; reposts, popularity and speculation were not treated as evidence."
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-26",
+      "problem": "binary-inspiral-general-relativity",
+      "title": "AI-generated preprint claims exact wide-orbit binary inspiral solutions in general relativity",
+      "kind": "Proof claim",
+      "url": "https://hexagonmath.org/2612.08236v1",
+      "source": "Ian D'Ambrosio and Nth Research Collective"
+    },
+    {
+      "date": "2026-12-26",
+      "problem": "periodic-triangulation-cardy",
+      "title": "AI-heavy preprint claims a fixed linear chart for Cardy's formula on every periodic planar triangulation",
+      "kind": "Proof claim",
+      "url": "https://hexagonmath.org/pdf/2612.08325v1#page=1",
+      "source": "Dave Goel"
+    },
+    {
+      "date": "2026-12-26",
+      "problem": "biharmonic-sphere-cmc",
+      "title": "AI-heavy preprint claims constant mean curvature for every biharmonic hypersurface in a sphere",
+      "kind": "Proof claim",
+      "url": "https://hexagonmath.org/pdf/2612.08331v1#page=1",
+      "source": "Dave Goel"
+    },
+    {
+      "date": "2026-12-26",
+      "problem": "zarankiewicz-13-13-3-4",
+      "title": "Muse-assisted project independently reproduces z(13,13;3,4)=102 with Lean and SAT evidence",
+      "kind": "Independent confirmation",
+      "url": "https://hexagonmath.org/pdf/2612.08307v1#page=1",
+      "source": "Hong Xiang and Muse"
+    },
     {
       "date": "2026-12-25",
       "problem": "glimm-lax-uniqueness",
@@ -899,6 +971,106 @@
     }
   ],
   "problems": [
+    {
+      "id": "binary-inspiral-general-relativity",
+      "title": "Wide-orbit binary inspirals in general relativity",
+      "field": "General relativity and geometric analysis",
+      "status": "AI-generated preprint claim · no human understanding · independent review pending",
+      "question": "Can one construct exact asymptotically flat solutions of Einstein's equations containing two compact bodies that orbit and spiral inward while obeying the dominant energy condition?",
+      "summary": "A December 26 preprint claims exact wide-orbit solutions for pairs of Schwarzschild or Kerr black holes, or static stars, surrounded by thin artificial matter clouds. The construction is vacuum away from the clouds and is claimed to reproduce standard inspiral laws over a prescribed interval.",
+      "ai": "Nth Research Collective Beyond generated the work. Ian D'Ambrosio is the named contributor, while the provenance statement reports no human understanding of any part. The result does not cover complete vacuum binaries, merger, stability or a physical material law for the clouds.",
+      "milestones": [
+        {
+          "year": "1989",
+          "text": "Bartnik framed the problem of exact nonstationary isolated systems and the gap between approximation schemes and global solutions.",
+          "url": "https://doi.org/10.1007/BF01238931",
+          "source": "Robert Bartnik"
+        },
+        {
+          "year": "2026",
+          "text": "An AI-generated preprint claimed exact wide-orbit binary inspirals with thin matter clouds; complete-vacuum binaries and independent verification remain open.",
+          "url": "https://hexagonmath.org/2612.08236v1",
+          "source": "Ian D'Ambrosio · Nth Research Collective"
+        }
+      ],
+      "url": "https://hexagonmath.org/2612.08236v1",
+      "millennium": false
+    },
+    {
+      "id": "periodic-triangulation-cardy",
+      "title": "Cardy's formula on periodic planar triangulations",
+      "field": "Probability and statistical mechanics",
+      "status": "AI-heavy preprint claim · claimant-linked Lean source · independent review pending",
+      "question": "Does critical site percolation on every doubly periodic planar triangulation have the conformally invariant scaling limits predicted by Cardy's formula after one fixed real-linear change of coordinates?",
+      "summary": "A December 26 preprint claims a fixed chart in which crossing probabilities converge to Cardy's formula and interfaces, loop ensembles and quad-crossing configurations converge to SLE6 and CLE6 limits along the full sequence.",
+      "ai": "Dave Goel reports that Claude, ChatGPT and Gemini did the overwhelming majority of the work under his steering. A linked Lean source accompanies the claim, but no independent build or statement-fidelity audit was found. The result is limited to fair site percolation on periodic triangulations.",
+      "milestones": [
+        {
+          "year": "2001",
+          "text": "Smirnov proved Cardy's formula and conformal invariance for critical site percolation on the triangular lattice.",
+          "url": "https://doi.org/10.1016/S0764-4442(00)01776-9",
+          "source": "Stanislav Smirnov"
+        },
+        {
+          "year": "2026",
+          "text": "Goel posted an AI-heavy preprint claiming the fixed-chart result for every doubly periodic planar triangulation; independent verification is pending.",
+          "url": "https://hexagonmath.org/pdf/2612.08325v1#page=1",
+          "source": "Dave Goel"
+        }
+      ],
+      "url": "https://hexagonmath.org/pdf/2612.08325v1#page=1",
+      "millennium": false
+    },
+    {
+      "id": "biharmonic-sphere-cmc",
+      "title": "Constant mean curvature of biharmonic hypersurfaces",
+      "field": "Differential geometry",
+      "status": "AI-heavy preprint claim · claimant-linked Lean source · independent review pending",
+      "question": "Must every connected biharmonic hypersurface in a round sphere have constant mean curvature?",
+      "summary": "A December 26 preprint claims the hypersurface case of the Balmus-Montaldo-Oniciuc conjecture for every dimension at least two, with a broader statement for Delta H = Lambda H in space forms.",
+      "ai": "Dave Goel reports that Claude, ChatGPT and Gemini did the overwhelming majority of the work under his steering. A linked Lean source is available, but no independent build or fidelity review was found. Classification, higher codimension and a pseudo-Riemannian null-gradient case remain open.",
+      "milestones": [
+        {
+          "year": "2008",
+          "text": "Balmus, Montaldo and Oniciuc formulated the constant-mean-curvature conjecture for proper biharmonic submanifolds of spheres.",
+          "url": "https://doi.org/10.1007/s00574-008-0017-5",
+          "source": "Balmus · Montaldo · Oniciuc"
+        },
+        {
+          "year": "2026",
+          "text": "Goel posted an AI-heavy preprint claiming the full hypersurface case; classification and independent verification remain open.",
+          "url": "https://hexagonmath.org/pdf/2612.08331v1#page=1",
+          "source": "Dave Goel"
+        }
+      ],
+      "url": "https://hexagonmath.org/pdf/2612.08331v1#page=1",
+      "millennium": false
+    },
+    {
+      "id": "zarankiewicz-13-13-3-4",
+      "title": "The exact value z(13,13;3,4)",
+      "field": "Extremal combinatorics",
+      "status": "Independent reproduction claim · Lean lower bound · DRAT verification pending",
+      "question": "What is the maximum number of ones in a 13 by 13 binary matrix containing no all-one 3 by 4 submatrix?",
+      "summary": "After an earlier December result reported the exact value 102, Hong Xiang and the Muse agent independently reproduced it. Their lower-bound witness is checked in Lean and the upper bound is split into 21,250 SAT leaves with DRAT evidence.",
+      "ai": "Muse carried out the search, encoding, computation, verification and drafting. Hong Xiang set the goal, research direction and tradeoffs and signed as responsible author. The large DRAT archives are not yet publicly preserved and were not checked through an independent trusted channel.",
+      "milestones": [
+        {
+          "year": "2026",
+          "text": "Ye first reported z(13,13;3,4)=102 with a reproducible exhaustive package, but without a formal proof certificate.",
+          "url": "https://hexagonmath.org/",
+          "source": "Ye"
+        },
+        {
+          "year": "2026",
+          "text": "Xiang and Muse independently reproduced 102 using a Lean-checked witness and SAT/DRAT upper-bound evidence; independent DRAT checking remains pending.",
+          "url": "https://hexagonmath.org/pdf/2612.08307v1#page=1",
+          "source": "Hong Xiang · Muse"
+        }
+      ],
+      "url": "https://hexagonmath.org/pdf/2612.08307v1#page=1",
+      "millennium": false
+    },
     {
       "id": "glimm-lax-uniqueness",
       "title": "Glimm-Lax uniqueness for bounded measurable data",
@@ -2099,6 +2271,138 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-26",
+      "id": "binary-inspiral-general-relativity-claim",
+      "title": "Exact wide-orbit binary inspirals with matter clouds",
+      "field": "General relativity and geometric analysis",
+      "system": "Nth Research Collective Beyond",
+      "kind": "Claim",
+      "status": "Preprint claim; no human understanding; independent review pending",
+      "question": "Can exact asymptotically flat Einstein solutions describe two compact bodies orbiting and spiraling inward?",
+      "solution": "The manuscript constructs particular wide-orbit solutions with thin artificial matter clouds around two compact objects and claims quadrupole, Einstein-Infeld-Hoffmann and Peters behavior over a prescribed interval.",
+      "credit": "Nth Research Collective Beyond generated the work. Ian D'Ambrosio is the named contributor, and the provenance statement reports no human understanding of any part.",
+      "sources": [
+        {
+          "name": "D'Ambrosio and Nth Research Collective · manuscript and provenance",
+          "url": "https://hexagonmath.org/2612.08236v1"
+        }
+      ],
+      "problem": "binary-inspiral-general-relativity",
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Beyond",
+            "organization": "Nth Research Collective"
+          }
+        ],
+        "people": "Ian D'Ambrosio is the named contributor; the provenance statement reports no human understanding."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "periodic-triangulation-cardy-claim",
+      "title": "Cardy's formula in a fixed chart for periodic triangulations",
+      "field": "Probability and statistical mechanics",
+      "system": "Claude · ChatGPT · Gemini",
+      "kind": "Claim",
+      "status": "Preprint claim; claimant-linked Lean source; independent review pending",
+      "question": "Does critical site percolation on every periodic planar triangulation have the standard conformally invariant scaling limits after a fixed linear change of coordinates?",
+      "solution": "The preprint introduces a weighted orthogonal rim field and maximal rim inequality to claim Cardy, SLE6, CLE6 and quad-crossing limits along the full sequence.",
+      "credit": "Dave Goel steered the project and assumes responsibility. He reports that Claude, ChatGPT and Gemini performed the overwhelming majority of the work; model versions were not specified.",
+      "sources": [
+        {
+          "name": "Goel · manuscript and provenance",
+          "url": "https://hexagonmath.org/pdf/2612.08325v1#page=1"
+        }
+      ],
+      "problem": "periodic-triangulation-cardy",
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Claude",
+            "organization": "Anthropic"
+          },
+          {
+            "name": "ChatGPT",
+            "organization": "OpenAI"
+          },
+          {
+            "name": "Gemini",
+            "organization": "Google"
+          }
+        ],
+        "people": "Dave Goel steered the work and assumes responsibility."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "biharmonic-sphere-cmc-claim",
+      "title": "Constant mean curvature for biharmonic hypersurfaces",
+      "field": "Differential geometry",
+      "system": "Claude · ChatGPT · Gemini",
+      "kind": "Claim",
+      "status": "Preprint claim; claimant-linked Lean source; independent review pending",
+      "question": "Must every connected biharmonic hypersurface in a sphere have constant mean curvature?",
+      "solution": "The proposed proof reduces the nonconstant case to an ordinary differential equation along the mean-curvature gradient and uses complex-time singularity exclusion and removability.",
+      "credit": "Dave Goel steered the project and assumes responsibility. He reports that Claude, ChatGPT and Gemini performed the overwhelming majority of the work; model versions were not specified.",
+      "sources": [
+        {
+          "name": "Goel · manuscript and provenance",
+          "url": "https://hexagonmath.org/pdf/2612.08331v1#page=1"
+        }
+      ],
+      "problem": "biharmonic-sphere-cmc",
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Claude",
+            "organization": "Anthropic"
+          },
+          {
+            "name": "ChatGPT",
+            "organization": "OpenAI"
+          },
+          {
+            "name": "Gemini",
+            "organization": "Google"
+          }
+        ],
+        "people": "Dave Goel steered the work and assumes responsibility."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "zarankiewicz-13-13-3-4-reproduction",
+      "title": "Independent reproduction of z(13,13;3,4)=102",
+      "field": "Extremal combinatorics",
+      "system": "Muse",
+      "kind": "Formalization",
+      "status": "Independent reproduction claim; Lean lower bound; independent DRAT verification pending",
+      "question": "Is the exact Zarankiewicz number z(13,13;3,4) equal to 102?",
+      "solution": "The project checks a 102-entry lower-bound witness in Lean and derives the upper bound through a 21,250-leaf SAT split with DRAT evidence. The large DRAT archives are not yet publicly preserved or independently checked through a trusted channel.",
+      "credit": "Muse executed the search, encoding, computation, verification and drafting. Hong Xiang set the goal, direction and tradeoffs and signed as responsible author.",
+      "sources": [
+        {
+          "name": "Xiang and Muse · manuscript and provenance",
+          "url": "https://hexagonmath.org/pdf/2612.08307v1#page=1"
+        }
+      ],
+      "problem": "zarankiewicz-13-13-3-4",
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Muse",
+            "organization": "Independent research agent"
+          }
+        ],
+        "people": "Hong Xiang set the goal, direction and tradeoffs and signed as responsible author."
+      }
+    },
     {
       "date": "2026-12-25",
       "id": "glimm-lax-uniqueness-bounded-data",
@@ -6674,7 +6978,7 @@
   ],
   "openaiMath": {
     "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
-    "checkedAt": "2026-12-25T16:10:38+00:00",
+    "checkedAt": "2026-12-26T16:08:07+00:00",
     "files": {
       "README.md": "8b07b1a1981f16eb9d4ef67cf0585e5c79b72183",
       "history.md": "623e1a932705c7ff36aea3494a0bfc84e747652c",
