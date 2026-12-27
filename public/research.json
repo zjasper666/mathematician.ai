@@ -1,6 +1,206 @@
 {
   "solved": [
     {
+      "id": "bsd-strong-number-fields",
+      "title": "Full Birch and Swinnerton-Dyer formula over number fields",
+      "field": "Arithmetic geometry",
+      "system": "OpenAI internal model",
+      "status": "Full BSD claimed · Lean supplied · independent checks pending",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "OpenAI · BSD over number fields",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · strong BSD for elliptic curves",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · the volume calculation",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/paper.pdf"
+        },
+        {
+          "name": "Lean statement · general formula",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/NumberFieldBSD.lean"
+        },
+        {
+          "name": "Lean statement · elliptic curves",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/StrongBSD.lean"
+        },
+        {
+          "name": "OpenAI · release and revisions",
+          "url": "https://github.com/openai/math/pull/11"
+        },
+        {
+          "name": "Andrew Sutherland · checks on the earlier release",
+          "url": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
+          "name": "Clay Mathematics Institute · BSD status",
+          "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+        },
+        {
+          "name": "OpenAI · scope of the 11 Lean statements",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md"
+        },
+        {
+          "name": "OpenAI · attribution",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/README.md"
+        }
+      ],
+      "summary": "OpenAI claims both predictions for every abelian variety over a number field, including every elliptic curve over ℚ.",
+      "detail": "The rank predicts where the first nonzero term of an L-function appears at s = 1. Does arithmetic also predict its exact coefficient? OpenAI claims both predictions for every abelian variety over a number field, including every elliptic curve over ℚ. The argument uses synthetic arithmetic cohomology to compute the coefficient’s magnitude as a volume. Cancellation in sums over primes fixes its sign. Global continuation and the functional equation remain open in general. OpenAI credits an unnamed internal model. The eight papers are dated December 25 and reached GitHub on December 26 Pacific time. Andrew Sutherland’s 48 checks cover the earlier release. Clay still lists BSD as active. No prize has been announced."
+    },
+    {
+      "id": "sato-tate-abelian-varieties",
+      "title": "Generalized Sato–Tate conjecture for abelian varieties",
+      "field": "Arithmetic geometry",
+      "system": "OpenAI internal model",
+      "status": "Proof claim · Lean supplied · independent checks pending",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "OpenAI · BSD over number fields",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf"
+        },
+        {
+          "name": "Lean statement · equidistribution",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/SatoTate.lean"
+        },
+        {
+          "name": "Andrew Sutherland · Sato–Tate distributions",
+          "url": "https://arxiv.org/abs/1604.01256"
+        },
+        {
+          "name": "OpenAI · scope of the 11 Lean statements",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md"
+        },
+        {
+          "name": "OpenAI · attribution",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/README.md"
+        }
+      ],
+      "summary": "OpenAI claims equidistribution of the full normalized Frobenius classes at primes of good reduction over every number field.",
+      "detail": "When an abelian variety is reduced modulo different primes, do its normalized point-count statistics follow the distribution predicted by its symmetries? OpenAI claims equidistribution of the full normalized Frobenius classes at primes of good reduction over every number field. The proposed proof controls averages of functions that distinguish these classes. Point counts capture only part of that information. OpenAI credits an unnamed internal model. The release includes Lean source. Independent verification of this new statement is pending."
+    },
+    {
+      "id": "bsd-artin-twists",
+      "title": "BSD rank formula for Artin twists",
+      "field": "Arithmetic geometry",
+      "system": "OpenAI internal model",
+      "status": "Rank formula claimed · twisted coefficient outside Lean scope",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "OpenAI · Artin twists and equivariant BSD",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf"
+        },
+        {
+          "name": "Lean statement · order of vanishing",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/EquivariantBSDRank.lean"
+        },
+        {
+          "name": "OpenAI · release and revisions",
+          "url": "https://github.com/openai/math/pull/11"
+        },
+        {
+          "name": "OpenAI · scope of the 11 Lean statements",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md"
+        },
+        {
+          "name": "OpenAI · attribution",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/README.md"
+        }
+      ],
+      "summary": "The proposed formula identifies the order at 1 with the multiplicity of each irreducible representation.",
+      "detail": "Can the order of vanishing detect how points over a finite Galois extension split into symmetry types? The proposed formula identifies the order at 1 with the multiplicity of each irreducible representation. The paper also gives the magnitude of the leading coefficient and determines it for rational-valued characters. Its phase remains open in general. OpenAI supplied a Lean statement for the order of vanishing only. The paper leaves the integral equivariant Tamagawa number conjecture open. Independent review is pending."
+    },
+    {
+      "id": "prescribed-sha-primary",
+      "title": "Prescribing the p-primary part of a Tate–Shafarevich group",
+      "field": "Arithmetic geometry",
+      "system": "OpenAI internal model",
+      "status": "Proof claim · Lean supplied · independent checks pending",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "OpenAI · Artin twists and equivariant BSD",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf"
+        },
+        {
+          "name": "Lean statement · prescribed groups",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/PrescribedSha.lean"
+        },
+        {
+          "name": "OpenAI · scope of the 11 Lean statements",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md"
+        },
+        {
+          "name": "OpenAI · attribution",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/README.md"
+        }
+      ],
+      "summary": "OpenAI reports a construction of an abelian variety over ℚ for each prescribed group.",
+      "detail": "For a chosen prime p, can any finite abelian p-group occur as the entire part of this group killed by powers of p? OpenAI reports a construction of an abelian variety over ℚ for each prescribed group. The construction varies the variety and the extension field. Other primes are left unspecified. OpenAI credits an unnamed internal model. The release includes Lean source. Independent verification of this new statement is pending."
+    },
+    {
+      "id": "monodromy-prime-independence",
+      "title": "Independence of the auxiliary prime in connected monodromy",
+      "field": "Arithmetic geometry",
+      "system": "OpenAI internal model",
+      "status": "Proof claim · Lean supplied · independent checks pending",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "OpenAI · BSD over number fields",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf"
+        },
+        {
+          "name": "Lean statement · connected groups",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/MonodromyIndependence.lean"
+        },
+        {
+          "name": "OpenAI · scope of the 11 Lean statements",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md"
+        },
+        {
+          "name": "OpenAI · attribution",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/README.md"
+        }
+      ],
+      "summary": "OpenAI claims that the connected monodromy groups of compatible semisimple systems are isomorphic across primes and that the abelian parts remain compatible.",
+      "detail": "When compatible Galois representations use different primes, do the connected groups describing their symmetries agree? OpenAI claims that the connected monodromy groups of compatible semisimple systems are isomorphic across primes and that the abelian parts remain compatible. The theorem distinguishes abstract isomorphism from conjugacy inside a matrix group. OpenAI credits an unnamed internal model. The release includes Lean source. Independent verification of this new statement is pending."
+    },
+    {
+      "id": "conjugate-eigenform-ranks",
+      "title": "Equal analytic ranks for conjugate weight-two eigenforms",
+      "field": "Number theory",
+      "system": "OpenAI internal model",
+      "status": "Proof claim · Lean supplied · independent checks pending",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "OpenAI · Artin twists and equivariant BSD",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf"
+        },
+        {
+          "name": "Lean statement · analytic ranks",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/ConjugateEigenformRanks.lean"
+        },
+        {
+          "name": "OpenAI · scope of the 11 Lean statements",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md"
+        },
+        {
+          "name": "OpenAI · attribution",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/README.md"
+        }
+      ],
+      "summary": "OpenAI reports that all Galois conjugates of a normalized weight-two cuspidal eigenform have the same analytic rank.",
+      "detail": "Can changing the embedding of an eigenform’s coefficient field change the order of vanishing at 1? OpenAI reports that all Galois conjugates of a normalized weight-two cuspidal eigenform have the same analytic rank. The proof relates the order to a dimension that is independent of the embedding. OpenAI credits an unnamed internal model. The release includes Lean source. Independent verification of this new statement is pending."
+    },
+    {
       "id": "binary-inspiral-general-relativity",
       "title": "Wide-orbit binary inspirals in general relativity",
       "date": "2026-12-26",
@@ -192,7 +392,7 @@
       "system": "OpenAI · unnamed internal model",
       "status": "Lean checked · Clay active · no prize",
       "summary": "OpenAI’s formal proof addresses the rank statement in Clay’s problem. All eight independent checks passed. Clay lists BSD as active and has not awarded a prize.",
-      "detail": "OpenAI released a proposed proof of the rank equality on December 19. This is the statement Andrew Wiles specified for the Millennium Prize. The first nonzero term in the expansion at s = 1 gives the rank through its exponent. The refined conjecture also predicts that term’s coefficient, which remains undetermined in general over ℚ. OpenAI attributes the manuscripts and formal proofs to an unnamed internal model. On December 20 Andrew Sutherland, assisted by Claude Code, reported that all eight independent checks of the formal rank statement passed. Clay acknowledged the proposal on December 23. Human mathematical review is ongoing and no prize has been awarded.",
+      "detail": "OpenAI released a proposed proof of the rank equality on December 19. This is the statement Andrew Wiles specified for the Millennium Prize. The first nonzero term in the expansion at s = 1 gives the rank through its exponent. OpenAI subsequently claimed the exact coefficient in its separate strong BSD release. OpenAI attributes the manuscripts and formal proofs to an unnamed internal model. On December 20 Andrew Sutherland, assisted by Claude Code, reported that all eight independent checks of the formal rank statement passed. Clay acknowledged the proposal on December 23. Human mathematical review is ongoing and no prize has been awarded.",
       "sources": [
         {
           "name": "OpenAI Math",
@@ -213,6 +413,10 @@
         {
           "name": "Clay Mathematics Institute · December 23 update",
           "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+        },
+        {
+          "name": "OpenAI · BSD over number fields",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf"
         }
       ]
     },
@@ -224,7 +428,7 @@
       "system": "OpenAI · unnamed internal model",
       "status": "Lean checked · distinct from BSD over ℚ",
       "summary": "OpenAI’s separate formal result over global function fields covers both the rank and the leading coefficient. All eight independent checks of this statement passed.",
-      "detail": "OpenAI reports both parts of the formula over global function fields in its paper on the Tate conjecture. The Lean statement also includes finiteness of the Tate–Shafarevich group. This result concerns a different base field, so it leaves the refined formula over the rational numbers open in general. OpenAI credits an unnamed internal model. Andrew Sutherland at MIT, assisted by Claude Code, reported eight successful checks of the function-field statement on December 20. This check is separate from the rank result over ℚ.",
+      "detail": "OpenAI reports both parts of the formula over global function fields in its paper on the Tate conjecture. The Lean statement also includes finiteness of the Tate–Shafarevich group. OpenAI addressed the rational case in a separate, later manuscript on strong BSD. OpenAI credits an unnamed internal model. Andrew Sutherland at MIT, assisted by Claude Code, reported eight successful checks of the function-field statement on December 20. This check is separate from the rank result over ℚ.",
       "sources": [
         {
           "name": "OpenAI Math",
@@ -245,6 +449,10 @@
         {
           "name": "OpenAI · model attribution",
           "url": "https://github.com/openai/math/blob/main/README.md"
+        },
+        {
+          "name": "OpenAI · BSD over number fields",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf"
         }
       ]
     },
@@ -253,10 +461,10 @@
       "title": "Finiteness of Tate–Shafarevich groups",
       "date": "2026-12-19",
       "field": "Arithmetic geometry",
-      "status": "Lean checked · MIT",
+      "status": "Earlier Lean version checked · proof text corrected",
       "system": "OpenAI · unnamed internal model",
-      "summary": "The formal theorem gives finiteness over every number field. It also identifies each prime’s Selmer corank with the rank of the rational points. This settles a finiteness condition in BSD while leaving the leading coefficient over ℚ open in general.",
-      "detail": "Can the group measuring failures of a local-to-global principle be infinite for an abelian variety over a number field? The formal theorem gives finiteness over every number field. It also identifies each prime’s Selmer corank with the rank of the rational points. This settles a finiteness condition in BSD while leaving the leading coefficient over ℚ open in general. OpenAI attributes the work to an unnamed internal model. By December 20, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
+      "summary": "The formal theorem gives finiteness over every number field. It also identifies each prime’s Selmer corank with the rank of the rational points. The later strong BSD claim uses this finiteness result. OpenAI corrected a generator count in Proposition 18.3 without changing the theorem.",
+      "detail": "Can the group measuring failures of a local-to-global principle be infinite for an abelian variety over a number field? The formal theorem gives finiteness over every number field. It also identifies each prime’s Selmer corank with the rank of the rational points. The later strong BSD claim uses this finiteness result. OpenAI corrected a generator count in Proposition 18.3 without changing the theorem. OpenAI attributes the work to an unnamed internal model. By December 20, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement.",
       "sources": [
         {
           "name": "OpenAI · manuscript",
@@ -273,6 +481,10 @@
         {
           "name": "OpenAI · research and credits",
           "url": "https://github.com/openai/math/blob/main/README.md"
+        },
+        {
+          "name": "OpenAI · Proposition 18.3 correction",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md#correction-december-25-2026"
         }
       ]
     },
@@ -284,7 +496,7 @@
       "status": "Lean checked · MIT",
       "system": "OpenAI · unnamed internal model",
       "summary": "The rank argument puts every zero on the line with real part 1 in the elliptic normalization. The paper goes on to higher symmetric powers. Those extensions fall outside the checked theorem.",
-      "detail": "Where can the zeros of a rational elliptic curve’s completed L-function lie? The rank argument puts every zero on the line with real part 1 in the elliptic normalization. The paper goes on to higher symmetric powers. Those extensions fall outside the checked theorem. OpenAI attributes the work to an unnamed internal model. By December 20, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement. Sutherland extracted this particular statement from the rank development for a separate test.",
+      "detail": "Where can the zeros of a rational elliptic curve’s completed L-function lie? The rank argument puts every zero on the line with real part 1 in the elliptic normalization. The paper goes on to higher symmetric powers. Those extensions fall outside the checked theorem. OpenAI attributes the work to an unnamed internal model. By December 20, Andrew Sutherland at MIT, assisted by Claude Code, reported successful checks of the formal statement. Sutherland extracted this particular statement from the rank development for a separate test. The later BSD release lists a standalone Lean statement for the elliptic case.",
       "sources": [
         {
           "name": "OpenAI · manuscript",
@@ -301,6 +513,10 @@
         {
           "name": "OpenAI · research and credits",
           "url": "https://github.com/openai/math/blob/main/README.md"
+        },
+        {
+          "name": "Lean statement · new standalone statement",
+          "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/EllipticCurveRiemannHypothesis.lean"
         }
       ]
     },
