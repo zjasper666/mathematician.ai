@@ -1,7 +1,47 @@
 {
-  "asOf": "2026-12-26",
-  "checkedAt": "2026-12-26T16:08:19+00:00",
+  "asOf": "2026-12-27",
+  "checkedAt": "2026-12-27T16:07:28+00:00",
   "runs": [
+    {
+      "at": "2026-12-27T16:07:28+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official status and news pages were checked for all seven Millennium problems on December 27. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "All 45 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Three significant missed results from the December 23 Our Goldbach report were added: Corrádi-Kátai conditional on formal GRH, the exact Fon-Der-Flaass bound, and Thomas-Fermi-Choquard ground-state uniqueness. Each is separated from the stronger problems it does not settle."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, the eight family 387 preprints, 11 scoped Lean statements, family 386 correction and independent-check pages were reviewed. No new path change or withdrawal was found after family 387. MIT checks cover family 386 and the exotic 4-sphere release, but no independent check of family 387 was located. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 27 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public X posts were searched for new proofs, corrections and withdrawals. Dan Roberts' December 27 family 387 announcement and reposts were traced to OpenAI's merged pull request and primary repository. Direct X access and index completeness were limited, so no social post was treated as proof evidence."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public LinkedIn posts were searched for AI mathematics results, reviews and corrections. Posts discussing BSD repeated the earlier rank release or pointed to primary files. Coverage was incomplete and no social-only claim was promoted."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public Reddit mathematics and AI-mathematics discussions were searched. The December 27 BSD discussion was followed to OpenAI family 387. Popularity, comments and speculation were not treated as evidence, and indexing remained incomplete."
+        }
+      ]
+    },
     {
       "at": "2026-12-26T16:08:19+00:00",
       "coverage": [
@@ -367,40 +407,64 @@
     {
       "name": "Clay Mathematics Institute",
       "status": "Checked",
-      "note": "Official problem, rules and news pages were checked for all seven Millennium problems. Clay has announced no new prize or status decision since its December 23 update and continues to require publication, time and broad acceptance."
+      "note": "Official status and news pages were checked for all seven Millennium problems on December 27. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
     },
     {
       "name": "Research papers",
       "status": "Checked",
-      "note": "Every tracked problem, including exotic 4-spheres, was checked with a 72-hour overlap. Four December 26 milestones were added with explicit trust boundaries: a certificate-based Zarankiewicz confirmation and three unreviewed AI-heavy claims in general relativity, percolation and differential geometry."
+      "note": "All 45 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Three significant missed results from the December 23 Our Goldbach report were added: Corrádi-Kátai conditional on formal GRH, the exact Fon-Der-Flaass bound, and Thomas-Fermi-Choquard ground-state uniqueness. Each is separated from the stronger problems it does not settle."
     },
     {
       "name": "Labs and proof repositories",
       "status": "Limited",
-      "note": "OpenAI Math follow-up on December 27 UTC at 0364b3e. Reviewed 382 families, 764 manuscripts and 255 Lean scope documents. Family 387 adds eight papers and 11 formal statements. Family 386 has a proof correction with no change to the theorem. No withdrawals found. Indexed X posts led to the release. Direct X access was limited. MIT’s earlier checks cover family 386. No independent check of the new full formula was located."
+      "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, the eight family 387 preprints, 11 scoped Lean statements, family 386 correction and independent-check pages were reviewed. No new path change or withdrawal was found after family 387. MIT checks cover family 386 and the exotic 4-sphere release, but no independent check of family 387 was located. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched."
     },
     {
       "name": "Epoch AI",
       "status": "Checked",
-      "note": "FrontierMath and related benchmark data were refreshed on December 26: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math5 model records."
+      "note": "FrontierMath and related benchmark data were refreshed on December 27 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
     },
     {
       "name": "X",
       "status": "Limited",
-      "note": "Indexed public posts were searched for proof claims, formalizations, corrections and withdrawals. Indexing was incomplete. A relaxed-Collatz lead was traced to its public repository but not promoted because its historical significance and independent verification remain unclear."
+      "note": "Indexed public X posts were searched for new proofs, corrections and withdrawals. Dan Roberts' December 27 family 387 announcement and reposts were traced to OpenAI's merged pull request and primary repository. Direct X access and index completeness were limited, so no social post was treated as proof evidence."
     },
     {
       "name": "LinkedIn",
       "status": "Limited",
-      "note": "Indexed public posts were searched for AI mathematics results and corrections. Coverage was incomplete and no post supplied stronger evidence than the primary papers and repositories reviewed."
+      "note": "Indexed public LinkedIn posts were searched for AI mathematics results, reviews and corrections. Posts discussing BSD repeated the earlier rank release or pointed to primary files. Coverage was incomplete and no social-only claim was promoted."
     },
     {
       "name": "Reddit",
       "status": "Limited",
-      "note": "Public mathematics and AI-mathematics discussions were searched. The relaxed-Collatz variant was followed to its repository; reposts, popularity and speculation were not treated as evidence."
+      "note": "Public Reddit mathematics and AI-mathematics discussions were searched. The December 27 BSD discussion was followed to OpenAI family 387. Popularity, comments and speculation were not treated as evidence, and indexing remained incomplete."
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-23",
+      "problem": "corradi-katai",
+      "title": "Open community posts a Lean proof of the Corrádi-Kátai conjecture using formal GRH",
+      "kind": "Conditional formal proof",
+      "url": "https://arxiv.org/abs/2612.38135",
+      "source": "Our Goldbach"
+    },
+    {
+      "date": "2026-12-23",
+      "problem": "fon-der-flaass",
+      "title": "AI-assisted Lean proofs give the exact Fon-Der-Flaass bound",
+      "kind": "Formal proof",
+      "url": "https://hexagonmath.org/2612.03388v2",
+      "source": "Haozun Huang · Our Goldbach"
+    },
+    {
+      "date": "2026-12-23",
+      "problem": "thomas-fermi-choquard-uniqueness",
+      "title": "Our Goldbach reports Lean-checked uniqueness of Thomas-Fermi-Choquard ground states",
+      "kind": "Formal proof",
+      "url": "https://arxiv.org/abs/2612.38135",
+      "source": "Our Goldbach"
+    },
     {
       "date": "2026-12-26",
       "problem": "binary-inspiral-general-relativity",
@@ -1067,6 +1131,81 @@
     }
   ],
   "problems": [
+    {
+      "id": "corradi-katai",
+      "title": "Corrádi-Kátai conjecture",
+      "field": "Analytic number theory",
+      "status": "Lean proof conditional on a formal GRH proof · independent source build reported",
+      "question": "Do the Liouville and Möbius values at n and N minus n become asymptotically uncorrelated for every large integer N?",
+      "summary": "Our Goldbach reports a relay proof in Lean for every N. The proof imports a separate formal proof of the generalized Riemann hypothesis, so its mathematical status inherits that stronger input.",
+      "ai": "At least fourteen community accounts contributed. Recorded proof steps used OpenAI GPT-6, Google Gemini 4 Neon and Anthropic Claude Opus 5.5, while some steps did not disclose a model. Yongkang Li, Yuchang Liu, Zhengwang Luo and Xidan Song prepared a readable account and audit.",
+      "milestones": [
+        {
+          "year": "1969",
+          "text": "Corrádi and Kátai conjectured that the reflected Liouville correlation is o(N).",
+          "url": "https://hexagonmath.org/2612.01196v3",
+          "source": "Corrádi and Kátai · historical statement"
+        },
+        {
+          "year": "2026",
+          "text": "Our Goldbach assembled a Lean proof for every N from six community-proved lemmas and a separately released formal proof of GRH. A readable edition reports a clean source build and standard-axiom audit; mathematical review of the imported GRH proof remains material.",
+          "url": "https://arxiv.org/abs/2612.38135",
+          "source": "Our Goldbach · community report"
+        }
+      ],
+      "url": "https://hexagonmath.org/2612.01196v3",
+      "millennium": false
+    },
+    {
+      "id": "fon-der-flaass",
+      "title": "Fon-Der-Flaass exact bound",
+      "field": "Extremal combinatorics",
+      "status": "Lean-checked proof · independent kernel replays reported",
+      "question": "Can the Fon-Der-Flaass construction on 3n vertices ever produce more than n²(5n−3)/2 triples?",
+      "summary": "The reported exact bound matches the number predicted by the related Turán construction. It settles the Fon-Der-Flaass conjecture, not the full Turán (3,4) problem.",
+      "ai": "Haozun Huang directed and reviewed the standalone project. OpenAI GPT-6.3 Astra derived the results and formalized them, Google Gemini 4 Neon edited the paper, and Anthropic Claude Opus 5.5 joined cross-checking. Our Goldbach independently reports the same exact theorem in its public library.",
+      "milestones": [
+        {
+          "year": "1988",
+          "text": "D. G. Fon-Der-Flaass introduced the oriented-graph construction underlying the conjecture.",
+          "url": "https://doi.org/10.1007/BF01159469",
+          "source": "Fon-Der-Flaass"
+        },
+        {
+          "year": "2026",
+          "text": "Huang posted an AI-developed Lean proof of the exact finite bound with standard-axiom audits and independent kernel replays. Our Goldbach reported a separate accepted proof. The broader Turán (3,4) conjecture remains open.",
+          "url": "https://hexagonmath.org/2612.03388v2",
+          "source": "Haozun Huang · Lean project"
+        }
+      ],
+      "url": "https://hexagonmath.org/2612.03388v2",
+      "millennium": false
+    },
+    {
+      "id": "thomas-fermi-choquard-uniqueness",
+      "title": "Uniqueness of Thomas-Fermi-Choquard ground states",
+      "field": "Nonlinear analysis",
+      "status": "Community Lean proof reported · exact contributing models not individually disclosed",
+      "question": "Are ground states of the Thomas-Fermi-Choquard equation unique up to translation throughout the admissible parameter range?",
+      "summary": "Our Goldbach reports that twenty accepted proofs from ten members establish uniqueness up to translation for every admissible dimension and parameter choice, extending earlier special cases.",
+      "ai": "Ten community members used five models across a twenty-step proof relay. The paper does not map each model and contributor to this theorem, so exact model attribution remains undisclosed. Lean checked the submitted statements with its standard axioms.",
+      "milestones": [
+        {
+          "year": "2025",
+          "text": "Greco, Huang, Liu and Moroz established existence and qualitative properties while recording uniqueness beyond the known special cases as open.",
+          "url": "https://doi.org/10.1112/jlms.70115",
+          "source": "Journal of the London Mathematical Society"
+        },
+        {
+          "year": "2026",
+          "text": "Our Goldbach reports a Lean-checked community proof of uniqueness up to translation for every admissible parameter choice, completed by ten members in twenty steps.",
+          "url": "https://arxiv.org/abs/2612.38135",
+          "source": "Our Goldbach"
+        }
+      ],
+      "url": "https://arxiv.org/abs/2612.38135",
+      "millennium": false
+    },
     {
       "id": "binary-inspiral-general-relativity",
       "title": "Wide-orbit binary inspirals in general relativity",
@@ -2477,6 +2616,137 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-23",
+      "id": "corradi-katai-community-proof",
+      "title": "Corrádi-Kátai conjecture for every integer",
+      "field": "Analytic number theory",
+      "system": "GPT-6 · Gemini 4 Neon · Claude Opus 5.5 · undisclosed community models",
+      "kind": "Proof",
+      "status": "Lean checked conditional on imported formal GRH · mathematical review ongoing",
+      "question": "Do the reflected Liouville and Möbius correlations tend to zero for every large target integer, rather than only almost all targets?",
+      "solution": "A public proof relay split the argument into six reusable lemmas. The final Lean theorem handles odd targets by reducing their exceptional pairs to an even target and imports a separately released formal proof of GRH for the analytic estimates.",
+      "credit": "At least fourteen Our Goldbach accounts contributed. The report records GPT-6, Gemini 4 Neon and Claude Opus 5.5 on named steps, with other models undisclosed. Yongkang Li, Yuchang Liu, Zhengwang Luo and Xidan Song prepared the readable proof and audit.",
+      "sources": [
+        {
+          "name": "Our Goldbach · community report",
+          "url": "https://arxiv.org/abs/2612.38135"
+        },
+        {
+          "name": "Readable formal proof and audit",
+          "url": "https://hexagonmath.org/2612.01196v3"
+        },
+        {
+          "name": "Public Lean library",
+          "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs"
+        }
+      ],
+      "problem": "corradi-katai",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "GPT-6",
+            "organization": "OpenAI"
+          },
+          {
+            "name": "Gemini 4 Neon",
+            "organization": "Google"
+          },
+          {
+            "name": "Claude Opus 5.5",
+            "organization": "Anthropic"
+          },
+          {
+            "name": "Other models not individually disclosed",
+            "organization": null
+          }
+        ],
+        "people": "At least fourteen Our Goldbach accounts contributed; Yongkang Li, Yuchang Liu, Zhengwang Luo and Xidan Song prepared the readable account and audit."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "id": "fon-der-flaass-exact-bound",
+      "title": "Exact Fon-Der-Flaass bound",
+      "field": "Extremal combinatorics",
+      "system": "GPT-6.3 Astra · Gemini 4 Neon · Claude Opus 5.5",
+      "kind": "Proof",
+      "status": "Lean checked · independent kernel replays reported",
+      "question": "Can the Fon-Der-Flaass construction exceed the triple count predicted by Turán's conjecture?",
+      "solution": "The proof rewrites the deficit from the proposed maximum as a shadow functional minus an out-degree penalty, then controls the two terms through bipartite repair, discharging, Ferrers nesting and directed symmetrization. It proves the exact bound at every order while leaving the full Turán problem open.",
+      "credit": "Haozun Huang directed the research and set the verification requirements. GPT-6.3 Astra derived and formalized the result, Gemini 4 Neon polished the manuscript, and Claude Opus 5.5 joined cross-checking. Our Goldbach reports a separate accepted proof of the exact theorem.",
+      "sources": [
+        {
+          "name": "Huang · manuscript, provenance and formal checks",
+          "url": "https://hexagonmath.org/2612.03388v2"
+        },
+        {
+          "name": "Our Goldbach · community report",
+          "url": "https://arxiv.org/abs/2612.38135"
+        },
+        {
+          "name": "Lean source",
+          "url": "https://github.com/u5n/fon-der-flaass-conjecture/tree/v2.2.2"
+        }
+      ],
+      "problem": "fon-der-flaass",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "GPT-6.3 Astra",
+            "organization": "OpenAI"
+          },
+          {
+            "name": "Gemini 4 Neon",
+            "organization": "Google"
+          },
+          {
+            "name": "Claude Opus 5.5",
+            "organization": "Anthropic"
+          }
+        ],
+        "people": "Haozun Huang directed the research, reviewed the main results and established the verification requirements."
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "id": "thomas-fermi-choquard-ground-state-uniqueness",
+      "title": "Thomas-Fermi-Choquard ground states are unique",
+      "field": "Nonlinear analysis",
+      "system": "Five community-selected AI models",
+      "kind": "Proof",
+      "status": "Lean checked by the project · exact model mapping undisclosed",
+      "question": "Are all ground states of the Thomas-Fermi-Choquard equation unique up to translation for every admissible parameter choice?",
+      "solution": "A community relay of twenty formal proof steps establishes uniqueness up to translation in every dimension and across the full admissible range of attraction and exponents. This extends special-case uniqueness results from the earlier analytic literature.",
+      "credit": "Ten Our Goldbach members completed the relay using five models. The paper does not disclose which models supplied the individual steps, so model-level credit cannot be made more specific.",
+      "sources": [
+        {
+          "name": "Our Goldbach · theorem and project record",
+          "url": "https://arxiv.org/abs/2612.38135"
+        },
+        {
+          "name": "Greco et al. · earlier analytic result and open range",
+          "url": "https://doi.org/10.1112/jlms.70115"
+        },
+        {
+          "name": "Public Lean library",
+          "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs"
+        }
+      ],
+      "problem": "thomas-fermi-choquard-uniqueness",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "Five models not individually disclosed for this theorem",
+            "organization": null
+          }
+        ],
+        "people": "Ten Our Goldbach members supplied the twenty accepted proof steps; the report does not identify them by name."
+      }
+    },
     {
       "id": "bsd-strong-number-fields",
       "date": "2026-12-26",
@@ -7759,7 +8029,7 @@
   ],
   "openaiMath": {
     "commit": "0364b3e06d1c3b91010358658966a9ae79491f15",
-    "checkedAt": "2026-12-27T08:57:23+00:00",
+    "checkedAt": "2026-12-27T16:06:49+00:00",
     "files": {
       "README.md": "a562c93476883e92700b4d5c0f9a5c9dd153ed23",
       "history.md": "13684188e0a38dd9a8992050bc096cd588cbab35",

@@ -1,6 +1,66 @@
 {
   "solved": [
     {
+      "id": "corradi-katai-community-proof",
+      "title": "Corrádi-Kátai conjecture for every integer",
+      "field": "Analytic number theory",
+      "system": "Our Goldbach community with multiple AI models",
+      "status": "Lean checked conditional on imported formal GRH · mathematical review ongoing",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "name": "Our Goldbach · community report",
+          "url": "https://arxiv.org/abs/2612.38135"
+        },
+        {
+          "name": "Readable formal proof and audit",
+          "url": "https://hexagonmath.org/2612.01196v3"
+        }
+      ],
+      "summary": "A public proof relay establishes the reflected Liouville and Möbius correlation conjecture for every target integer, conditional on an imported formal proof of GRH.",
+      "detail": "The six-lemma Lean proof combines work from at least fourteen accounts and recorded models from OpenAI, Google and Anthropic. Its formal statement is checked, but the mathematical standing inherits the still-reviewed GRH development it imports."
+    },
+    {
+      "id": "fon-der-flaass-exact-bound",
+      "title": "Exact Fon-Der-Flaass bound",
+      "field": "Extremal combinatorics",
+      "system": "GPT-6.3 Astra · Gemini 4 Neon · Claude Opus 5.5",
+      "status": "Lean checked · independent kernel replays reported",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "name": "Huang · manuscript and formal checks",
+          "url": "https://hexagonmath.org/2612.03388v2"
+        },
+        {
+          "name": "Our Goldbach · community report",
+          "url": "https://arxiv.org/abs/2612.38135"
+        }
+      ],
+      "summary": "The exact triple bound is proved for every order in the Fon-Der-Flaass construction.",
+      "detail": "The result settles the named Fon-Der-Flaass conjecture but not the full Turán (3,4) problem. Haozun Huang directed the standalone AI-assisted project, and the release reports standard-axiom audits and independent Lean kernel replays."
+    },
+    {
+      "id": "thomas-fermi-choquard-ground-state-uniqueness",
+      "title": "Thomas-Fermi-Choquard ground-state uniqueness",
+      "field": "Nonlinear analysis",
+      "system": "Our Goldbach community with five undisclosed models",
+      "status": "Lean checked by the project · exact model mapping undisclosed",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "name": "Our Goldbach · theorem and project record",
+          "url": "https://arxiv.org/abs/2612.38135"
+        },
+        {
+          "name": "Greco et al. · earlier analytic scope",
+          "url": "https://doi.org/10.1112/jlms.70115"
+        }
+      ],
+      "summary": "A twenty-step community proof reports uniqueness up to translation across the full admissible parameter range.",
+      "detail": "Ten members used five models to extend earlier special-case uniqueness. The public report does not identify the models or members for each proof step, so attribution is kept at the project level."
+    },
+    {
       "id": "bsd-strong-number-fields",
       "title": "Full Birch and Swinnerton-Dyer formula over number fields",
       "field": "Arithmetic geometry",
