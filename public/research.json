@@ -1229,6 +1229,38 @@
       ]
     },
     {
+      "id": "quasi-transitive-critical-percolation",
+      "title": "Benjamini–Schramm criticality conjecture for bond percolation",
+      "date": "2026-10-06",
+      "field": "Probability and statistical mechanics",
+      "system": "OpenAI internal model",
+      "status": "Lean proof · MathVet comparator passed",
+      "sources": [
+        {
+          "name": "OpenAI · quasi-transitive graphs",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · cubic lattice",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · Lean scope for family 213",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/213.md"
+        },
+        {
+          "name": "MathVet · CriticalZ3 and CriticalPercolation",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "OpenAI · model attribution",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/README.md"
+        }
+      ],
+      "summary": "The absence of an infinite cluster at criticality extends to bond percolation on infinite connected locally finite quasi-transitive graphs with p_c < 1.",
+      "detail": "For independent edges, the probability is zero whenever p_c < 1. The proof separates graphs by how fast their neighborhoods grow. A companion paper treats both random edges and random vertices on the cubic lattice ℤ³. OpenAI attributes both manuscripts and formal proofs to an unnamed internal model. MathVet checked the two formal statements. The general graph theorem concerns bond percolation only."
+    },
+    {
       "id": "pairwise-sums",
       "title": "A sharp threshold for pairwise sums",
       "date": "2026-09-30",
@@ -1267,6 +1299,74 @@
           "url": "https://arxiv.org/abs/2611.41379"
         }
       ]
+    },
+    {
+      "id": "critical-site-percolation",
+      "title": "Critical site percolation on ℤᵈ for d ≥ 3",
+      "date": "2026-09-05",
+      "field": "Probability and statistical mechanics",
+      "system": "ChatGPT 5.6 · Claude Opus 5 · GLM 5.3",
+      "status": "Lean proof · extension to random vertices",
+      "sources": [
+        {
+          "name": "Ahmed Bou-Rabee · site percolation",
+          "url": "https://nitromannitol.github.io/site-percolation-7d3f2/"
+        },
+        {
+          "name": "Ahmed Bou-Rabee · model roles",
+          "url": "https://nitromannitol.github.io/ai-mathematics.html"
+        },
+        {
+          "name": "Bou-Rabee · Lean development",
+          "url": "https://github.com/nitromannitol/percolation-after-anthropic"
+        },
+        {
+          "name": "Joost Jorritsma · exploration proof",
+          "url": "https://arxiv.org/abs/2612.12949"
+        }
+      ],
+      "summary": "When vertices open independently, the probability of an infinite cluster is also zero at criticality for d ≥ 3.",
+      "detail": "At the site threshold, every open cluster is almost surely finite in dimensions 3 and higher. The proof represents each vertex by a single random connection joining several points. This lets the connection inequality handle all routes through that vertex together. Ahmed Bou-Rabee prompted ChatGPT 5.6 to extend the bond result. He credits ChatGPT 5.6, Claude Opus 5 and GLM 5.3 with the formalization, which builds on the earlier Lean library."
+    },
+    {
+      "id": "critical-percolation",
+      "title": "Critical bond percolation on ℤᵈ · θ(p_c) = 0",
+      "date": "2026-08-28",
+      "field": "Probability and statistical mechanics",
+      "system": "Claude",
+      "status": "Lean proof · independently checked against a textbook statement",
+      "sources": [
+        {
+          "name": "Justin Leder · pinned Lean proof",
+          "url": "https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/README.md"
+        },
+        {
+          "name": "Gady Kozma and Shahaf Nitzan · 2024 reduction",
+          "url": "https://arxiv.org/abs/2401.12397"
+        },
+        {
+          "name": "Anthropic · proof and model credits",
+          "url": "https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/formalization.yaml"
+        },
+        {
+          "name": "Carlos Toledo · statement checks and replay",
+          "url": "https://carlostoledo.co/reports/percolation-critical.html"
+        },
+        {
+          "name": "Arthur Blanc-Renaudie · shorter proof",
+          "url": "https://arxiv.org/abs/2610.10502"
+        },
+        {
+          "name": "Gil Kalai · September 3 commentary",
+          "url": "https://gilkalai.wordpress.com/2026/09/03/amazing-there-is-no-percolation-at-the-critical-probability-in-all-dimensions-solved-by-ai-via-a-conjecture-of-gady-kozma-and-shahaf-nitzan/"
+        },
+        {
+          "name": "Quanta · August 28 posting",
+          "url": "https://www.quantamagazine.org/updates/transformation/major-lattice-proof-percolates-through-math/"
+        }
+      ],
+      "summary": "At the critical probability, an infinite open cluster almost surely does not exist on the integer lattice in any dimension d ≥ 2.",
+      "detail": "With probability one, every cluster is finite at the threshold for every d ≥ 2. If every point of a set is very likely to connect to a target, the origin is almost as likely to reach the target as it is to reach the set. This gives the missing inequality in Kozma and Nitzan’s reduction and settles dimensions 3 through 10. Justin Leder directed Claude to prove the dying percolation conjecture, also called the theta pc problem. Claude found the argument and wrote the Lean proof. The public pull request closed without merging, but the proof remains available at the linked commit. Carlos Toledo later checked the formal statement."
     },
     {
       "id": "erdos-183",

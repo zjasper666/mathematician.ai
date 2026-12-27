@@ -466,14 +466,6 @@
       "source": "David Jordan and Anthropic"
     },
     {
-      "date": "2026-12-21",
-      "problem": "tasep-schubert-positivity",
-      "title": "Human-AI proof claims Schubert positivity for the inhomogeneous TASEP",
-      "kind": "Proof claim",
-      "url": "https://arxiv.org/abs/2612.35056",
-      "source": "Colin Defant and Axiom Math"
-    },
-    {
       "date": "2026-12-23",
       "problem": "bsd",
       "title": "Clay acknowledges the BSD release while retaining its human-understanding and acceptance process",
@@ -504,6 +496,14 @@
       "kind": "Partial result",
       "url": "https://arxiv.org/abs/2612.30552",
       "source": "Shabir, Gunara and Faizal · arXiv"
+    },
+    {
+      "date": "2026-12-21",
+      "problem": "tasep-schubert-positivity",
+      "title": "Human-AI proof claims Schubert positivity for the inhomogeneous TASEP",
+      "kind": "Proof claim",
+      "url": "https://arxiv.org/abs/2612.35056",
+      "source": "Colin Defant and Axiom Math"
     },
     {
       "date": "2026-12-21",
@@ -730,6 +730,14 @@
       "source": "Ito · arXiv"
     },
     {
+      "date": "2026-12-08",
+      "problem": "critical-percolation",
+      "title": "Joost Jorritsma gave a proof of the stronger connection inequality by exploring one cluster at a time.",
+      "kind": "Independent confirmation",
+      "url": "https://arxiv.org/abs/2612.12949",
+      "source": "Joost Jorritsma · exploration proof"
+    },
+    {
       "date": "2026-12-07",
       "problem": "exotic-4-sphere",
       "title": "Second construction of an exotic 4-sphere released for scrutiny",
@@ -826,6 +834,14 @@
       "source": "Alpöge & Buckmaster"
     },
     {
+      "date": "2026-11-12",
+      "problem": "critical-percolation",
+      "title": "Carlos Toledo checked the bond theorem against a textbook definition for Anthropic in d ≥ 2 and OpenAI in d = 3.",
+      "kind": "Independent check",
+      "url": "https://carlostoledo.co/reports/percolation-critical.html",
+      "source": "Carlos Toledo · statement checks and replay"
+    },
+    {
       "date": "2026-10-26",
       "problem": "hodge",
       "title": "A formalization addresses a special class of abelian varieties",
@@ -888,6 +904,22 @@
       "kind": "Independent check",
       "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv",
       "source": "MathVet · individual checks"
+    },
+    {
+      "date": "2026-10-08",
+      "problem": "critical-percolation",
+      "title": "MathVet recorded successful comparator runs for both OpenAI statements in family 213.",
+      "kind": "Independent check",
+      "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv",
+      "source": "MathVet · CriticalZ3 and CriticalPercolation"
+    },
+    {
+      "date": "2026-10-07",
+      "problem": "critical-percolation",
+      "title": "Arthur Blanc-Renaudie reconstructed a shorter proof of the connection inequalities from the AI arguments.",
+      "kind": "Independent confirmation",
+      "url": "https://arxiv.org/abs/2610.10502",
+      "source": "Arthur Blanc-Renaudie · shorter proof"
     },
     {
       "date": "2026-10-06",
@@ -962,12 +994,36 @@
       "source": "OpenAI · manuscript"
     },
     {
+      "date": "2026-10-06",
+      "problem": "critical-percolation",
+      "title": "OpenAI released the general bond theorem for quasi-transitive graphs with p_c < 1 and a separate proof for both models on ℤ³.",
+      "kind": "Proof release",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/paper.pdf",
+      "source": "OpenAI · quasi-transitive graphs"
+    },
+    {
       "date": "2026-09-08",
       "problem": "navier-stokes",
       "title": "OpenAI releases a construction for fluid flow under smooth forcing",
       "kind": "Proof release",
       "url": "https://openai.com/index/navier-stokes-solution/",
       "source": "OpenAI"
+    },
+    {
+      "date": "2026-09-05",
+      "problem": "critical-percolation",
+      "title": "Ahmed Bou-Rabee’s project extended the result to site percolation on ℤᵈ for d ≥ 3.",
+      "kind": "Formal proof",
+      "url": "https://nitromannitol.github.io/site-percolation-7d3f2/",
+      "source": "Ahmed Bou-Rabee · site percolation"
+    },
+    {
+      "date": "2026-08-28",
+      "problem": "critical-percolation",
+      "title": "Claude proved the missing connection inequality and the critical bond theorem for every d ≥ 2 under Justin Leder’s direction.",
+      "kind": "Formal proof",
+      "url": "https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/README.md",
+      "source": "Justin Leder · pinned Lean proof"
     }
   ],
   "problems": [
@@ -2267,6 +2323,67 @@
         }
       ],
       "url": "https://github.com/openai/math/blob/main/preprints/A-Modulus-Proof-of-Cannons-Conjecture-September-23-2026/paper.pdf",
+      "millennium": false
+    },
+    {
+      "id": "critical-percolation",
+      "title": "The critical percolation conjecture · θ(p_c) = 0",
+      "field": "Probability and statistical mechanics",
+      "status": "Lean proof · independently checked against a textbook statement",
+      "question": "Keep each edge between nearest neighbors on the integer lattice independently with probability p. At the exact threshold p_c, can the origin belong to an infinite cluster?",
+      "summary": "For nearest-neighbor bond percolation on ℤᵈ, an infinite cluster almost surely appears above p_c and is absent at p_c itself. The last open dimensions were 3 through 10. A separate proof handles site percolation for d ≥ 3.",
+      "ai": "Justin Leder directed Anthropic’s Claude to prove the missing step in the Kozma–Nitzan reduction. Ahmed Bou-Rabee led the site extension. OpenAI’s internal model proved a broader bond theorem. Carlos Toledo independently checked the formal lattice statements for bonds with Claude’s help.",
+      "milestones": [
+        {
+          "year": "2024",
+          "text": "01-22 · Kozma and Nitzan showed that a finite graph inequality would imply θ(p_c) = 0 on the lattice.",
+          "source": "Gady Kozma and Shahaf Nitzan · 2024 reduction",
+          "url": "https://arxiv.org/abs/2401.12397"
+        },
+        {
+          "year": "2026",
+          "text": "08-28 · Claude proved the missing connection inequality and the critical bond theorem for every d ≥ 2 under Justin Leder’s direction.",
+          "source": "Justin Leder · pinned Lean proof",
+          "url": "https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/README.md"
+        },
+        {
+          "year": "2026",
+          "text": "09-05 · Ahmed Bou-Rabee’s project extended the result to site percolation on ℤᵈ for d ≥ 3.",
+          "source": "Ahmed Bou-Rabee · site percolation",
+          "url": "https://nitromannitol.github.io/site-percolation-7d3f2/"
+        },
+        {
+          "year": "2026",
+          "text": "10-06 · OpenAI released the general bond theorem for quasi-transitive graphs with p_c < 1 and a separate proof for both models on ℤ³.",
+          "source": "OpenAI · quasi-transitive graphs",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/paper.pdf"
+        },
+        {
+          "year": "2026",
+          "text": "10-07 · Arthur Blanc-Renaudie reconstructed a shorter proof of the connection inequalities from the AI arguments.",
+          "source": "Arthur Blanc-Renaudie · shorter proof",
+          "url": "https://arxiv.org/abs/2610.10502"
+        },
+        {
+          "year": "2026",
+          "text": "10-08 · MathVet recorded successful comparator runs for both OpenAI statements in family 213.",
+          "source": "MathVet · CriticalZ3 and CriticalPercolation",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "year": "2026",
+          "text": "11-12 · Carlos Toledo checked the bond theorem against a textbook definition for Anthropic in d ≥ 2 and OpenAI in d = 3.",
+          "source": "Carlos Toledo · statement checks and replay",
+          "url": "https://carlostoledo.co/reports/percolation-critical.html"
+        },
+        {
+          "year": "2026",
+          "text": "12-08 · Joost Jorritsma gave a proof of the stronger connection inequality by exploring one cluster at a time.",
+          "source": "Joost Jorritsma · exploration proof",
+          "url": "https://arxiv.org/abs/2612.12949"
+        }
+      ],
+      "url": "https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/README.md",
       "millennium": false
     }
   ],
@@ -4606,6 +4723,43 @@
       ]
     },
     {
+      "date": "2026-11-12",
+      "id": "critical-percolation-check",
+      "title": "Checking the critical percolation proofs against a textbook definition",
+      "field": "Probability and statistical mechanics",
+      "system": "Claude · Lean · nanoda",
+      "kind": "Formalization",
+      "status": "Independent formal check · bond percolation",
+      "question": "Do the Lean statements actually imply θ(p_c) = 0 under the usual definitions?",
+      "solution": "Carlos Toledo wrote a statement from Grimmett’s textbook before reading the proofs. He reports that Lean and nanoda accepted the links to Anthropic’s theorem for every d ≥ 2 and OpenAI’s cubic bond theorem for d = 3.",
+      "credit": "Toledo directed Claude to write the connecting proofs and replayed the checks himself. His test concerned the formal statements. It did not referee the manuscripts or test the site-percolation result.",
+      "sources": [
+        {
+          "name": "Carlos Toledo · statement checks and replay",
+          "url": "https://carlostoledo.co/reports/percolation-critical.html"
+        },
+        {
+          "name": "Justin Leder · pinned Lean proof",
+          "url": "https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/README.md"
+        },
+        {
+          "name": "OpenAI · Lean scope for family 213",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/213.md"
+        }
+      ],
+      "problem": "critical-percolation",
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Claude",
+            "organization": "Anthropic"
+          }
+        ],
+        "people": "Carlos Toledo wrote the independent statement and ran the checks."
+      }
+    },
+    {
       "date": "2026-10-26",
       "id": "local-smoothing",
       "title": "Sogge’s local smoothing conjecture",
@@ -6073,6 +6227,52 @@
       ]
     },
     {
+      "date": "2026-10-06",
+      "id": "quasi-transitive-critical-percolation",
+      "title": "Benjamini–Schramm criticality conjecture for bond percolation",
+      "field": "Probability and statistical mechanics",
+      "system": "OpenAI internal model",
+      "kind": "Proof",
+      "status": "Lean proof · MathVet comparator passed",
+      "question": "Can an infinite cluster appear exactly at the threshold on an infinite connected, locally finite graph with finitely many types of vertices up to symmetry?",
+      "solution": "For independent edges, the probability is zero whenever p_c < 1. The proof separates graphs by how fast their neighborhoods grow. A companion paper treats both random edges and random vertices on the cubic lattice ℤ³.",
+      "credit": "OpenAI attributes both manuscripts and formal proofs to an unnamed internal model. MathVet checked the two formal statements. The general graph theorem concerns bond percolation only.",
+      "sources": [
+        {
+          "name": "OpenAI · quasi-transitive graphs",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · cubic lattice",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026/paper.pdf"
+        },
+        {
+          "name": "OpenAI · Lean scope for family 213",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/213.md"
+        },
+        {
+          "name": "MathVet · CriticalZ3 and CriticalPercolation",
+          "url": "https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/challenge-status.csv"
+        },
+        {
+          "name": "OpenAI · model attribution",
+          "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/README.md"
+        }
+      ],
+      "problem": "critical-percolation",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "Unnamed internal model",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "Itai Benjamini and Oded Schramm posed the conjecture. OpenAI lists no individual proof authors."
+      },
+      "openaiFamily": "213"
+    },
+    {
       "date": "2026-09-30",
       "id": "pairwise-sums",
       "title": "A sharp threshold for pairwise sums",
@@ -6139,6 +6339,108 @@
           }
         ],
         "people": "OpenAI researchers coordinated the agents. Zhen Lei and Xiao Ren later simplified the proof."
+      }
+    },
+    {
+      "date": "2026-09-05",
+      "id": "critical-site-percolation",
+      "title": "Critical site percolation on ℤᵈ for d ≥ 3",
+      "field": "Probability and statistical mechanics",
+      "system": "ChatGPT 5.6 · Claude Opus 5 · GLM 5.3",
+      "kind": "Proof",
+      "status": "Lean proof · extension to random vertices",
+      "question": "What if each vertex is independently open and paths must use only open vertices?",
+      "solution": "At the site threshold, every open cluster is almost surely finite in dimensions 3 and higher. The proof represents each vertex by a single random connection joining several points. This lets the connection inequality handle all routes through that vertex together.",
+      "credit": "Ahmed Bou-Rabee prompted ChatGPT 5.6 to extend the bond result. He credits ChatGPT 5.6, Claude Opus 5 and GLM 5.3 with the formalization, which builds on the earlier Lean library.",
+      "sources": [
+        {
+          "name": "Ahmed Bou-Rabee · site percolation",
+          "url": "https://nitromannitol.github.io/site-percolation-7d3f2/"
+        },
+        {
+          "name": "Ahmed Bou-Rabee · model roles",
+          "url": "https://nitromannitol.github.io/ai-mathematics.html"
+        },
+        {
+          "name": "Bou-Rabee · Lean development",
+          "url": "https://github.com/nitromannitol/percolation-after-anthropic"
+        },
+        {
+          "name": "Joost Jorritsma · exploration proof",
+          "url": "https://arxiv.org/abs/2612.12949"
+        }
+      ],
+      "problem": "critical-percolation",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "ChatGPT 5.6",
+            "organization": "OpenAI"
+          },
+          {
+            "name": "Claude Opus 5",
+            "organization": "Anthropic"
+          },
+          {
+            "name": "GLM 5.3",
+            "organization": "Z.ai"
+          }
+        ],
+        "people": "Ahmed Bou-Rabee directed the extension and its formalization."
+      }
+    },
+    {
+      "date": "2026-08-28",
+      "id": "critical-percolation",
+      "title": "Critical bond percolation on ℤᵈ · θ(p_c) = 0",
+      "field": "Probability and statistical mechanics",
+      "system": "Claude",
+      "kind": "Proof",
+      "status": "Lean proof · independently checked against a textbook statement",
+      "question": "Keep each edge between nearest neighbors on the integer lattice independently with probability p. At the exact threshold p_c, can the origin belong to an infinite cluster?",
+      "solution": "With probability one, every cluster is finite at the threshold for every d ≥ 2. If every point of a set is very likely to connect to a target, the origin is almost as likely to reach the target as it is to reach the set. This gives the missing inequality in Kozma and Nitzan’s reduction and settles dimensions 3 through 10.",
+      "credit": "Justin Leder directed Claude to prove the dying percolation conjecture, also called the theta pc problem. Claude found the argument and wrote the Lean proof. The public pull request closed without merging, but the proof remains available at the linked commit. Carlos Toledo later checked the formal statement.",
+      "sources": [
+        {
+          "name": "Justin Leder · pinned Lean proof",
+          "url": "https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/README.md"
+        },
+        {
+          "name": "Gady Kozma and Shahaf Nitzan · 2024 reduction",
+          "url": "https://arxiv.org/abs/2401.12397"
+        },
+        {
+          "name": "Anthropic · proof and model credits",
+          "url": "https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/formalization.yaml"
+        },
+        {
+          "name": "Carlos Toledo · statement checks and replay",
+          "url": "https://carlostoledo.co/reports/percolation-critical.html"
+        },
+        {
+          "name": "Arthur Blanc-Renaudie · shorter proof",
+          "url": "https://arxiv.org/abs/2610.10502"
+        },
+        {
+          "name": "Gil Kalai · September 3 commentary",
+          "url": "https://gilkalai.wordpress.com/2026/09/03/amazing-there-is-no-percolation-at-the-critical-probability-in-all-dimensions-solved-by-ai-via-a-conjecture-of-gady-kozma-and-shahaf-nitzan/"
+        },
+        {
+          "name": "Quanta · August 28 posting",
+          "url": "https://www.quantamagazine.org/updates/transformation/major-lattice-proof-percolates-through-math/"
+        }
+      ],
+      "problem": "critical-percolation",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "Claude",
+            "organization": "Anthropic"
+          }
+        ],
+        "people": "Justin Leder directed the proof. Gady Kozma and Shahaf Nitzan supplied the reduction."
       }
     },
     {
