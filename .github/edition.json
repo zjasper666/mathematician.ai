@@ -1,8 +1,8 @@
 {
-  "revision": 12,
+  "revision": 13,
   "sha256": {
     "public/ranks.json": "74d2348c3fac0d1c43dd04d1170476212ff4858c800fd129e7d2c044fdab4519",
-    "public/research.json": "bce2bfbd50ba69663d188b32e77ced4cddd64795d5b9ac4b18677bb8e0fbeaa3",
+    "public/research.json": "869b8d4a59c0700db0a8e1f54288e259611d1ed4696c8e00850c250d202d1a71",
     "public/tracker.json": "110d0198b6980aa6672dbe00a36820f58680a2b2869dadca0b1a2477c727677a"
   }
 }

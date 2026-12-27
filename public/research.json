@@ -121,26 +121,6 @@
       ]
     },
     {
-      "id": "tasep-schubert-positivity",
-      "title": "Schubert positivity for an inhomogeneous particle process",
-      "date": "2026-12-21",
-      "field": "Algebraic combinatorics and probability",
-      "system": "AxiomProver; public commits credit Claude Opus 5.5",
-      "status": "Preprint; conditional Lean formalization",
-      "summary": "A human-AI proof claims the Lam-Williams and Cantini positivity conjectures for the inhomogeneous multispecies TASEP on a ring.",
-      "detail": "Colin Defant's geometric proof interprets coefficient extraction through a tower of projective bundles. Axiom Math formalized all nine numbered results in Lean relative to five facts from the literature, which remain explicit hypotheses. The comparator has not been run, no independent rebuild was located, and the preprint is not peer reviewed.",
-      "sources": [
-        {
-          "name": "Defant · arXiv",
-          "url": "https://arxiv.org/abs/2612.35056"
-        },
-        {
-          "name": "Axiom Math · Lean repository",
-          "url": "https://github.com/AxiomMath/TasepSchubert"
-        }
-      ]
-    },
-    {
       "id": "vatter-composition-unimodality",
       "title": "Rank-unimodality of composition ideals",
       "date": "2026-12-22",
@@ -157,6 +137,26 @@
         {
           "name": "Lean release",
           "url": "https://github.com/barislabs/vatter-unimodality/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "tasep-schubert-positivity",
+      "title": "Schubert positivity for an inhomogeneous particle process",
+      "date": "2026-12-21",
+      "field": "Algebraic combinatorics and probability",
+      "system": "AxiomProver; public commits credit Claude Opus 5.5",
+      "status": "Preprint; conditional Lean formalization",
+      "summary": "A human-AI proof claims the Lam-Williams and Cantini positivity conjectures for the inhomogeneous multispecies TASEP on a ring.",
+      "detail": "Colin Defant's geometric proof interprets coefficient extraction through a tower of projective bundles. Axiom Math formalized all nine numbered results in Lean relative to five facts from the literature, which remain explicit hypotheses. The comparator has not been run, no independent rebuild was located, and the preprint is not peer reviewed.",
+      "sources": [
+        {
+          "name": "Defant · arXiv",
+          "url": "https://arxiv.org/abs/2612.35056"
+        },
+        {
+          "name": "Axiom Math · Lean repository",
+          "url": "https://github.com/AxiomMath/TasepSchubert"
         }
       ]
     },
