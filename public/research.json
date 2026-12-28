@@ -1,6 +1,30 @@
 {
   "solved": [
     {
+      "id": "erdos-778-ii-lean-claim",
+      "title": "Erdős Problem 778(ii): biased clique game",
+      "field": "Combinatorics and positional games",
+      "system": "OpenAI GPT-6 Codex",
+      "status": "Proof claimed · Lean source public · no independent human referee",
+      "date": "2026-12-22",
+      "sources": [
+        {
+          "name": "wamlart · Lean proof and verification record",
+          "url": "https://gist.github.com/wamlat/6c8eb7d02f7a5177f1ed04c5eed1372a"
+        },
+        {
+          "name": "Formal Conjectures · exact statement",
+          "url": "https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB778%C2%BB/"
+        },
+        {
+          "name": "Malekshahian and Spiro · prior progress",
+          "url": "https://doi.org/10.1002/jgt.70061"
+        }
+      ],
+      "summary": "A public Lean development claims Bob wins the one-versus-two-edge clique game on every K_n for n greater than 3.",
+      "detail": "This addresses only part (ii) of Erdős Problem 778. The submitter credits GPT-6 Codex with the proof development and reports a local Lean build plus a Python recomputation of the finite inequalities. No independent human referee or priority claim is reported."
+    },
+    {
       "id": "corradi-katai-community-proof",
       "title": "Corrádi-Kátai conjecture for every integer",
       "field": "Analytic number theory",
@@ -65,7 +89,7 @@
       "title": "Full Birch and Swinnerton-Dyer formula over number fields",
       "field": "Arithmetic geometry",
       "system": "OpenAI internal model",
-      "status": "Full BSD claimed · Lean supplied · independent checks pending",
+      "status": "Full BSD claimed · Lean supplied · independent checks underway",
       "date": "2026-12-26",
       "sources": [
         {
@@ -97,6 +121,10 @@
           "url": "https://math.mit.edu/~drew/openai-bsd/"
         },
         {
+          "name": "Andrew Sutherland · checks on family 387",
+          "url": "https://math.mit.edu/~drew/full-bsd/"
+        },
+        {
           "name": "Clay Mathematics Institute · BSD status",
           "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
         },
@@ -110,7 +138,7 @@
         }
       ],
       "summary": "OpenAI claims both predictions for every abelian variety over a number field, including every elliptic curve over ℚ.",
-      "detail": "The rank predicts where the first nonzero term of an L-function appears at s = 1. Does arithmetic also predict its exact coefficient? OpenAI claims both predictions for every abelian variety over a number field, including every elliptic curve over ℚ. The argument uses synthetic arithmetic cohomology to compute the coefficient’s magnitude as a volume. Cancellation in sums over primes fixes its sign. Global continuation and the functional equation remain open in general. OpenAI credits an unnamed internal model. The eight papers are dated December 25 and reached GitHub on December 26 Pacific time. Andrew Sutherland’s 48 checks cover the earlier release. Clay still lists BSD as active. No prize has been announced."
+      "detail": "The rank predicts where the first nonzero term of an L-function appears at s = 1. Does arithmetic also predict its exact coefficient? OpenAI claims both predictions for every abelian variety over a number field, including every elliptic curve over ℚ. The argument uses synthetic arithmetic cohomology to compute the coefficient’s magnitude as a volume. Cancellation in sums over primes fixes its sign. Global continuation and the functional equation remain open in general. OpenAI credits an unnamed internal model. The eight papers are dated December 25 and reached GitHub on December 26 Pacific time. Andrew Sutherland has published isolated exports for all 11 challenge statements; 70 of 88 checks had passed at the December 28 review. This does not settle statement-to-paper fidelity or broad acceptance. Clay still lists BSD as active. No prize has been announced."
     },
     {
       "id": "sato-tate-abelian-varieties",

@@ -1,7 +1,47 @@
 {
-  "asOf": "2026-12-27",
-  "checkedAt": "2026-12-27T16:07:28+00:00",
+  "asOf": "2026-12-28",
+  "checkedAt": "2026-12-28T16:08:24+00:00",
   "runs": [
+    {
+      "at": "2026-12-28T16:08:24+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official status and news pages were checked for all seven Millennium problems on December 28. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "All 48 tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. A claimed Lean proof of Erdős Problem 778(ii) was added because the question dates to Erdős's 1983 list and has sustained recent expert work. The narrower 354-square packing submission and two newly proposed conjecture results were reviewed but not promoted because they lacked comparable reach or sustained community attention."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland published exports for all 11 family 387 challenges; 70 of 88 isolated checks had passed at the December 28 review, with two challenges complete. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 28 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public X posts were searched for new proofs, corrections and withdrawals. Family 387 discussion and a generalized q-Narayana claim were traced to primary files; the latter was not promoted because its repository was inaccessible and no independent review was found. Direct X access and index completeness were limited, so no social post was treated as proof evidence."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public LinkedIn posts were searched for AI mathematics results, reviews and corrections. A public suggestion about critical percolation was traced to the already tracked primary Lean release, and the new Erdős 778(ii) and square-packing submission was checked against accessible primary and formal sources. Coverage was incomplete and no social-only claim was promoted."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public Reddit mathematics and AI-mathematics discussions were searched. BSD discussion was followed to OpenAI family 387 and Sutherland's independent verification page. Popularity, comments and speculation were not treated as evidence, and indexing remained incomplete."
+        }
+      ]
+    },
     {
       "at": "2026-12-27T16:07:28+00:00",
       "coverage": [
@@ -407,40 +447,56 @@
     {
       "name": "Clay Mathematics Institute",
       "status": "Checked",
-      "note": "Official status and news pages were checked for all seven Millennium problems on December 27. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
+      "note": "Official status and news pages were checked for all seven Millennium problems on December 28. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
     },
     {
       "name": "Research papers",
       "status": "Checked",
-      "note": "All 45 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Three significant missed results from the December 23 Our Goldbach report were added: Corrádi-Kátai conditional on formal GRH, the exact Fon-Der-Flaass bound, and Thomas-Fermi-Choquard ground-state uniqueness. Each is separated from the stronger problems it does not settle."
+      "note": "All 48 tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. A claimed Lean proof of Erdős Problem 778(ii) was added because the question dates to Erdős's 1983 list and has sustained recent expert work. The narrower 354-square packing submission and two newly proposed conjecture results were reviewed but not promoted because they lacked comparable reach or sustained community attention."
     },
     {
       "name": "Labs and proof repositories",
       "status": "Limited",
-      "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, the eight family 387 preprints, 11 scoped Lean statements, family 386 correction and independent-check pages were reviewed. No new path change or withdrawal was found after family 387. MIT checks cover family 386 and the exotic 4-sphere release, but no independent check of family 387 was located. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched."
+      "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland published exports for all 11 family 387 challenges; 70 of 88 isolated checks had passed at the December 28 review, with two challenges complete. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched."
     },
     {
       "name": "Epoch AI",
       "status": "Checked",
-      "note": "FrontierMath and related benchmark data were refreshed on December 27 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
+      "note": "FrontierMath and related benchmark data were refreshed on December 28 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
     },
     {
       "name": "X",
       "status": "Limited",
-      "note": "Indexed public X posts were searched for new proofs, corrections and withdrawals. Dan Roberts' December 27 family 387 announcement and reposts were traced to OpenAI's merged pull request and primary repository. Direct X access and index completeness were limited, so no social post was treated as proof evidence."
+      "note": "Indexed public X posts were searched for new proofs, corrections and withdrawals. Family 387 discussion and a generalized q-Narayana claim were traced to primary files; the latter was not promoted because its repository was inaccessible and no independent review was found. Direct X access and index completeness were limited, so no social post was treated as proof evidence."
     },
     {
       "name": "LinkedIn",
       "status": "Limited",
-      "note": "Indexed public LinkedIn posts were searched for AI mathematics results, reviews and corrections. Posts discussing BSD repeated the earlier rank release or pointed to primary files. Coverage was incomplete and no social-only claim was promoted."
+      "note": "Indexed public LinkedIn posts were searched for AI mathematics results, reviews and corrections. A public suggestion about critical percolation was traced to the already tracked primary Lean release, and the new Erdős 778(ii) and square-packing submission was checked against accessible primary and formal sources. Coverage was incomplete and no social-only claim was promoted."
     },
     {
       "name": "Reddit",
       "status": "Limited",
-      "note": "Public Reddit mathematics and AI-mathematics discussions were searched. The December 27 BSD discussion was followed to OpenAI family 387. Popularity, comments and speculation were not treated as evidence, and indexing remained incomplete."
+      "note": "Public Reddit mathematics and AI-mathematics discussions were searched. BSD discussion was followed to OpenAI family 387 and Sutherland's independent verification page. Popularity, comments and speculation were not treated as evidence, and indexing remained incomplete."
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-27",
+      "problem": "bsd",
+      "title": "Independent isolated checks begin for all 11 OpenAI BSD-family Lean challenges",
+      "kind": "Formalization",
+      "url": "https://math.mit.edu/~drew/full-bsd/",
+      "source": "Andrew Sutherland · MIT"
+    },
+    {
+      "date": "2026-12-22",
+      "problem": "erdos-778-ii",
+      "title": "Codex-assisted Lean development claims Erdős Problem 778(ii) for every n greater than 3",
+      "kind": "Formal proof claim",
+      "url": "https://gist.github.com/wamlat/6c8eb7d02f7a5177f1ed04c5eed1372a",
+      "source": "wamlart · OpenAI GPT-6 Codex"
+    },
     {
       "date": "2026-12-23",
       "problem": "corradi-katai",
@@ -1132,6 +1188,37 @@
   ],
   "problems": [
     {
+      "id": "erdos-778-ii",
+      "title": "Erdős Problem 778(ii): biased clique game",
+      "field": "Combinatorics and positional games",
+      "status": "Proof claimed · Lean source public · no independent human referee",
+      "question": "If Alice claims one edge of K_n per turn and Bob claims two, can Bob force a strictly larger clique for every n greater than 3?",
+      "summary": "A standalone Lean development claims a uniform winning strategy for Bob for every n greater than 3. The result settles only part (ii) of Erdős Problem 778. The unbiased clique game and maximum-degree game remain separate questions.",
+      "ai": "A contributor using the name wamlart submitted the result and credits OpenAI GPT-6 Codex with proof development, search and Lean code. The public record reports a successful local build and a separate Python recomputation of the finite inequalities, but no independent human referee or priority claim.",
+      "milestones": [
+        {
+          "year": "1983",
+          "text": "Richard Guy published the three clique and degree games in a miscellany of problems attributed to Paul Erdős.",
+          "url": "https://doi.org/10.1080/00029890.1983.11971168",
+          "source": "Richard Guy · American Mathematical Monthly"
+        },
+        {
+          "year": "2024",
+          "text": "Aida Malekshahian and Sam Spiro obtained the first general progress on the clique-building game, including density results and related biased games.",
+          "url": "https://doi.org/10.1002/jgt.70061",
+          "source": "Malekshahian and Spiro · Journal of Graph Theory"
+        },
+        {
+          "year": "2026",
+          "text": "A public Lean 4 development claims that Bob wins the one-versus-two-edge game for every n greater than 3. Its ten native_decide computations were also recomputed with Python integers. The author reports no independent human review.",
+          "url": "https://gist.github.com/wamlat/6c8eb7d02f7a5177f1ed04c5eed1372a",
+          "source": "wamlart · Lean proof for review"
+        }
+      ],
+      "url": "https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB778%C2%BB/",
+      "millennium": false
+    },
+    {
       "id": "corradi-katai",
       "title": "Corrádi-Kátai conjecture",
       "field": "Analytic number theory",
@@ -1498,8 +1585,8 @@
       "field": "Number theory",
       "status": "Active · full BSD formula claimed",
       "question": "Does the behavior of a function attached to an elliptic curve reveal how many independent rational points the curve has?",
-      "summary": "The December 19 proof addresses the rank question over ℚ in Clay’s statement. OpenAI now claims the exact leading coefficient as well, for all abelian varieties over number fields. Independent checks of the earlier rank result do not establish the new formula.",
-      "ai": "OpenAI attributes both releases to an unnamed internal model. Andrew Sutherland used Claude Code to check the earlier Lean statements. Independent review of the new release is pending. Clay lists BSD as active and has announced no award.",
+      "summary": "The December 19 proof addresses the rank question over ℚ in Clay’s statement. OpenAI now claims the exact leading coefficient as well, for all abelian varieties over number fields. Independent mechanical checks of the new Lean challenges are underway, but they do not establish statement-to-paper fidelity or broad mathematical acceptance.",
+      "ai": "OpenAI attributes both releases to an unnamed internal model. Andrew Sutherland used Claude Code for the earlier checks and is now publishing isolated exports and comparator results for all 11 new challenges. Clay lists BSD as active and has announced no award.",
       "milestones": [
         {
           "year": "1965",
@@ -1578,6 +1665,12 @@
           "text": "December 26 (Pacific time). For Artin twists, the Lean statement covers the order of vanishing. A general formula for the phase remains open.",
           "source": "OpenAI · Artin twists and equivariant BSD",
           "url": "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/paper.pdf"
+        },
+        {
+          "year": "2026",
+          "text": "On December 27, Andrew Sutherland published isolated exports for all 11 family 387 Lean challenges. At the December 28 review, 70 of 88 checks had passed and two challenges were complete. These checks establish kernel acceptance and exact challenge matching, not that the challenges faithfully capture every paper claim.",
+          "source": "Andrew Sutherland · independent mechanical checks",
+          "url": "https://math.mit.edu/~drew/full-bsd/"
         }
       ],
       "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
@@ -2617,6 +2710,71 @@
   ],
   "timeline": [
     {
+      "date": "2026-12-27",
+      "id": "bsd-family-387-independent-checks",
+      "title": "Independent checks begin for OpenAI's full BSD release",
+      "field": "Arithmetic geometry",
+      "system": "Independent Lean export and comparator checks",
+      "kind": "Formalization",
+      "status": "70 of 88 checks passed · 2 of 11 challenges complete",
+      "question": "Do the published Lean proofs independently pass kernel, axiom and exact-statement checks outside OpenAI's repository build?",
+      "solution": "Andrew Sutherland exported the full dependency closures for all 11 challenge theorems and is checking each on fresh isolated machines. At the December 28 review, 70 of 88 checks had passed; the elliptic-curve Riemann-hypothesis and monodromy-independence challenges had completed all eight checks.",
+      "credit": "Andrew Sutherland designed and is running the independent verification. The page explicitly separates mechanical theorem checking from the further question of whether the challenges faithfully represent the papers and scope document.",
+      "sources": [
+        {
+          "name": "Andrew Sutherland · live verification record",
+          "url": "https://math.mit.edu/~drew/full-bsd/"
+        },
+        {
+          "name": "OpenAI · family 387 commit",
+          "url": "https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15"
+        }
+      ],
+      "problem": "bsd",
+      "discovery": false,
+      "attribution": {
+        "models": [],
+        "people": "Andrew V. Sutherland performed the independent export and comparator checks."
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "id": "erdos-778-ii-lean-claim",
+      "title": "Erdős Problem 778(ii): Bob wins the biased clique game",
+      "field": "Combinatorics and positional games",
+      "system": "OpenAI GPT-6 Codex",
+      "kind": "Proof",
+      "status": "Lean source public · local reproduction reported · no independent human referee",
+      "question": "When Alice claims one edge per turn and Bob claims two, can Bob force a strictly larger clique on every K_n with n greater than 3?",
+      "solution": "The development combines explicit finite strategy trees with uniform counting bounds. It claims Bob can force a blue clique strictly larger than every red clique for every n greater than 3, resolving part (ii) while leaving the other two games in Erdős Problem 778 untouched.",
+      "credit": "The submitter uses the name wamlart and credits OpenAI GPT-6 Codex with proof development, search and Lean code. The public record reports ten native_decide computations plus an independent Python-integer recomputation, but no independent human review or claim of priority.",
+      "sources": [
+        {
+          "name": "wamlart · Lean proof and verification record",
+          "url": "https://gist.github.com/wamlat/6c8eb7d02f7a5177f1ed04c5eed1372a"
+        },
+        {
+          "name": "Formal Conjectures · exact open statement",
+          "url": "https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB778%C2%BB/"
+        },
+        {
+          "name": "Malekshahian and Spiro · prior progress",
+          "url": "https://doi.org/10.1002/jgt.70061"
+        }
+      ],
+      "problem": "erdos-778-ii",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "GPT-6 Codex",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "The public submitter is identified only as wamlart."
+      }
+    },
+    {
       "date": "2026-12-23",
       "id": "corradi-katai-community-proof",
       "title": "Corrádi-Kátai conjecture for every integer",
@@ -2754,10 +2912,10 @@
       "field": "Arithmetic geometry",
       "kind": "Proof",
       "system": "OpenAI internal model",
-      "status": "Full BSD claimed · Lean supplied · independent checks pending",
+      "status": "Full BSD claimed · Lean supplied · independent checks underway",
       "question": "The rank predicts where the first nonzero term of an L-function appears at s = 1. Does arithmetic also predict its exact coefficient?",
       "solution": "OpenAI claims both predictions for every abelian variety over a number field, including every elliptic curve over ℚ. The argument uses synthetic arithmetic cohomology to compute the coefficient’s magnitude as a volume. Cancellation in sums over primes fixes its sign. Global continuation and the functional equation remain open in general.",
-      "credit": "OpenAI credits an unnamed internal model. The eight papers are dated December 25 and reached GitHub on December 26 Pacific time. Andrew Sutherland’s 48 checks cover the earlier release. Clay still lists BSD as active. No prize has been announced.",
+      "credit": "OpenAI credits an unnamed internal model. The eight papers are dated December 25 and reached GitHub on December 26 Pacific time. Andrew Sutherland has published exports for all 11 new challenges; 70 of 88 isolated checks had passed at the December 28 review. Clay still lists BSD as active. No prize has been announced.",
       "discovery": true,
       "openaiFamily": "387",
       "sources": [
@@ -2788,6 +2946,10 @@
         {
           "name": "Andrew Sutherland · checks on the earlier release",
           "url": "https://math.mit.edu/~drew/openai-bsd/"
+        },
+        {
+          "name": "Andrew Sutherland · checks on family 387",
+          "url": "https://math.mit.edu/~drew/full-bsd/"
         },
         {
           "name": "Clay Mathematics Institute · BSD status",
@@ -8029,7 +8191,7 @@
   ],
   "openaiMath": {
     "commit": "0364b3e06d1c3b91010358658966a9ae79491f15",
-    "checkedAt": "2026-12-27T16:06:49+00:00",
+    "checkedAt": "2026-12-28T16:06:43+00:00",
     "files": {
       "README.md": "a562c93476883e92700b4d5c0f9a5c9dd153ed23",
       "history.md": "13684188e0a38dd9a8992050bc096cd588cbab35",
