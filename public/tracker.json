@@ -1,7 +1,47 @@
 {
-  "asOf": "2026-12-28",
-  "checkedAt": "2026-12-28T16:08:24+00:00",
+  "asOf": "2026-12-29",
+  "checkedAt": "2026-12-29T16:04:34+00:00",
   "runs": [
+    {
+      "at": "2026-12-29T16:04:34+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official status and news pages were checked for all seven Millennium problems on December 29. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "All 49 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Three December 28 Erdős developments were independently traced to their public proof records and added: a Lean proof claim for #1152, new lower bounds for cube dissections in #769, and a substantial triangle-free graph partial result for #1104. Each remains separated from a fully settled original problem and from human peer review."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland's public record still reports exports for all 11 family 387 challenges and 70 of 88 isolated checks passed, with two challenges complete. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 29 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public X posts were searched for new proofs, corrections and withdrawals. Family 387 discussion and a generalized q-Narayana claim were traced to primary files; the latter was not promoted because its repository was inaccessible and no independent review was found. Direct X access and index completeness were limited, so no social post was treated as proof evidence."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public LinkedIn posts were searched for AI mathematics results, reviews and corrections. A public suggestion about critical percolation was traced to the already tracked primary Lean release, and the new Erdős 778(ii) and square-packing submission was checked against accessible primary and formal sources. Coverage was incomplete and no social-only claim was promoted."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public Reddit mathematics and AI-mathematics discussions were searched. BSD discussion was followed to OpenAI family 387 and Sutherland's independent verification page. Popularity, comments and speculation were not treated as evidence, and indexing remained incomplete."
+        }
+      ]
+    },
     {
       "at": "2026-12-28T16:08:24+00:00",
       "coverage": [
@@ -447,22 +487,22 @@
     {
       "name": "Clay Mathematics Institute",
       "status": "Checked",
-      "note": "Official status and news pages were checked for all seven Millennium problems on December 28. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
+      "note": "Official status and news pages were checked for all seven Millennium problems on December 29. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
     },
     {
       "name": "Research papers",
       "status": "Checked",
-      "note": "All 48 tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. A claimed Lean proof of Erdős Problem 778(ii) was added because the question dates to Erdős's 1983 list and has sustained recent expert work. The narrower 354-square packing submission and two newly proposed conjecture results were reviewed but not promoted because they lacked comparable reach or sustained community attention."
+      "note": "All 49 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Three December 28 Erdős developments were independently traced to their public proof records and added: a Lean proof claim for #1152, new lower bounds for cube dissections in #769, and a substantial triangle-free graph partial result for #1104. Each remains separated from a fully settled original problem and from human peer review."
     },
     {
       "name": "Labs and proof repositories",
       "status": "Limited",
-      "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland published exports for all 11 family 387 challenges; 70 of 88 isolated checks had passed at the December 28 review, with two challenges complete. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched."
+      "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland's public record still reports exports for all 11 family 387 challenges and 70 of 88 isolated checks passed, with two challenges complete. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched."
     },
     {
       "name": "Epoch AI",
       "status": "Checked",
-      "note": "FrontierMath and related benchmark data were refreshed on December 28 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
+      "note": "FrontierMath and related benchmark data were refreshed on December 29 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
     },
     {
       "name": "X",
@@ -481,6 +521,30 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-28",
+      "problem": "erdos-1152",
+      "title": "Lean proof claim resolves Erdős 1152 on polynomial interpolation with vanishing excess degree",
+      "kind": "Formal proof",
+      "url": "https://www.erdosproblemaday.com/day/1152-interpolation-sublinear-excess-degree-lean-rebuilt",
+      "source": "Miles Wiesenthal · independent replay record"
+    },
+    {
+      "date": "2026-12-28",
+      "problem": "erdos-769",
+      "title": "New lower bounds for cube dissections improve the exponential base and the four-dimensional case",
+      "kind": "Partial result",
+      "url": "https://www.erdosproblemaday.com/day/769-cube-dissection-base-3-lower-bound",
+      "source": "Ivaj · Codex-assisted proof record"
+    },
+    {
+      "date": "2026-12-28",
+      "problem": "erdos-1104",
+      "title": "Written proofs claim sharper triangle-free graph coloring bounds",
+      "kind": "Partial result",
+      "url": "https://www.erdosproblemaday.com/day/1104-triangle-free-chromatic-spectral-radius-degeneracy",
+      "source": "Daniel Seijo · Claude-assisted notes"
+    },
     {
       "date": "2026-12-27",
       "problem": "bsd",
@@ -1187,6 +1251,75 @@
     }
   ],
   "problems": [
+    {
+      "id": "erdos-1152",
+      "title": "Erdős Problem 1152: interpolation with a little extra degree",
+      "field": "Approximation theory",
+      "status": "Lean proof claim · independent replay reported · no human referee",
+      "question": "Can a vanishing excess over the interpolation degree make every sequence of interpolants converge to the underlying continuous function almost everywhere?",
+      "summary": "A public Lean development claims the answer is no for every array of nodes and every positive excess tending to zero. The result strengthens the classical divergence picture beyond the exact interpolation degree.",
+      "ai": "Miles Wiesenthal reports using an AI system, identified in the public record as Astra 6.3, for argument development, Lean formalization and manuscript preparation. Javi Lopez separately rebuilt the source with OpenAI Codex and replayed the kernel checks. The public record reports no human referee and keeps priority separate from formal verification.",
+      "milestones": [
+        {
+          "year": "1980",
+          "text": "Erdős and Vértesi proved almost-everywhere divergence for Lagrange interpolants at arbitrary node arrays.",
+          "url": "https://www.erdosproblemaday.com/day/1152-interpolation-sublinear-excess-degree-lean-rebuilt",
+          "source": "Erdős Problem a Day · historical sources"
+        },
+        {
+          "year": "2026",
+          "text": "A Lean proof by Miles Wiesenthal claims that no positive excess tending to zero rescues convergence. The source was rebuilt, bridged to Formal Conjectures' statement and replayed through Lean's kernel; the public review reports no human referee.",
+          "url": "https://www.erdosproblemaday.com/day/1152-interpolation-sublinear-excess-degree-lean-rebuilt",
+          "source": "Erdős Problem a Day · independent replay record"
+        }
+      ],
+      "url": "https://www.erdosproblemaday.com/day/1152-interpolation-sublinear-excess-degree-lean-rebuilt",
+      "millennium": false
+    },
+    {
+      "id": "erdos-769",
+      "title": "Erdős Problem 769: cube dissection thresholds",
+      "field": "Discrete geometry",
+      "status": "Partial result · written proof and computational checks · no human referee",
+      "question": "How large must the number of pieces be before every sufficiently large count is possible when a d-dimensional cube is dissected into smaller axis-parallel cubes?",
+      "summary": "A public proof claims c(d) is at least the ceiling of 3^d/18 for every d at least 3, improving the known exponential base from 2 to 3 in the lower bound, and raises the four-dimensional lower bound from 31 to 52. The growth rate and full threshold remain open.",
+      "ai": "Ivaj directed the investigation and credits OpenAI Codex, identified in the report as GPT-6, with research, writing and verification code. Two independent Claude Opus 5.5 readings reported no gap, but the record states that no human referee has checked the proof and that a later English revision was not reviewed.",
+      "milestones": [
+        {
+          "year": "2018",
+          "text": "Connor and Marmorino published the prior lower bound 2^(d+1) minus 1 for d at least 3.",
+          "url": "https://www.erdosproblemaday.com/day/769-cube-dissection-base-3-lower-bound",
+          "source": "Erdős Problem a Day · prior literature"
+        },
+        {
+          "year": "2026",
+          "text": "A written proof claims c(d) is at least the ceiling of 3^d/18 and excludes a 51-cube dissection in dimension four, giving c(4) at least 52. The claim is not formalized and has no human referee.",
+          "url": "https://www.erdosproblemaday.com/day/769-cube-dissection-base-3-lower-bound",
+          "source": "Erdős Problem a Day · partial-result review"
+        }
+      ],
+      "url": "https://www.erdosproblemaday.com/day/769-cube-dissection-base-3-lower-bound",
+      "millennium": false
+    },
+    {
+      "id": "erdos-1104",
+      "title": "Erdős Problem 1104: triangle-free graph coloring bounds",
+      "field": "Extremal and spectral graph theory",
+      "status": "Partial result · written proofs reviewed by AI · no human referee",
+      "question": "What is the largest chromatic number of a triangle-free graph, and how do spectral radius and degeneracy control it?",
+      "summary": "Two public notes claim important partial answers to related questions: a spectral-radius bound that would reduce a known edge-based constant from 6.240 to 3, and a degeneracy result answering a separate problem of Bradač, Fox, Steiner, Sudakov and Zhang. The main Erdős 1104 question remains open.",
+      "ai": "Daniel Seijo reports that Claude Opus 5.6 wrote the proofs, programs and text. Four Claude Opus 5.5 readings and computational checks found no gap, but the public record emphasizes that the reviews are not human-independent and that no human mathematician has checked the notes.",
+      "milestones": [
+        {
+          "year": "2026",
+          "text": "Two written notes claim sharper triangle-free graph bounds, while explicitly leaving the main Erdős problem open. The proof records include computational checks and AI-only readings, not human peer review.",
+          "url": "https://www.erdosproblemaday.com/day/1104-triangle-free-chromatic-spectral-radius-degeneracy",
+          "source": "Erdős Problem a Day · partial-result review"
+        }
+      ],
+      "url": "https://www.erdosproblemaday.com/day/1104-triangle-free-chromatic-spectral-radius-degeneracy",
+      "millennium": false
+    },
     {
       "id": "erdos-778-ii",
       "title": "Erdős Problem 778(ii): biased clique game",
@@ -2709,6 +2842,105 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-28",
+      "id": "erdos-1152-lean-proof",
+      "title": "Erdős 1152: interpolation with vanishing excess degree",
+      "field": "Approximation theory",
+      "system": "Miles Wiesenthal · Astra 6.3 · OpenAI Codex replay",
+      "kind": "Proof",
+      "status": "Lean checked and independently replayed · no human referee",
+      "question": "Can a vanishing excess over the interpolation degree rescue almost-everywhere convergence?",
+      "solution": "The public Lean development claims that for every array of nodes and every positive excess tending to zero, one continuous function defeats every corresponding sequence of interpolants almost everywhere.",
+      "credit": "Miles Wiesenthal reports AI assistance from Astra 6.3. Javi Lopez separately rebuilt and replayed the source with OpenAI Codex. The public review states that no human referee has checked the result.",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up and replay record",
+          "url": "https://www.erdosproblemaday.com/day/1152-interpolation-sublinear-excess-degree-lean-rebuilt"
+        }
+      ],
+      "problem": "erdos-1152",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "Astra 6.3",
+            "organization": null
+          },
+          {
+            "name": "Codex",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "Miles Wiesenthal authored the Lean development; Javi Lopez supplied a separate replay package."
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "id": "erdos-769-cube-dissection-bounds",
+      "title": "Erdős 769: stronger lower bounds for cube dissections",
+      "field": "Discrete geometry",
+      "system": "OpenAI Codex · GPT-6",
+      "kind": "Partial result",
+      "status": "Written proof with computational checks · no human referee",
+      "question": "How quickly can the threshold for possible cube-dissection counts grow with dimension?",
+      "solution": "A public note claims c(d) is at least the ceiling of 3^d/18 for every d at least 3 and excludes a 51-piece dissection in dimension four, improving the known lower bounds while leaving the growth rate open.",
+      "credit": "Ivaj directed the investigation and credits OpenAI Codex, identified as GPT-6, with research, writing and verification code. The public review used two Claude Opus 5.5 readings and states that no human referee has checked the proof.",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up",
+          "url": "https://www.erdosproblemaday.com/day/769-cube-dissection-base-3-lower-bound"
+        }
+      ],
+      "problem": "erdos-769",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "GPT-6",
+            "organization": "OpenAI"
+          },
+          {
+            "name": "Claude Opus 5.5",
+            "organization": "Anthropic"
+          }
+        ],
+        "people": "Ivaj directed the investigation; the public record does not provide a legal name."
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "id": "erdos-1104-triangle-free-bounds",
+      "title": "Erdős 1104: triangle-free graph coloring partial results",
+      "field": "Extremal and spectral graph theory",
+      "system": "Claude Opus 5.6 · Claude Opus 5.5 review",
+      "kind": "Partial result",
+      "status": "Written proofs with computational checks · no human referee",
+      "question": "How do spectral radius and degeneracy constrain the chromatic number of triangle-free graphs?",
+      "solution": "Two public notes claim a spectral-radius bound that would reduce an edge-based constant from 6.240 to 3, and a separate degeneracy result answering a related problem. The main Erdős 1104 question remains open.",
+      "credit": "Daniel Seijo reports that Claude Opus 5.6 wrote the proofs and programs. Four Claude Opus 5.5 readings found no gap, but the record emphasizes that this is not human-independent review.",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up",
+          "url": "https://www.erdosproblemaday.com/day/1104-triangle-free-chromatic-spectral-radius-degeneracy"
+        }
+      ],
+      "problem": "erdos-1104",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "Claude Opus 5.6",
+            "organization": "Anthropic"
+          },
+          {
+            "name": "Claude Opus 5.5",
+            "organization": "Anthropic"
+          }
+        ],
+        "people": "Daniel Seijo submitted the notes and directed the written proof effort."
+      }
+    },
     {
       "date": "2026-12-27",
       "id": "bsd-family-387-independent-checks",
@@ -8191,7 +8423,7 @@
   ],
   "openaiMath": {
     "commit": "0364b3e06d1c3b91010358658966a9ae79491f15",
-    "checkedAt": "2026-12-28T16:06:43+00:00",
+    "checkedAt": "2026-12-29T16:04:26+00:00",
     "files": {
       "README.md": "a562c93476883e92700b4d5c0f9a5c9dd153ed23",
       "history.md": "13684188e0a38dd9a8992050bc096cd588cbab35",

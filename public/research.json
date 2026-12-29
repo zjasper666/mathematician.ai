@@ -1,6 +1,54 @@
 {
   "solved": [
     {
+      "id": "erdos-1152-lean-proof",
+      "title": "Erdős 1152: interpolation with vanishing excess degree",
+      "field": "Approximation theory",
+      "system": "Miles Wiesenthal · Astra 6.3 · OpenAI Codex replay",
+      "status": "Lean checked and independently replayed · no human referee",
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up and replay record",
+          "url": "https://www.erdosproblemaday.com/day/1152-interpolation-sublinear-excess-degree-lean-rebuilt"
+        }
+      ],
+      "summary": "A public Lean development claims that no positive excess tending to zero rescues almost-everywhere convergence for arbitrary interpolation-node arrays.",
+      "detail": "Miles Wiesenthal reports using Astra 6.3 for argument development, formalization and manuscript preparation. Javi Lopez separately rebuilt the source and replayed the kernel checks with OpenAI Codex. The public record says the formal theorem matches Formal Conjectures' statement, but no human referee has checked the mathematics and priority remains separate from verification."
+    },
+    {
+      "id": "erdos-769-cube-dissection-bounds",
+      "title": "Erdős 769: stronger lower bounds for cube dissections",
+      "field": "Discrete geometry",
+      "system": "OpenAI Codex · GPT-6",
+      "status": "Partial result · written proof with computational checks · no human referee",
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up",
+          "url": "https://www.erdosproblemaday.com/day/769-cube-dissection-base-3-lower-bound"
+        }
+      ],
+      "summary": "A public proof claims c(d) is at least the ceiling of 3^d/18 for every d at least 3 and raises the four-dimensional lower bound to 52.",
+      "detail": "The result improves the known exponential base in a lower bound, but the threshold's asymptotic growth and full Erdős problem remain open. Two Claude Opus 5.5 readings found no gap, while the public record states that no human referee has checked the note and a later English revision was not reviewed."
+    },
+    {
+      "id": "erdos-1104-triangle-free-bounds",
+      "title": "Erdős 1104: triangle-free graph coloring partial results",
+      "field": "Extremal and spectral graph theory",
+      "system": "Claude Opus 5.6 · Claude Opus 5.5 review",
+      "status": "Partial result · written proofs with computational checks · no human referee",
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up",
+          "url": "https://www.erdosproblemaday.com/day/1104-triangle-free-chromatic-spectral-radius-degeneracy"
+        }
+      ],
+      "summary": "Two notes claim a sharper spectral-radius coloring bound and a separate degeneracy result, while leaving the main Erdős 1104 question open.",
+      "detail": "Daniel Seijo reports that Claude Opus 5.6 wrote the notes and programs. Four Claude Opus 5.5 readings and computational checks found no gap, but the record explicitly says this is not human-independent review."
+    },
+    {
       "id": "erdos-778-ii-lean-claim",
       "title": "Erdős Problem 778(ii): biased clique game",
       "field": "Combinatorics and positional games",
