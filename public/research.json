@@ -1,6 +1,42 @@
 {
   "solved": [
     {
+      "id": "erdos-612-lean-reconstruction",
+      "title": "Erdős 612: Lean classification of diameter cases",
+      "field": "Graph theory",
+      "system": "Claude · OpenAI Astra models in Codex",
+      "status": "Partial result · Lean reconstruction · no human referee",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up",
+          "url": "https://www.erdosproblemaday.com/day/612-diameter-minimum-degree-eppt-both-parts-lean-rebuilt"
+        }
+      ],
+      "summary": "A Lean project classifies all cases in one part of Erdős 612 and broad ranges in the second part, while leaving intermediate cases open.",
+      "detail": "The public reconstruction reports exactly twelve true parameter pairs for part (i), and resolves part (ii) for ranks at most 12 and above a very large cutoff. It also states that the original problem is already known to fail in general. No human referee is reported."
+    },
+    {
+      "id": "erdos-617-balanced-colouring",
+      "title": "Erdős 617: balanced-colouring conjecture",
+      "field": "Graph theory",
+      "system": "OpenAI Codex",
+      "status": "Lean proof claim · statement matched and replayed · no human referee",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up",
+          "url": "https://www.erdosproblemaday.com/day/617-balanced-colouring-conjecture-lean-rebuilt"
+        },
+        {
+          "name": "Hexagon · paper 2612.03219",
+          "url": "https://hexagonmath.org/2612.03219v1"
+        }
+      ],
+      "summary": "A public paper and Lean development claim the balanced-colouring conjecture for every r at least 3.",
+      "detail": "Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer directed the work and credit OpenAI Codex. The public reconstruction matches Formal Conjectures' statement and reports fresh-kernel replay, but no human referee is reported."
+    },
+    {
       "id": "erdos-1152-lean-proof",
       "title": "Erdős 1152: interpolation with vanishing excess degree",
       "field": "Approximation theory",

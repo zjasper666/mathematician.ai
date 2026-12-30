@@ -1,7 +1,47 @@
 {
-  "asOf": "2026-12-29",
-  "checkedAt": "2026-12-29T16:06:30+00:00",
+  "asOf": "2026-12-30",
+  "checkedAt": "2026-12-30T15:58:13+00:00",
   "runs": [
+    {
+      "at": "2026-12-30T15:58:13+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official status and news pages were checked for all seven Millennium problems on December 29. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "All 52 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Two additional Erdős formal developments were added: #612 on diameter and minimum-degree cases, and #617 on balanced colourings. ErdősProblems.com remained inaccessible to this review because of its robots policy, so Formal Conjectures and public proof records were used instead. Each result remains separated from a fully settled original problem and from human peer review."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland now reports all 88 isolated checks passing: two challenges on the published commit and nine on that commit with two author patches applied. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched. The fresh Site Git workflow hit a self-signed TLS-chain error; the reused checkout was accepted only after its HEAD matched the latest Site source commit exactly."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 29 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public X posts were searched for new proofs, corrections and withdrawals. Family 387 discussion and a generalized q-Narayana claim were traced to primary files; the latter was not promoted because its repository was inaccessible and no independent review was found. Direct X access and index completeness were limited, so no social post was treated as proof evidence."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public LinkedIn posts were searched for AI mathematics results, reviews and corrections. A public suggestion about critical percolation was traced to the already tracked primary Lean release, and the new Erdős 778(ii) and square-packing submission was checked against accessible primary and formal sources. Coverage was incomplete and no social-only claim was promoted."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public Reddit mathematics and AI-mathematics discussions were searched. BSD discussion was followed to OpenAI family 387 and Sutherland's independent verification page. Popularity, comments and speculation were not treated as evidence, and indexing remained incomplete."
+        }
+      ]
+    },
     {
       "at": "2026-12-29T16:06:30+00:00",
       "coverage": [
@@ -532,12 +572,12 @@
     {
       "name": "Research papers",
       "status": "Checked",
-      "note": "All 49 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Three December 28 Erdős developments were independently traced to their public proof records and added: a Lean proof claim for #1152, new lower bounds for cube dissections in #769, and a substantial triangle-free graph partial result for #1104. ErdősProblems.com remained inaccessible to this review because of its robots policy, so Formal Conjectures and public proof records were used instead. Each result remains separated from a fully settled original problem and from human peer review."
+      "note": "All 52 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Two additional Erdős formal developments were added: #612 on diameter and minimum-degree cases, and #617 on balanced colourings. ErdősProblems.com remained inaccessible to this review because of its robots policy, so Formal Conjectures and public proof records were used instead. Each result remains separated from a fully settled original problem and from human peer review."
     },
     {
       "name": "Labs and proof repositories",
       "status": "Limited",
-      "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland's public record still reports exports for all 11 family 387 challenges and 70 of 88 isolated checks passed, with two challenges complete. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched. The fresh Site Git workflow hit a self-signed TLS-chain error; the reused checkout was accepted only after its HEAD matched the latest Site source commit exactly."
+      "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland now reports all 88 isolated checks passing: two challenges on the published commit and nine on that commit with two author patches applied. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched. The fresh Site Git workflow hit a self-signed TLS-chain error; the reused checkout was accepted only after its HEAD matched the latest Site source commit exactly."
     },
     {
       "name": "Epoch AI",
@@ -561,6 +601,30 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-30",
+      "problem": "bsd",
+      "title": "Independent BSD audit reaches 88 of 88 passing checks",
+      "kind": "Independent check",
+      "url": "https://math.mit.edu/~drew/full-bsd/",
+      "source": "Andrew Sutherland · MIT"
+    },
+    {
+      "date": "2026-12-26",
+      "problem": "erdos-612",
+      "title": "Lean proofs classify many diameter and minimum-degree cases in Erdős 612",
+      "kind": "Partial result",
+      "url": "https://www.erdosproblemaday.com/day/612-diameter-minimum-degree-eppt-both-parts-lean-rebuilt",
+      "source": "Ivaj · Lean reconstruction"
+    },
+    {
+      "date": "2026-12-25",
+      "problem": "erdos-617",
+      "title": "Lean proof claim settles the balanced-colouring conjecture for every r greater than or equal to 3",
+      "kind": "Formal proof",
+      "url": "https://www.erdosproblemaday.com/day/617-balanced-colouring-conjecture-lean-rebuilt",
+      "source": "Howe, Huffman, Kohlmeyer and Kruer · OpenAI Codex"
+    },
     {
       "date": "2026-12-28",
       "problem": "erdos-1152",
@@ -1292,6 +1356,56 @@
   ],
   "problems": [
     {
+      "id": "erdos-612",
+      "title": "Erdős Problem 612: diameter and minimum degree",
+      "field": "Graph theory",
+      "status": "Partial result · Lean reconstruction · no human referee",
+      "question": "For which ranks and minimum degrees do the Erdős–Pach–Pollack–Tuza diameter bounds hold in graphs excluding large cliques?",
+      "summary": "A public Lean project decides part (i) for exactly twelve parameter pairs and decides broad ranges of part (ii), including every rank up to 12 and every rank beyond a very large cutoff. Many intermediate cases remain open, so this is not a solution of the whole problem.",
+      "ai": "Ivaj reports producing the project with Claude and OpenAI Astra models in Codex. Erdős Problem a Day rebuilt the source and restated the graph results, but reports no human referee.",
+      "milestones": [
+        {
+          "year": "1989",
+          "text": "Erdős, Pach, Pollack and Tuza proposed the two diameter and minimum-degree bounds.",
+          "url": "https://www.erdosproblemaday.com/day/612-diameter-minimum-degree-eppt-both-parts-lean-rebuilt",
+          "source": "Erdős Problem a Day · historical statement"
+        },
+        {
+          "year": "2026",
+          "text": "A Lean reconstruction proves part (i) for exactly twelve pairs and resolves extensive ranges of part (ii), while explicitly leaving finitely many intermediate cases open for each rank.",
+          "url": "https://www.erdosproblemaday.com/day/612-diameter-minimum-degree-eppt-both-parts-lean-rebuilt",
+          "source": "Erdős Problem a Day · partial-result review"
+        }
+      ],
+      "url": "https://www.erdosproblemaday.com/day/612-diameter-minimum-degree-eppt-both-parts-lean-rebuilt",
+      "millennium": false
+    },
+    {
+      "id": "erdos-617",
+      "title": "Erdős Problem 617: balanced colourings",
+      "field": "Graph theory",
+      "status": "Lean proof claim · statement matched and replayed · no human referee",
+      "question": "Does every r-colouring of K_(r²+1), for r at least 3, contain r+1 vertices whose induced edges omit one colour?",
+      "summary": "A 214-page paper and Lean development claim the Erdős–Gyárfás balanced-colouring conjecture for every r at least 3. The public reconstruction matches Formal Conjectures' statement and reports fresh-kernel replay, but the paper has no human referee.",
+      "ai": "Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer directed the work and report that OpenAI Codex developed the argument and Lean formalization. The public verification record separates the Lean theorem from the paper's exposition.",
+      "milestones": [
+        {
+          "year": "1999",
+          "text": "Erdős and Gyárfás formulated the balanced-colouring conjecture for complete graphs.",
+          "url": "https://www.erdosproblemaday.com/day/617-balanced-colouring-conjecture-lean-rebuilt",
+          "source": "Erdős Problem a Day · historical statement"
+        },
+        {
+          "year": "2026",
+          "text": "A Lean development claims the result for every r at least 3. The source was rebuilt, matched to Formal Conjectures and replayed through Lean's kernel; no human referee is reported.",
+          "url": "https://www.erdosproblemaday.com/day/617-balanced-colouring-conjecture-lean-rebuilt",
+          "source": "Erdős Problem a Day · independent reconstruction"
+        }
+      ],
+      "url": "https://www.erdosproblemaday.com/day/617-balanced-colouring-conjecture-lean-rebuilt",
+      "millennium": false
+    },
+    {
       "id": "erdos-1152",
       "title": "Erdős Problem 1152: interpolation with a little extra degree",
       "field": "Approximation theory",
@@ -1756,10 +1870,10 @@
       "id": "bsd",
       "title": "Birch and Swinnerton-Dyer conjecture",
       "field": "Number theory",
-      "status": "Active · full BSD formula claimed",
+      "status": "Active · full BSD formula claimed · all 88 independent checks passed",
       "question": "Does the behavior of a function attached to an elliptic curve reveal how many independent rational points the curve has?",
       "summary": "The December 19 proof addresses the rank question over ℚ in Clay’s statement. OpenAI now claims the exact leading coefficient as well, for all abelian varieties over number fields. Independent mechanical checks of the new Lean challenges are underway, but they do not establish statement-to-paper fidelity or broad mathematical acceptance.",
-      "ai": "OpenAI attributes both releases to an unnamed internal model. Andrew Sutherland used Claude Code for the earlier checks and is now publishing isolated exports and comparator results for all 11 new challenges. Clay lists BSD as active and has announced no award.",
+      "ai": "OpenAI attributes both releases to an unnamed internal model. Andrew Sutherland reports all 88 isolated checks passing for the 11 new challenges, with two challenges checked on the published commit and nine checked after two author patches. Clay lists BSD as active and has announced no award.",
       "milestones": [
         {
           "year": "1965",
@@ -1842,6 +1956,12 @@
         {
           "year": "2026",
           "text": "On December 27, Andrew Sutherland published isolated exports for all 11 family 387 Lean challenges. At the December 28 review, 70 of 88 checks had passed and two challenges were complete. These checks establish kernel acceptance and exact challenge matching, not that the challenges faithfully capture every paper claim.",
+          "source": "Andrew Sutherland · independent mechanical checks",
+          "url": "https://math.mit.edu/~drew/full-bsd/"
+        },
+        {
+          "year": "2026",
+          "text": "On December 29, Sutherland reported all 88 checks passing. Two challenges passed on the published commit; nine passed only after two patches supplied by the authors. The checks establish kernel acceptance and exact challenge matching, not that the challenges faithfully capture every paper claim or establish broad mathematical acceptance.",
           "source": "Andrew Sutherland · independent mechanical checks",
           "url": "https://math.mit.edu/~drew/full-bsd/"
         }
@@ -2882,6 +3002,100 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-29",
+      "id": "bsd-family-387-independent-checks-complete",
+      "title": "Independent BSD-family checks reach 88 of 88",
+      "field": "Arithmetic geometry",
+      "system": "Independent Lean export and comparator checks",
+      "kind": "Formalization",
+      "status": "All 88 checks passed · 2 on published commit · 9 with author patches",
+      "question": "Do the 11 published BSD-family Lean challenges pass independent kernel, comparator and axiom checks?",
+      "solution": "Andrew Sutherland reports all 88 checks passing. Two challenges pass on the published commit; nine pass on that commit with two patches supplied by the authors, because the published exports exceeded memory during the kernel check. The checks do not establish that the challenge statements fully capture the papers.",
+      "credit": "Andrew Sutherland designed and ran the isolated-machine verification. The public record keeps mechanical acceptance separate from statement-to-paper fidelity and mathematical review.",
+      "sources": [
+        {
+          "name": "Andrew Sutherland · live verification record",
+          "url": "https://math.mit.edu/~drew/full-bsd/"
+        },
+        {
+          "name": "OpenAI · family 387 commit",
+          "url": "https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15"
+        }
+      ],
+      "problem": "bsd",
+      "discovery": false,
+      "attribution": {
+        "models": [],
+        "people": "Andrew V. Sutherland performed the independent export and comparator checks."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "id": "erdos-612-lean-reconstruction",
+      "title": "Erdős 612: Lean classification of diameter cases",
+      "field": "Graph theory",
+      "system": "Claude · OpenAI Astra models in Codex",
+      "kind": "Partial result",
+      "status": "Lean reconstruction · broad ranges resolved · no human referee",
+      "question": "Which rank and minimum-degree parameters satisfy the Erdős–Pach–Pollack–Tuza diameter bounds?",
+      "solution": "The public project claims part (i) holds for exactly twelve parameter pairs and resolves part (ii) for every rank up to 12 and every rank above a very large cutoff. Finitely many cases remain open for each intermediate rank.",
+      "credit": "Ivaj directed the project. The public reconstruction reports Claude and OpenAI Astra models in Codex and no human referee.",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up",
+          "url": "https://www.erdosproblemaday.com/day/612-diameter-minimum-degree-eppt-both-parts-lean-rebuilt"
+        }
+      ],
+      "problem": "erdos-612",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "Claude",
+            "organization": "Anthropic"
+          },
+          {
+            "name": "Astra models",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "Ivaj directed the project."
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "id": "erdos-617-balanced-colouring",
+      "title": "Erdős 617: balanced-colouring conjecture",
+      "field": "Graph theory",
+      "system": "OpenAI Codex",
+      "kind": "Proof",
+      "status": "Lean source matched and replayed · no human referee",
+      "question": "Does every r-colouring of K_(r²+1), for r at least 3, omit one colour on some set of r+1 vertices?",
+      "solution": "A public 214-page paper and Lean development claim the conjecture for every r at least 3. The public reconstruction matches Formal Conjectures' statement and reports fresh-kernel replay.",
+      "credit": "Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer directed the work and credit OpenAI Codex with developing the argument and Lean formalization. No human referee is reported.",
+      "sources": [
+        {
+          "name": "Erdős Problem a Day · full write-up",
+          "url": "https://www.erdosproblemaday.com/day/617-balanced-colouring-conjecture-lean-rebuilt"
+        },
+        {
+          "name": "Hexagon · paper 2612.03219",
+          "url": "https://hexagonmath.org/2612.03219v1"
+        }
+      ],
+      "problem": "erdos-617",
+      "discovery": true,
+      "attribution": {
+        "models": [
+          {
+            "name": "Codex",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer directed the research."
+      }
+    },
     {
       "date": "2026-12-28",
       "id": "erdos-1152-lean-proof",
@@ -8463,7 +8677,7 @@
   ],
   "openaiMath": {
     "commit": "0364b3e06d1c3b91010358658966a9ae79491f15",
-    "checkedAt": "2026-12-29T16:04:26+00:00",
+    "checkedAt": "2026-12-30T15:57:51+00:00",
     "files": {
       "README.md": "a562c93476883e92700b4d5c0f9a5c9dd153ed23",
       "history.md": "13684188e0a38dd9a8992050bc096cd588cbab35",
