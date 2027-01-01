@@ -1,7 +1,87 @@
 {
-  "asOf": "2026-12-31",
-  "checkedAt": "2026-12-31T16:05:23+00:00",
+  "asOf": "2027-01-01",
+  "checkedAt": "2027-01-01T15:59:30+00:00",
   "runs": [
+    {
+      "at": "2027-01-01T15:59:30+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "Official status and news pages were checked for all seven Millennium problems on December 29. Clay's December 23 statement continues to treat the Riemann, BSD and Navier-Stokes releases as claims requiring publication, time, rigorous human understanding and broad acceptance. No prize or solved-status change was announced."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "All 52 previously tracked problems were checked with a 72-hour overlap, including exotic 4-spheres and every Millennium problem. Two additional Erdős formal developments were added: #612 on diameter and minimum-degree cases, and #617 on balanced colourings. ErdősProblems.com remained inaccessible to this review because of its robots policy, so Formal Conjectures and public proof records were used instead. Each result remains separated from a fully settled original problem and from human peer review."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math remained at reviewed commit 0364b3e06d1c3b91010358658966a9ae79491f15 with 382 families, 764 manuscripts and 255 Lean scope documents. history.md, CONTENTS.md, family 387's eight preprints, formalization.yaml, all 11 scoped Lean statements and relevant Lean documentation were reviewed. No repository path changed and no revision or withdrawal was found. Andrew Sutherland now reports all 88 isolated checks passing: two challenges on the published commit and nine on that commit with two author patches applied. Statement-to-paper fidelity and mathematical review remain separate. Anthropic, Axiom, DeepMind, Harmonic and public formal-proof indexes were also searched. The fresh Site Git workflow hit a self-signed TLS-chain error; the reused checkout was accepted only after its HEAD matched the latest Site source commit exactly."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "FrontierMath and related benchmark data were refreshed on December 29 from the public archive: 113 Tier 1-3, 95 Tier 4, 23 Erdos, 83 ProofBench, 234 OTIS and 97 Math Level 5 model records."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public X posts were searched for new proofs, corrections and withdrawals. Family 387 discussion and a generalized q-Narayana claim were traced to primary files; the latter was not promoted because its repository was inaccessible and no independent review was found. Direct X access and index completeness were limited, so no social post was treated as proof evidence."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public LinkedIn posts were searched for AI mathematics results, reviews and corrections. A public suggestion about critical percolation was traced to the already tracked primary Lean release, and the new Erdős 778(ii) and square-packing submission was checked against accessible primary and formal sources. Coverage was incomplete and no social-only claim was promoted."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Public Reddit mathematics and AI-mathematics discussions were searched. BSD discussion was followed to OpenAI family 387 and Sutherland's independent verification page. Popularity, comments and speculation were not treated as evidence, and indexing remained incomplete."
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T16:05:00+00:00",
+      "coverage": [
+        {
+          "name": "Clay Mathematics Institute",
+          "status": "Checked",
+          "note": "All seven Millennium problems and official news were checked on January 1. No Clay prize or solved-status change was announced. The OpenAI Navier-Stokes material remains an unreviewed repository claim, not a Clay-recognized solution."
+        },
+        {
+          "name": "Research papers",
+          "status": "Checked",
+          "note": "All 54 tracked problems, including exotic four-spheres, were checked with a 72-hour overlap. The new OpenAI Math families 388-391 were reviewed as claims and independent-check records, not promoted as settled breakthroughs."
+        },
+        {
+          "name": "Labs and proof repositories",
+          "status": "Limited",
+          "note": "OpenAI Math main advanced from 0364b3e06d1c3b91010358658966a9ae79491f15 to a2bbc6fd79ca59f967fa6599169d1e688ca75185 on December 31, adding four families and bringing the catalogue to 386 families and 821 manuscripts. history.md, CONTENTS.md, the new family summaries and formalization catalogue were reviewed through the GitHub connector. The required openai_math.py comparison and record were blocked by a GitHub API 403 in this runtime, so the last successfully scripted snapshot remains preserved and the new commit is not treated as formally recorded. MIT's BSD audit reports 88 of 88 checks passing, while statement-to-paper fidelity and mathematical review remain separate."
+        },
+        {
+          "name": "Epoch AI",
+          "status": "Checked",
+          "note": "Scores refreshed on January 1: FrontierMath Tier 1-3 113, Tier 4 95, Erdős 23, ProofBench 83, OTIS 234 and MATH Level 5 97."
+        },
+        {
+          "name": "X",
+          "status": "Limited",
+          "note": "Indexed public X searches followed the viral anonymous Langlands claim and its technical rebuttals to the GitHub repository and MIT verification page. Social wording was not treated as evidence."
+        },
+        {
+          "name": "LinkedIn",
+          "status": "Limited",
+          "note": "Indexed public LinkedIn searches covered AI mathematics claims and corrections. Coverage was incomplete and no social-only result was promoted."
+        },
+        {
+          "name": "Reddit",
+          "status": "Limited",
+          "note": "Indexed public Reddit searches covered mathematics and AI-mathematics discussion. Popularity and speculation were not treated as evidence."
+        }
+      ]
+    },
     {
       "at": "2026-12-31T16:05:23+00:00",
       "coverage": [
@@ -3082,6 +3162,122 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2027-01-01",
+      "id": "openai-math-family-388-navier-stokes-claim",
+      "title": "OpenAI Math reports a robust 3D Navier-Stokes blowup claim",
+      "field": "Partial differential equations",
+      "system": "Unnamed internal OpenAI model",
+      "kind": "Claim",
+      "status": "Repository claim · no independent mathematical review",
+      "question": "Can smooth unforced three-dimensional Navier-Stokes flow develop stable finite-time blowup at every positive viscosity?",
+      "solution": "OpenAI Math family 388 reports a five-paper construction of stable finite-time blowup and returning profiles. The repository presents this as raw research data; no external mathematician has validated the theorem or its interpretation.",
+      "credit": "The repository attributes the manuscripts to an unnamed internal OpenAI model. Human authorship and mathematical priority are not established.",
+      "sources": [
+        {
+          "name": "OpenAI Math history · family 388",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ],
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Unnamed internal OpenAI model",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "No human author or independent reviewer is publicly identified."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "id": "openai-math-family-389-arithmetic-tensor-curve-claim",
+      "title": "OpenAI Math reports an arithmetic tensor curve and Langlands claim",
+      "field": "Number theory",
+      "system": "Unnamed internal OpenAI model",
+      "kind": "Claim",
+      "status": "Repository claim · no independent mathematical review",
+      "question": "Can one arithmetic tensor curve unify broad Langlands reciprocity and generalized Riemann-type statements?",
+      "solution": "OpenAI Math family 389 presents 29 manuscripts claiming a global Langlands group, reciprocity and functoriality for GL_n, alongside Grand Riemann and generalized Ramanujan statements. These remain unverified claims.",
+      "credit": "The repository attributes the manuscripts to an unnamed internal OpenAI model and makes no priority claim for results established elsewhere.",
+      "sources": [
+        {
+          "name": "OpenAI Math history · family 389",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "name": "OpenAI Math repository",
+          "url": "https://github.com/openai/math"
+        }
+      ],
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Unnamed internal OpenAI model",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "No human author or independent reviewer is publicly identified."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "id": "openai-math-family-390-cosmic-censorship-claim",
+      "title": "OpenAI Math reports a cosmic censorship failure claim",
+      "field": "General relativity",
+      "system": "Unnamed internal OpenAI model",
+      "kind": "Claim",
+      "status": "Repository claim · no independent mathematical review",
+      "question": "Can smooth vacuum data in four-dimensional spacetime violate both weak and strong cosmic censorship?",
+      "solution": "OpenAI Math family 390 reports six papers claiming an open set of smooth vacuum data where both forms of cosmic censorship fail. The claim has not received independent mathematical confirmation.",
+      "credit": "The repository attributes the manuscripts to an unnamed internal OpenAI model. No human authorship or peer review is established.",
+      "sources": [
+        {
+          "name": "OpenAI Math history · family 390",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ],
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Unnamed internal OpenAI model",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "No human author or independent reviewer is publicly identified."
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "id": "openai-math-family-391-newtonian-explosions-claim",
+      "title": "OpenAI Math reports Newtonian explosion and computation claims",
+      "field": "Dynamical systems and mathematical physics",
+      "system": "Unnamed internal OpenAI model",
+      "kind": "Claim",
+      "status": "Repository claim · no independent mathematical review",
+      "question": "What phase-volume, computation and semiclassical phenomena can occur in Newtonian N-body dynamics?",
+      "solution": "OpenAI Math family 391 reports claims about finite-time escape, universal computation and algorithmic randomness in Newtonian gravity, including a semiclassical halting-probability construction. These are research claims, not settled results.",
+      "credit": "The repository attributes the manuscripts to an unnamed internal OpenAI model. No human authorship or independent review is established.",
+      "sources": [
+        {
+          "name": "OpenAI Math history · family 391",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ],
+      "discovery": false,
+      "attribution": {
+        "models": [
+          {
+            "name": "Unnamed internal OpenAI model",
+            "organization": "OpenAI"
+          }
+        ],
+        "people": "No human author or independent reviewer is publicly identified."
+      }
+    },
     {
       "date": "2026-12-29",
       "id": "bsd-family-387-independent-checks-complete",
